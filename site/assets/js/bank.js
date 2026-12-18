@@ -13,74 +13,74 @@
       id: 'lectura_critica',
       name: 'Lectura crítica',
       group: 'generica',
-      icon: '📖',
+      icon: 'book',
       color: '#1c5d49',
       files: ['lectura_critica.json', 'lectura_critica_ejemplos.json'],
-      desc: 'Comprender, interpretar y evaluar textos continuos y discontinuos: ideas locales, sentido global y postura crítica.'
+      desc: 'Sentido local, estructura global e inferencia crítica.'
     },
     {
       id: 'razonamiento_cuantitativo',
       name: 'Razonamiento cuantitativo',
       group: 'generica',
-      icon: '📊',
+      icon: 'chart',
       color: '#b45309',
       files: ['razonamiento_cuantitativo.json', 'razonamiento_cuantitativo_ejemplos.json'],
-      desc: 'Interpretar datos, formular estrategias matemáticas y argumentar con evidencia numérica y gráfica.'
+      desc: 'Datos, tablas, modelos numéricos y argumentación.'
     },
     {
       id: 'competencias_ciudadanas',
       name: 'Competencias ciudadanas',
       group: 'generica',
-      icon: '⚖️',
+      icon: 'scales',
       color: '#9f3a24',
       files: ['competencias_ciudadanas.json', 'competencias_ciudadanas_ejemplos.json'],
-      desc: 'Analizar situaciones sociales, reconocer perspectivas en conflicto, valorar argumentos y aplicar la Constitución.'
+      desc: 'Constitución, multiperspectivismo y conflictos sociales.'
     },
     {
       id: 'comunicacion_escrita',
       name: 'Comunicación escrita',
       group: 'generica',
-      icon: '✍️',
+      icon: 'pen',
       color: '#7c4a2d',
       files: ['comunicacion_escrita.json'],
-      desc: 'Producción de texto argumentativo con tiempos oficiales, rúbrica ICFES y análisis estructural automático.',
+      desc: 'Ensayo argumentativo con cronómetro y diagnóstico.',
       special: 'escritura'
     },
     {
       id: 'ingles',
       name: 'Inglés',
       group: 'generica',
-      icon: '🌎',
+      icon: 'globe',
       color: '#3f6b57',
       files: ['ingles.json', 'ingles_ejemplos.json'],
-      desc: 'Relacionar vocabulario, completar conversaciones, textos tipo Cloze y comprensión de lectura.'
+      desc: 'Vocabulario en contexto, diálogos, Cloze y lectura.'
     },
     {
       id: 'pensamiento_cientifico',
       name: 'Pensamiento científico',
       group: 'especifica',
-      icon: '🔬',
+      icon: 'flask',
       color: '#2f6f68',
       files: ['pensamiento_cientifico_2026.json', 'pensamiento_cientifico_ejemplos.json'],
-      desc: 'Interpretar datos empíricos, modelar fenómenos, diseñar experimentos y evaluar metodologías.'
+      desc: 'Evidencia empírica, variables y diseño experimental.'
     },
     {
       id: 'diseno_software',
       name: 'Diseño de software',
       group: 'especifica',
-      icon: '💻',
+      icon: 'code',
       color: '#a14d3a',
       files: ['diseno_software.json', 'diseno_software_ejemplos.json'],
-      desc: 'Ciclo de vida, requisitos, patrones de diseño, modelado UML, pruebas y aseguramiento de calidad.'
+      desc: 'Requisitos, modelado UML, arquitectura y pruebas.'
     },
     {
       id: 'formulacion_proyectos',
       name: 'Formulación de proyectos de ingeniería',
       group: 'especifica',
-      icon: '📐',
+      icon: 'compass',
       color: '#8b6220',
       files: ['formulacion_proyectos.json', 'formulacion_proyectos_ejemplos.json'],
-      desc: 'Identificar problemas, evaluar alternativas técnicas y financieras, gestionar riesgos y rutas críticas.'
+      desc: 'Viabilidad técnica, costos, riesgos y ruta crítica.'
     }
   ];
 

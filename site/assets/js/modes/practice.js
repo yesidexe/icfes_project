@@ -50,8 +50,8 @@
 
     var wrap = el('div');
     wrap.appendChild(el('div', { class: 'section__head' }, [
-      el('h1', { text: 'Práctica por módulo o aleatoria' }),
-      el('p', { text: 'Elige uno o varios módulos, ajusta la cantidad de preguntas y confirma cada respuesta cuando estés listo para ver la justificación oficial y el concepto clave.' })
+      el('h1', { text: 'Configurar práctica' }),
+      el('p', { text: 'Selecciona módulos y cantidad de reactivos. Recibirás justificación inmediata en cada respuesta.' })
     ]));
 
     var setup = el('div', { class: 'setup' });
@@ -68,7 +68,7 @@
       var box = el('label', { class: 'check' + (input.checked ? ' check--on' : ''), dataset: { module: m.id } }, [
         input,
         el('span', null, [
-          el('span', { class: 'check__label', text: m.icon + '  ' + m.name }),
+          el('span', { class: 'check__label' }, [UI.icon(m.icon, 'ui-icon--sm'), el('span', { text: m.name })]),
           el('span', { class: 'check__hint', text: qs.length + ' preguntas · ' + window.SPBank.groupLabel(m.group) })
         ])
       ]);
@@ -239,7 +239,9 @@
       Object.keys(byModule).forEach(function (mid) {
         var m = window.SPBank.moduleById(mid);
         var group = el('div', { style: 'grid-column:1/-1' });
-        group.appendChild(el('p', { class: 'small', style: 'margin:8px 0 4px' }, [el('strong', { text: m.icon + ' ' + m.name })]));
+        group.appendChild(el('p', { class: 'small', style: 'margin:8px 0 4px' }, [
+          el('strong', { class: 'inline-with-icon' }, [UI.icon(m.icon, 'ui-icon--sm'), el('span', { text: m.name })])
+        ]));
         byModule[mid].forEach(function (c) {
           var n = window.SPBank.filterQuestions({ moduleIds: [mid], competencies: [c.competency] }).length;
           var input = el('input', { type: 'checkbox', checked: state.competencies.indexOf(c.competency) !== -1 });

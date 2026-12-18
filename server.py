@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Servidor local Dual-Mode para SaberPro Master.
+"""Servidor local Dual-Mode para Criterio (Simulador no oficial Saber Pro).
 
 Sirve los archivos estáticos de `site/` y provee persistencia opcional en SQLite
-(`work/simulacro.db`, ignorado por Git) junto con análisis heurístico de ensayos
-y proxy opcional de evaluación con IA usando la API key del usuario (BYOK).
+(`work/simulacro.db` con WAL habilitado, ignorado por Git), analíticas agregadas,
+diagnóstico estructural de ensayos y proxy opcional BYOK hacia Gemini o DeepSeek.
 """
 from __future__ import annotations
 
+import gzip
 import http.server
 import json
 import mimetypes
@@ -15,6 +16,7 @@ import re
 import socketserver
 import sqlite3
 import sys
+import threading
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -24,8 +26,9 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent
 SITE_DIR = ROOT / "site"
 SITE_DATA_DIR = SITE_DIR / "data"
-DB_PATH = ROOT / "work" / "simulacro.db"
+DB_PATH = Path(os.environ.get("CRITERIO_DB_PATH", str(ROOT / "work" / "simulacro.db")))
 PORT = int(os.environ.get("PORT", "8000"))
+DB_LOCK = threading.RLock()
 
 
 def load_question_count() -> int:
@@ -46,13 +49,16 @@ QUESTION_COUNT = load_question_count()
 
 def get_conn() -> sqlite3.Connection:
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
+    conn = sqlite3.connect(DB_PATH, timeout=10.0)
     conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA journal_mode=WAL")
+    conn.execute("PRAGMA synchronous=NORMAL")
+    conn.execute("PRAGMA busy_timeout=5000")
     return conn
 
 
 def init_db() -> None:
-    with get_conn() as conn:
+    with DB_LOCK, get_conn() as conn:
         conn.execute("""
             CREATE TABLE IF NOT EXISTS question_stats (
                 qid TEXT PRIMARY KEY,
@@ -91,7 +97,19 @@ def init_db() -> None:
                 created_at TEXT NOT NULL
             )
         """)
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_qstats_mastered ON question_stats(mastered)")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_sessions_created ON sessions(created_at)")
         conn.commit()
+
+
+def icfes_level_for(score_300: int) -> tuple[int, str]:
+    if score_300 >= 200:
+        return 4, "Nivel 4 (200–300)"
+    if score_300 >= 160:
+        return 3, "Nivel 3 (160–199)"
+    if score_300 >= 126:
+        return 2, "Nivel 2 (126–159)"
+    return 1, "Nivel 1 (0–125)"
 
 
 def analyze_essay_text(text: str, prompt_question: str = "") -> dict[str, Any]:
@@ -111,6 +129,7 @@ def analyze_essay_text(text: str, prompt_question: str = "") -> dict[str, Any]:
         r"\ba favor\b", r"\bconsidero que\b", r"\bsostengo que\b",
         r"\bopino que\b", r"\bmi postura\b", r"\bdesde mi punto de vista\b",
         r"\bse debe\b", r"\bno se debe\b", r"\bresulta necesario\b",
+        r"\bconstituye una\b", r"\bes indispensable\b", r"\bes prioritari[oa]\b",
     ]
     has_stance = any(re.search(pat, lower) for pat in stance_patterns)
 
@@ -119,108 +138,165 @@ def analyze_essay_text(text: str, prompt_question: str = "") -> dict[str, Any]:
         "por lo tanto", "en consecuencia", "sin embargo", "no obstante",
         "por un lado", "por otro lado", "además", "en primer lugar",
         "en conclusión", "finalmente", "por ejemplo", "así mismo", "asimismo",
+        "aunque", "si bien", "a pesar de",
     ]
     found_connectors = [c for c in arg_connectors if re.search(r"\b" + re.escape(c) + r"\b", lower)]
+
+    counter_patterns = [
+        r"\bsin embargo\b", r"\bno obstante\b", r"\baunque\b",
+        r"\bsi bien\b", r"\ba pesar de\b", r"\balgunos sectores sostienen\b",
+    ]
+    has_counter = any(re.search(pat, lower) for pat in counter_patterns)
+
+    evidence_patterns = [
+        r"\bpor ejemplo\b", r"\ben el caso de\b", r"\bcomo ocurre\b",
+        r"\bdemuestran que\b", r"\bevidencia\b", r"\bdatos\b",
+        r"\bestudios\b", r"\b\d{2,4}\s*%?\b",
+    ]
+    has_evidence = any(re.search(pat, lower) for pat in evidence_patterns)
 
     has_conclusion = any(
         re.search(r"\b" + re.escape(c) + r"\b", (paragraphs[-1].lower() if paragraphs else lower))
         for c in ("en conclusión", "para concluir", "en síntesis", "en resumen", "por lo tanto", "finalmente", "en definitiva")
     )
 
-    # Check topic relevance using keywords from prompt question
-    stop = {"para", "como", "sobre", "entre", "esta", "este", "esos", "estas", "sean", "cual", "está", "acuerdo", "colombia"}
+    stop = {"para", "como", "sobre", "entre", "esta", "este", "esos", "estas", "sean", "cual", "está", "acuerdo", "colombia", "porque", "cuando", "donde"}
     topic_words = [
         w.lower() for w in re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{5,}", prompt_question or "")
         if w.lower() not in stop
     ]
     matched_topic = [w for w in set(topic_words) if w in lower]
 
-    # Spelling / expression heuristic checks
+    content_words = [w.lower() for w in words if len(w) >= 4 and w.lower() not in stop]
+    lexical_diversity = min(100, round((len(set(content_words)) / len(content_words)) * 100)) if content_words else 0
+    para_word_counts = [len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]+", p)) for p in paragraphs]
+    oversized_para = any(n > 165 for n in para_word_counts)
+
     repeated_pairs = re.findall(r"\b([a-záéíóúñ]+)\s+\1\b", lower)
     informal = re.findall(r"\b(xq|pq|q|tmb|osea|ps|xd|jajaja)\b", lower)
     avg_sentence_len = round(word_count / max(1, len(sentences)), 1)
 
-    criteria = []
+    criteria: list[dict[str, Any]] = []
+    next_steps: list[str] = []
+
     # 1. Planteamiento definido
-    stance_ok = has_stance and (not topic_words or len(matched_topic) >= 1)
+    stance_ok = has_stance and (not topic_words or len(matched_topic) >= 1) and word_count >= 80
     criteria.append({
         "criterion": "Planteamiento definido",
         "status": "logrado" if stance_ok else ("parcial" if has_stance or matched_topic else "por_mejorar"),
+        "score": 100 if stance_ok else (55 if (has_stance or matched_topic) else 20),
         "detail": (
-            "Se detecta una postura explícita vinculada al tema de la pregunta."
+            "Tesis explícita y conectada con el eje temático de la pregunta."
             if stance_ok
-            else "Haz explícita tu tesis desde el primer párrafo («Estoy de acuerdo / No estoy de acuerdo con... porque...») y conecta directamente con la pregunta."
+            else "Declara tu postura desde el primer párrafo («Sostengo que... / Estoy de acuerdo con...») retomando los términos centrales de la pregunta."
         ),
     })
+    if not stance_ok:
+        next_steps.append("Abre el primer párrafo con una tesis directa que responda a la pregunta central.")
 
     # 2. Organización del texto
-    org_ok = len(paragraphs) >= 3 and has_conclusion
+    org_ok = len(paragraphs) >= 3 and has_conclusion and not oversized_para
     org_partial = len(paragraphs) >= 2
     criteria.append({
         "criterion": "Organización del texto",
         "status": "logrado" if org_ok else ("parcial" if org_partial else "por_mejorar"),
+        "score": 100 if org_ok else (58 if org_partial else 20),
         "detail": (
-            f"Estructura clara en {len(paragraphs)} párrafos con marcador de cierre."
+            f"Estructura balanceada en {len(paragraphs)} párrafos con marcador explícito de cierre."
             if org_ok
-            else f"Se detectan {len(paragraphs)} párrafo(s). Separa claramente introducción, desarrollo (2+ párrafos) y un cierre explícito («En conclusión...»)."
+            else (
+                "Hay un párrafo demasiado denso (>165 palabras). Divídelo en introducción, argumentos separados y conclusión."
+                if oversized_para
+                else f"Se detectan {len(paragraphs)} párrafo(s). Separa introducción, 2 párrafos de desarrollo y un cierre con «En conclusión,...»."
+            )
         ),
     })
+    if not org_ok:
+        next_steps.append("Divide el escrito en al menos 4 bloques visibles y cierra el último con «En conclusión,...».")
 
     # 3. Argumentación
-    arg_ok = len(found_connectors) >= 3 and word_count >= 180
+    arg_ok = len(found_connectors) >= 3 and word_count >= 180 and (has_counter or has_evidence)
     arg_partial = len(found_connectors) >= 1 and word_count >= 90
     criteria.append({
         "criterion": "Argumentación",
         "status": "logrado" if arg_ok else ("parcial" if arg_partial else "por_mejorar"),
+        "score": 100 if arg_ok else (60 if arg_partial else 22),
         "detail": (
-            f"Se identificaron {len(found_connectors)} conectores argumentativos ({', '.join(found_connectors[:5])})."
+            f"Buen tejido argumentativo: {len(found_connectors)} conectores"
+            + (", incluye matiz/contraargumento" if has_counter else "")
+            + (" y respaldo con ejemplos." if has_evidence else ".")
             if arg_ok
-            else "Refuerza el desarrollo con razones y conectores explícitos («porque», «puesto que», «sin embargo», «por ejemplo», «por lo tanto»)."
+            else "Usa al menos 3 conectores lógicos, respalda con un caso concreto («por ejemplo...») e introduce un contraargumento («si bien..., sin embargo...»)."
         ),
     })
+    if not arg_ok:
+        next_steps.append("Añade un párrafo de contraargumento («Aunque algunos sostienen que..., en realidad...») y un ejemplo concreto.")
 
     # 4. Forma de expresión
     expr_issues = []
     if word_count < 150:
-        expr_issues.append(f"extensión corta ({word_count} palabras; se sugiere 250–450)")
+        expr_issues.append(f"extensión corta ({word_count} palabras; meta 250–450)")
     if len(sentences) <= 1 and word_count > 40:
         expr_issues.append("faltan puntos seguidos para separar oraciones")
     if avg_sentence_len > 38:
-        expr_issues.append(f"oraciones muy largas (promedio {avg_sentence_len} palabras)")
+        expr_issues.append(f"oraciones muy extensas (promedio {avg_sentence_len} palabras)")
+    if 0 < lexical_diversity < 45 and word_count >= 120:
+        expr_issues.append(f"vocabulario repetitivo ({lexical_diversity}% diversidad)")
     if repeated_pairs:
-        expr_issues.append("palabras repetidas seguidas (" + ", ".join(set(repeated_pairs)) + ")")
+        expr_issues.append("palabras duplicadas seguidas (" + ", ".join(sorted(set(repeated_pairs))) + ")")
     if informal:
-        expr_issues.append("abreviaturas o registro informal (" + ", ".join(set(informal)) + ")")
+        expr_issues.append("registro informal (" + ", ".join(sorted(set(informal))) + ")")
 
+    expr_ok = not expr_issues and word_count >= 150
+    expr_partial = len(expr_issues) == 1
     criteria.append({
         "criterion": "Forma de expresión",
-        "status": "logrado" if not expr_issues else ("parcial" if len(expr_issues) == 1 else "por_mejorar"),
+        "status": "logrado" if expr_ok else ("parcial" if expr_partial else "por_mejorar"),
+        "score": 100 if expr_ok else (62 if expr_partial else 25),
         "detail": (
-            f"Redacción clara ({word_count} palabras, promedio {avg_sentence_len} palabras/oración)."
-            if not expr_issues
-            else "Aspectos por revisar: " + "; ".join(expr_issues) + "."
+            f"Registro académico claro ({word_count} palabras, {avg_sentence_len} palabras/oración, {lexical_diversity}% diversidad léxica)."
+            if expr_ok
+            else "Por ajustar: " + "; ".join(expr_issues) + "."
         ),
     })
+    if not expr_ok and expr_issues:
+        next_steps.append(f"Revisa forma y fluidez: {expr_issues[0]}.")
 
     score_map = {"logrado": 2, "parcial": 1, "por_mejorar": 0}
     total_pts = sum(score_map[c["status"]] for c in criteria)
     band = "Alto (orientativo)" if total_pts >= 7 else ("Medio (orientativo)" if total_pts >= 4 else "Inicial (orientativo)")
 
+    raw_avg = sum(int(c["score"]) for c in criteria) / len(criteria)
+    bonus = (8 if has_counter else 0) + (7 if has_evidence else 0) + (8 if word_count >= 260 else 0)
+    score_300 = (
+        max(40, round(word_count * 4))
+        if word_count < 20
+        else min(285, max(75, round(70 + (raw_avg * 1.95) + bonus)))
+    )
+    lvl_num, lvl_label = icfes_level_for(score_300)
+
     return {
         "mode": "heuristic_offline",
-        "disclaimer": "Diagnóstico estructural automático (no reemplaza evaluación humana ni el modelo oficial del ICFES).",
+        "disclaimer": "Diagnóstico estructural orientativo basado en los 4 criterios públicos del ICFES; no sustituye evaluación humana.",
         "word_count": word_count,
         "paragraph_count": len(paragraphs),
         "sentence_count": len(sentences),
         "avg_sentence_words": avg_sentence_len,
+        "lexical_diversity": lexical_diversity,
+        "has_counterargument": has_counter,
+        "has_evidence": has_evidence,
         "connectors_found": found_connectors,
+        "score_300": score_300,
+        "icfes_level": lvl_num,
+        "icfes_level_label": lvl_label,
+        "next_steps": next_steps[:3],
         "band": band,
         "criteria": criteria,
     }
 
 
 def evaluate_essay_with_ai(payload: dict[str, Any]) -> tuple[int, dict[str, Any]]:
-    """Proxy opcional BYOK hacia Gemini o DeepSeek/OpenAI-compatible usando la key del usuario."""
+    """Proxy opcional BYOK hacia Gemini o DeepSeek usando la API key del usuario."""
     provider = (payload.get("provider") or "gemini").strip().lower()
     api_key = (payload.get("api_key") or "").strip()
     essay_text = (payload.get("essay_text") or "").strip()
@@ -266,7 +342,7 @@ def evaluate_essay_with_ai(payload: dict[str, Any]) -> tuple[int, dict[str, Any]
             parsed["mode"] = f"ai_gemini ({model})"
             return 200, parsed
 
-        elif provider == "deepseek":
+        if provider == "deepseek":
             model = (payload.get("model") or "deepseek-chat").strip()
             url = "https://api.deepseek.com/chat/completions"
             body = json.dumps({
@@ -299,21 +375,38 @@ def evaluate_essay_with_ai(payload: dict[str, Any]) -> tuple[int, dict[str, Any]
         return 502, {"error": f"No se pudo completar la evaluación con IA: {exc}"}
 
 
-class SaberProHandler(http.server.BaseHTTPRequestHandler):
-    server_version = "SaberProMaster/2.0"
+class CriterioHandler(http.server.BaseHTTPRequestHandler):
+    server_version = "Criterio/2.1"
 
     def log_message(self, format: str, *args: Any) -> None:
-        # Concise request logging
+        if os.environ.get("CRITERIO_QUIET") == "1":
+            return
         sys.stderr.write(f"[http] {self.address_string()} - {format % args}\n")
 
+    def _send_security_headers(self) -> None:
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "SAMEORIGIN")
+        self.send_header("Referrer-Policy", "strict-origin-when-cross-origin")
+
+    def _maybe_gzip(self, raw: bytes, compressible: bool) -> tuple[bytes, bool]:
+        accept = self.headers.get("Accept-Encoding", "")
+        if compressible and len(raw) > 1024 and "gzip" in accept.lower():
+            return gzip.compress(raw, compresslevel=5), True
+        return raw, False
+
     def send_json(self, data: Any, status: int = 200) -> None:
-        body = json.dumps(data, ensure_ascii=False).encode("utf-8")
+        raw = json.dumps(data, ensure_ascii=False).encode("utf-8")
+        body, gz = self._maybe_gzip(raw, True)
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
+        if gz:
+            self.send_header("Content-Encoding", "gzip")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
+        self._send_security_headers()
         self.end_headers()
-        self.wfile.write(body)
+        if self.command != "HEAD":
+            self.wfile.write(body)
 
     def read_json_body(self) -> dict[str, Any]:
         length = int(self.headers.get("Content-Length", "0") or "0")
@@ -334,7 +427,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
         path = parsed.path
 
         if path == "/api/health":
-            self.send_json({"status": "ok", "mode": "sqlite", "questions": QUESTION_COUNT})
+            self.send_json({"status": "ok", "app": "criterio", "mode": "sqlite", "questions": QUESTION_COUNT})
             return
 
         if path == "/api/state":
@@ -345,10 +438,14 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
             self.send_json(self.fetch_errors())
             return
 
-        # Serve static files strictly inside SITE_DIR
-        rel = "index.html" if path in ("", "/") else path.lstrip("/")
+        if path == "/api/analytics":
+            self.send_json(self.fetch_analytics())
+            return
+
+        rel = "index.html" if path in ("", "/") else urllib.parse.unquote(path.lstrip("/"))
+        site_root = SITE_DIR.resolve()
         candidate = (SITE_DIR / rel).resolve()
-        if not str(candidate).startswith(str(SITE_DIR.resolve())):
+        if candidate != site_root and site_root not in candidate.parents:
             self.send_error(403, "Forbidden")
             return
         if candidate.is_dir():
@@ -358,6 +455,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
             return
 
         ctype, _ = mimetypes.guess_type(str(candidate))
+        compressible = candidate.suffix in (".html", ".css", ".js", ".json", ".svg")
         if candidate.suffix == ".svg":
             ctype = "image/svg+xml"
         elif candidate.suffix == ".json":
@@ -365,15 +463,18 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
         elif candidate.suffix in (".html", ".css", ".js"):
             ctype = f"{ctype}; charset=utf-8"
 
-        content = candidate.read_bytes()
+        raw = candidate.read_bytes()
+        body, gz = self._maybe_gzip(raw, compressible)
         self.send_response(200)
         self.send_header("Content-Type", ctype or "application/octet-stream")
-        self.send_header("Content-Length", str(len(content)))
+        if gz:
+            self.send_header("Content-Encoding", "gzip")
+        self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "public, max-age=0, must-revalidate")
-        self.send_header("X-Content-Type-Options", "nosniff")
+        self._send_security_headers()
         self.end_headers()
         if self.command != "HEAD":
-            self.wfile.write(content)
+            self.wfile.write(body)
 
     def do_POST(self) -> None:
         parsed = urllib.parse.urlparse(self.path)
@@ -381,7 +482,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
         payload = self.read_json_body()
 
         if path == "/api/answer":
-            qid = str(payload.get("qid") or "").strip()
+            qid = str(payload.get("qid") or "").strip()[:120]
             is_correct = bool(payload.get("correct"))
             if not qid:
                 self.send_json({"error": "qid requerido"}, 400)
@@ -419,7 +520,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
             return
 
         if path == "/api/reset":
-            with get_conn() as conn:
+            with DB_LOCK, get_conn() as conn:
                 conn.execute("DELETE FROM question_stats")
                 conn.execute("DELETE FROM sessions")
                 conn.execute("DELETE FROM essays")
@@ -430,7 +531,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
         self.send_json({"error": "Endpoint no encontrado"}, 404)
 
     def record_answer(self, qid: str, is_correct: bool, ts_ms: int) -> None:
-        with get_conn() as conn:
+        with DB_LOCK, get_conn() as conn:
             row = conn.execute("SELECT * FROM question_stats WHERE qid = ?", (qid,)).fetchone()
             if row:
                 recent = json.loads(row["recent_json"])
@@ -459,7 +560,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
             conn.commit()
 
     def record_session(self, payload: dict[str, Any]) -> None:
-        with get_conn() as conn:
+        with DB_LOCK, get_conn() as conn:
             conn.execute(
                 """
                 INSERT INTO sessions (mode, module_ids_json, score, correct_count, total_questions, elapsed_seconds, created_at)
@@ -477,11 +578,13 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
             )
             conn.commit()
         for ans in payload.get("answers") or []:
-            if isinstance(ans, dict) and ans.get("qid"):
+            if isinstance(ans, dict) and ans.get("qid") and not ans.get("recorded"):
+                if ans.get("chosenKey") is None and str(payload.get("mode") or "practica") == "practica":
+                    continue
                 self.record_answer(str(ans["qid"]), bool(ans.get("correct")), int(ans.get("ts") or 0))
 
     def record_essay(self, payload: dict[str, Any]) -> None:
-        with get_conn() as conn:
+        with DB_LOCK, get_conn() as conn:
             conn.execute(
                 """
                 INSERT INTO essays (prompt_id, topic, question, essay_text, word_count, rubric_json, rubric_summary, analysis_json, seconds_spent, created_at)
@@ -506,7 +609,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
         stats = payload.get("stats") or {}
         sessions = payload.get("sessions") or []
         essays = payload.get("essays") or []
-        with get_conn() as conn:
+        with DB_LOCK, get_conn() as conn:
             conn.execute("DELETE FROM question_stats")
             conn.execute("DELETE FROM sessions")
             conn.execute("DELETE FROM essays")
@@ -530,7 +633,7 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
             conn.commit()
 
     def fetch_state(self) -> dict[str, Any]:
-        with get_conn() as conn:
+        with DB_LOCK, get_conn() as conn:
             stats = {}
             for r in conn.execute("SELECT * FROM question_stats"):
                 stats[r["qid"]] = {
@@ -568,11 +671,50 @@ class SaberProHandler(http.server.BaseHTTPRequestHandler):
         return {"stats": stats, "sessions": sessions, "essays": essays}
 
     def fetch_errors(self) -> list[dict[str, Any]]:
-        with get_conn() as conn:
+        with DB_LOCK, get_conn() as conn:
             rows = conn.execute(
                 "SELECT qid, attempts, correct_count, last_seen_ms FROM question_stats WHERE mastered = 0 AND attempts > 0"
             ).fetchall()
         return [dict(r) for r in rows]
+
+    def fetch_analytics(self) -> dict[str, Any]:
+        with DB_LOCK, get_conn() as conn:
+            q_agg = conn.execute(
+                """
+                SELECT COUNT(*) AS distinct_q,
+                       COALESCE(SUM(attempts), 0) AS total_attempts,
+                       COALESCE(SUM(correct_count), 0) AS total_correct,
+                       COALESCE(SUM(CASE WHEN mastered = 1 THEN 1 ELSE 0 END), 0) AS mastered_q,
+                       COALESCE(SUM(CASE WHEN mastered = 0 AND attempts > 0 THEN 1 ELSE 0 END), 0) AS pending_errors
+                FROM question_stats
+                """
+            ).fetchone()
+            s_rows = conn.execute(
+                "SELECT mode, score FROM sessions ORDER BY id DESC LIMIT 60"
+            ).fetchall()
+            e_agg = conn.execute(
+                "SELECT COUNT(*) AS count, COALESCE(ROUND(AVG(word_count), 0), 0) AS avg_words FROM essays"
+            ).fetchone()
+
+        attempts = int(q_agg["total_attempts"] or 0)
+        correct = int(q_agg["total_correct"] or 0)
+        scores = [float(r["score"]) for r in s_rows]
+        recent_5 = round(sum(scores[:5]) / len(scores[:5]), 1) if scores[:5] else None
+        overall_avg = round(sum(scores) / len(scores), 1) if scores else None
+
+        return {
+            "bank_total": QUESTION_COUNT,
+            "distinct_questions": int(q_agg["distinct_q"] or 0),
+            "total_attempts": attempts,
+            "global_accuracy": round((correct / attempts) * 100, 1) if attempts else None,
+            "mastered_count": int(q_agg["mastered_q"] or 0),
+            "pending_errors": int(q_agg["pending_errors"] or 0),
+            "sessions_total": len(s_rows),
+            "recent_5_avg_score": recent_5,
+            "overall_avg_score": overall_avg,
+            "essays_total": int(e_agg["count"] or 0),
+            "avg_essay_words": int(e_agg["avg_words"] or 0),
+        }
 
 
 class ThreadedHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
@@ -588,7 +730,7 @@ def main() -> int:
     attempts = [port] if explicit_port else list(range(port, port + 20))
     for p in attempts:
         try:
-            server = ThreadedHTTPServer(("127.0.0.1", p), SaberProHandler)
+            server = ThreadedHTTPServer(("127.0.0.1", p), CriterioHandler)
             port = p
             break
         except OSError:
@@ -598,7 +740,7 @@ def main() -> int:
         print(f"Error: no se pudo abrir el puerto {PORT}.", file=sys.stderr)
         return 1
 
-    print(f"SaberPro Master activo en http://localhost:{port} (SQLite: {DB_PATH})")
+    print(f"Criterio activo en http://localhost:{port} (SQLite: {DB_PATH})")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

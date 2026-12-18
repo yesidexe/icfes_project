@@ -80,16 +80,20 @@
     var sessions = window.SPStore.sessions();
     var failedIds = window.SPStore.failedQuestionIds();
 
+    var heroCanvas = el('canvas', { class: 'hero__canvas', 'aria-hidden': 'true' });
     wrap.appendChild(el('section', { class: 'hero' }, [
-      el('span', { class: 'hero__tag', text: 'ICFES Saber Pro · Banco Oficial' }),
-      el('h1', { text: 'Entrena con preguntas oficiales y criterio real de examen' }),
-      el('p', {
-        html: '<strong>' + totals.questions + ' preguntas verificadas</strong> en <strong>' + totals.modules + ' módulos</strong> y taller de escritura, con justificación por opción, tablas semánticas y simulacros cronometrados.'
-      }),
-      el('div', { class: 'hero__actions' }, [
-        btn('Configurar práctica', 'btn btn--accent btn--lg', function () { navigate('#/practica'); }),
-        btn('Simulacro cronometrado', 'btn btn--ghost btn--lg', function () { navigate('#/simulacro'); }),
-        el('a', { class: 'hero__link', href: '#/explicadas', text: 'Ver preguntas explicadas →' })
+      heroCanvas,
+      el('div', { class: 'hero__content' }, [
+        el('span', { class: 'hero__tag', text: 'Simulador no oficial · Saber Pro' }),
+        el('h1', { text: 'Practica con reactivos reales y criterio de examen' }),
+        el('p', {
+          html: '<strong>' + totals.questions + ' preguntas</strong> de cuadernillos públicos en <strong>' + totals.modules + ' módulos</strong>, simulacro cronometrado y taller de escritura.'
+        }),
+        el('div', { class: 'hero__actions' }, [
+          btn('Empezar práctica', 'btn btn--accent btn--lg', function () { navigate('#/practica'); }),
+          btn('Simulacro', 'btn btn--ghost btn--lg', function () { navigate('#/simulacro'); }),
+          el('a', { class: 'hero__link', href: '#/explicadas', text: '24 explicadas →' })
+        ])
       ])
     ]));
 
@@ -97,44 +101,43 @@
     var pendiente = resumeCard();
     if (pendiente) wrap.appendChild(pendiente);
 
-    /* Métricas rápidas */
+    /* Cinta compacta de métricas (cero ruido visual) */
     var answeredDistinct = 0;
     (bank ? bank.questions : []).forEach(function (q) { if (window.SPStore.statFor(q.id)) answeredDistinct++; });
     var totalQ = totals.questions || 1;
     var covPct = Math.round((answeredDistinct / totalQ) * 100);
 
-    var stats = el('div', { class: 'grid grid--4 section' });
-    stats.appendChild(el('div', { class: 'card' }, [
-      UI.statBlock(sessions.length, 'Sesiones completadas')
-    ]));
-    stats.appendChild(el('div', { class: 'card' }, [
-      UI.statBlock(recent == null ? '—' : Math.round(recent * 100) + ' %', 'Acierto últimas 10')
-    ]));
-    stats.appendChild(el('div', { class: 'card' }, [
-      UI.statBlock(answeredDistinct + ' / ' + totals.questions, 'Preguntas trabajadas'),
-      el('div', { style: 'margin-top:10px' }, [UI.pctBar(covPct, 'ok')])
-    ]));
-    var errCard = el('div', {
-      class: 'card card--clickable',
-      title: 'Ir a repasar mis preguntas falladas',
-      onclick: function () {
-        if (!failedIds.length) {
-          UI.toast('No tienes fallos pendientes por repasar.');
-          return;
+    var stats = el('div', { class: 'kpi-strip section' }, [
+      el('div', { class: 'kpi-strip__cell' }, [
+        UI.statBlock(sessions.length, 'Sesiones')
+      ]),
+      el('div', { class: 'kpi-strip__cell' }, [
+        UI.statBlock(recent == null ? '—' : Math.round(recent * 100) + ' %', 'Acierto últ. 10')
+      ]),
+      el('div', { class: 'kpi-strip__cell' }, [
+        UI.statBlock(answeredDistinct + ' / ' + totals.questions, 'Cobertura'),
+        el('div', { style: 'margin-top:6px' }, [UI.pctBar(covPct, 'ok')])
+      ]),
+      el('div', {
+        class: 'kpi-strip__cell kpi-strip__cell--action',
+        title: 'Repasar preguntas falladas',
+        onclick: function () {
+          if (!failedIds.length) {
+            UI.toast('No tienes fallos pendientes por repasar.');
+            return;
+          }
+          window.SPPractice.state.moduleIds = [];
+          window.SPPractice.state.competencies = [];
+          window.SPPractice.state.difficulty = 'all';
+          window.SPPractice.state.onlyFailed = true;
+          window.SPPractice.state.onlyUnseen = false;
+          window.SPPractice.state.count = Math.min(20, Math.max(5, failedIds.length));
+          window.SPPractice.start();
         }
-        window.SPPractice.state.moduleIds = [];
-        window.SPPractice.state.competencies = [];
-        window.SPPractice.state.difficulty = 'all';
-        window.SPPractice.state.onlyFailed = true;
-        window.SPPractice.state.onlyUnseen = false;
-        window.SPPractice.state.count = Math.min(20, Math.max(5, failedIds.length));
-        window.SPPractice.start();
-      }
-    }, [
-      UI.statBlock(failedIds.length, 'Fallos pendientes'),
-      el('p', { class: 'small muted mb-0', style: 'margin-top:6px', text: failedIds.length ? 'Repasar errores →' : 'Sin errores pendientes' })
+      }, [
+        UI.statBlock(failedIds.length, failedIds.length ? 'Fallos · Repasar →' : 'Fallos activos')
+      ])
     ]);
-    stats.appendChild(errCard);
     wrap.appendChild(stats);
 
     /* Última sesión (compacta, sin duplicar el banco de errores) */
@@ -175,21 +178,26 @@
 
     function paintModules() {
       modGrid.innerHTML = '';
+      var visibleIdx = 0;
       bank.modules.forEach(function (m) {
         if (modFilter !== 'all' && m.group !== modFilter) return;
+        var staggerIdx = Math.min(visibleIdx++, 8);
         if (m.special === 'escritura') {
-          modGrid.appendChild(essayCard(m));
+          modGrid.appendChild(essayCard(m, staggerIdx));
           return;
         }
         var qs = window.SPBank.questionsOf(m.id);
-        var card = el('article', { class: 'module-card', style: '--module-color:' + (m.color || '#184e3d') });
+        var card = el('article', {
+          class: 'module-card',
+          style: '--module-color:' + (m.color || '#184e3d') + ';--i:' + staggerIdx
+        });
         card.appendChild(el('div', { class: 'module-card__top' }, [
-          el('div', { class: 'module-card__icon', text: m.icon }),
+          el('div', { class: 'module-card__icon' }, [UI.icon(m.icon)]),
           el('div', null, [
             el('h3', { text: m.name }),
             el('div', { class: 'module-card__meta' }, [
               UI.groupBadge(m.group),
-              el('span', { text: qs.length + ' preguntas' })
+              el('span', { text: qs.length + ' ítems' })
             ])
           ])
         ]));
@@ -197,14 +205,18 @@
 
         if (qs.length) {
           var ms = window.SPStore.moduleStats(qs.map(function (q) { return q.id; }));
-          var acc = ms.accuracy == null ? 0 : Math.round(ms.accuracy * 100);
-          card.appendChild(el('div', { class: 'module-card__progress' }, [
-            el('div', { class: 'row row--between' }, [
-              el('span', { class: 'small muted', text: 'Trabajadas: ' + ms.distinct + '/' + ms.total }),
-              el('span', { class: 'small muted', text: ms.accuracy == null ? 'Sin datos' : acc + ' % acierto' })
-            ]),
-            UI.pctBar(acc)
-          ]));
+          if (ms.distinct > 0) {
+            var acc = ms.accuracy == null ? 0 : Math.round(ms.accuracy * 100);
+            card.appendChild(el('div', { class: 'module-card__progress' }, [
+              el('div', { class: 'row row--between' }, [
+                el('span', { text: ms.distinct + '/' + ms.total + ' vistas' }),
+                el('span', { text: acc + ' % acierto' })
+              ]),
+              UI.pctBar(acc)
+            ]));
+          } else {
+            card.appendChild(el('div', { class: 'module-card__idle', text: 'Sin iniciar' }));
+          }
         }
 
         var actions = el('div', { class: 'module-card__actions' });
@@ -230,6 +242,8 @@
       });
     }
 
+    UI.bindSpotlight(modGrid);
+
     tabDefs.forEach(function (t, idx) {
       var tb = el('button', {
         class: 'pill-tab',
@@ -250,8 +264,7 @@
     wrap.appendChild(el('section', { class: 'section' }, [
       el('div', { class: 'section__head section__head--row' }, [
         el('div', null, [
-          el('h2', { text: 'Módulos disponibles' }),
-          el('p', { text: 'Competencias genéricas para todos los programas y específicas de ingeniería.' })
+          el('h2', { class: 'mb-0', text: 'Módulos' })
         ]),
         tabBar
       ]),
@@ -270,6 +283,8 @@
     }
 
     render(wrap);
+    var stopParticles = UI.mountHeroParticles(heroCanvas);
+    app.teardown = stopParticles;
   }
 
   function quickPracticeCard() {
@@ -278,7 +293,7 @@
       el('option', { value: 'all', text: 'Todos los módulos (aleatorio)' })
     ]);
     bank.modules.filter(function (m) { return m.special !== 'escritura'; }).forEach(function (m) {
-      modSelect.appendChild(el('option', { value: m.id, text: m.icon + ' ' + m.name }));
+      modSelect.appendChild(el('option', { value: m.id, text: m.name }));
     });
 
     var countSelect = el('select', { class: 'form-select', id: 'quickCountSelect', 'aria-label': 'Cantidad de preguntas' }, [
@@ -330,22 +345,26 @@
     ]);
   }
 
-  function essayCard(m) {
+  function essayCard(m, staggerIdx) {
     var data = window.SPBank.loaded().essays || { prompts: [] };
-    return el('article', { class: 'module-card', style: '--module-color:' + (m.color || '#7c4a2d') }, [
+    return el('article', {
+      class: 'module-card',
+      style: '--module-color:' + (m.color || '#7c4a2d') + ';--i:' + (staggerIdx || 0)
+    }, [
       el('div', { class: 'module-card__top' }, [
-        el('div', { class: 'module-card__icon', text: m.icon }),
+        el('div', { class: 'module-card__icon' }, [UI.icon(m.icon)]),
         el('div', null, [
           el('h3', { text: m.name }),
           el('div', { class: 'module-card__meta' }, [
             UI.groupBadge(m.group),
-            el('span', { text: (data.prompts || []).length + ' temas oficiales' })
+            el('span', { text: (data.prompts || []).length + ' temas' })
           ])
         ])
       ]),
       el('p', { class: 'module-card__desc', text: m.desc }),
+      el('div', { class: 'module-card__idle', text: '10 min planeación · 30 min redacción' }),
       el('div', { class: 'module-card__actions' }, [
-        btn('Ir al taller', 'btn btn--sm', function () { navigate('#/escritura'); })
+        btn('Abrir taller', 'btn btn--sm', function () { navigate('#/escritura'); })
       ])
     ]);
   }
@@ -358,8 +377,8 @@
     var wrap = el('div');
 
     wrap.appendChild(el('div', { class: 'section__head' }, [
-      el('h1', { text: 'Preguntas explicadas oficialmente por el ICFES' }),
-      el('p', { text: 'Explora los ' + allExp.length + ' ejemplos oficiales publicados con dificultad declarada, justificación de la clave válida y análisis de cada distractor.' })
+      el('h1', { text: 'Preguntas explicadas' }),
+      el('p', { text: allExp.length + ' reactivos con dificultad declarada, clave justificada y análisis de distractores.' })
     ]));
 
     var modSelect = el('select', { class: 'form-select', style: 'max-width:280px', 'aria-label': 'Filtrar por módulo' }, [
@@ -367,7 +386,7 @@
     ]);
     bank.modules.filter(function (m) { return m.special !== 'escritura'; }).forEach(function (m) {
       var cnt = allExp.filter(function (q) { return q.moduleId === m.id; }).length;
-      if (cnt) modSelect.appendChild(el('option', { value: m.id, text: m.icon + ' ' + m.name + ' (' + cnt + ')' }));
+      if (cnt) modSelect.appendChild(el('option', { value: m.id, text: m.name + ' (' + cnt + ')' }));
     });
 
     var diffSelect = el('select', { class: 'form-select', style: 'max-width:220px', 'aria-label': 'Filtrar por dificultad' }, [
@@ -411,8 +430,8 @@
         var card = el('article', { class: 'qcard' });
         card.appendChild(el('div', { class: 'qcard__head' }, [
           el('span', { class: 'qcard__num', text: 'Ítem #' + q.number }),
-          el('span', { class: 'badge badge--gen', text: q.moduleIcon + ' ' + q.moduleName }),
-          el('span', { class: 'badge badge--accent', text: 'Explicada ICFES' }),
+          el('span', { class: 'badge badge--gen' }, [UI.icon(q.moduleIcon, 'ui-icon--sm'), el('span', { text: q.moduleName })]),
+          el('span', { class: 'badge badge--accent', text: 'Explicada' }),
           q.difficulty ? el('span', { class: 'badge ' + (q.difficulty === 'alta' ? 'badge--warn' : 'badge--muted'), text: 'Dificultad ' + q.difficulty }) : null
         ]));
 
@@ -436,17 +455,15 @@
         var fbBox = el('div', { class: 'feedback feedback--ok' }, [
           el('div', { class: 'feedback__head' }, [
             el('div', { class: 'feedback__head-top' }, [
-              el('span', { text: '✔ Clave oficial ICFES: Opción ' + (q.correct || '—') })
+              UI.icon('check', 'ui-icon--sm'),
+              el('span', { text: 'Clave: Opción ' + (q.correct || '—') })
             ]),
             el('div', { class: 'feedback__head-sub', text: 'Competencia: ' + q.competency })
           ])
         ]);
         var fbBody = el('div', { class: 'feedback__body' });
         if (q.conceptTip) {
-          fbBody.appendChild(el('div', { class: 'concept-tip' }, [
-            el('strong', { text: '💡 ' + q.conceptTip.title }),
-            el('p', { text: q.conceptTip.body })
-          ]));
+          fbBody.appendChild(UI.conceptTipBox(q.conceptTip));
         }
         if (q.generalFeedback) {
           fbBody.appendChild(el('div', { class: 'feedback__block' }, [
@@ -508,11 +525,11 @@
     var acc = totalAnswered ? Math.round(totalCorrect / totalAnswered * 100) : null;
     var failedIds = window.SPStore.failedQuestionIds();
 
-    wrap.appendChild(el('div', { class: 'grid grid--4 section' }, [
-      el('div', { class: 'card' }, [UI.statBlock(distinct + '/' + allQ.length, 'Preguntas trabajadas')]),
-      el('div', { class: 'card' }, [UI.statBlock(totalAnswered, 'Respuestas registradas')]),
-      el('div', { class: 'card' }, [UI.statBlock(acc == null ? '—' : acc + ' %', 'Acierto acumulado')]),
-      el('div', { class: 'card' }, [UI.statBlock(failedIds.length, 'Fallos por dominar')])
+    wrap.appendChild(el('div', { class: 'kpi-strip section' }, [
+      el('div', { class: 'kpi-strip__cell' }, [UI.statBlock(distinct + '/' + allQ.length, 'Trabajadas')]),
+      el('div', { class: 'kpi-strip__cell' }, [UI.statBlock(totalAnswered, 'Respuestas')]),
+      el('div', { class: 'kpi-strip__cell' }, [UI.statBlock(acc == null ? '—' : acc + ' %', 'Acierto global')]),
+      el('div', { class: 'kpi-strip__cell' }, [UI.statBlock(failedIds.length, 'Fallos activos')])
     ]));
 
     /* Banco de fallos activos */
@@ -541,7 +558,7 @@
         if (!q) return;
         errList.appendChild(el('div', { class: 'notice notice--bad' }, [
           el('div', { class: 'row row--between' }, [
-            el('strong', { text: q.moduleIcon + ' ' + q.moduleName + ' — Pregunta ' + q.number }),
+            el('strong', { class: 'inline-with-icon' }, [UI.icon(q.moduleIcon, 'ui-icon--sm'), el('span', { text: q.moduleName + ' — Pregunta ' + q.number })]),
             el('span', { class: 'badge badge--ok', text: 'Clave: ' + (q.correct || '—') })
           ]),
           el('p', { class: 'small', style: 'margin:6px 0 0', text: q.stem.slice(0, 160) + (q.stem.length > 160 ? '…' : '') })
@@ -707,7 +724,7 @@
         accuracy = ms.accuracy;
       }
       var holder = el('div', { style: 'margin-top:16px' }, [
-        el('h3', { text: r.module.icon + '  ' + r.module.name })
+        el('h3', { class: 'inline-with-icon' }, [UI.icon(r.module.icon), el('span', { text: r.module.name })])
       ]);
 
       var table = el('table', { class: 'data' });
@@ -750,12 +767,12 @@
     var wrap = el('div');
 
     wrap.appendChild(el('div', { class: 'section__head' }, [
-      el('h1', { text: 'Material oficial de estudio ICFES' }),
-      el('p', { text: 'Los 24 documentos oficiales usados para construir este banco (cuadernillos, preguntas explicadas, infografías, marcos de referencia y niveles de desempeño).' })
+      el('h1', { text: 'Material de referencia' }),
+      el('p', { text: '24 documentos públicos usados como fuente (cuadernillos, ejemplos explicados, infografías y marcos).' })
     ]));
 
     wrap.appendChild(UI.requirementNote(
-      'Los PDF se abren directamente en <a href="https://www.icfes.gov.co" target="_blank" rel="noopener noreferrer">icfes.gov.co</a> en una pestaña nueva. Así el repositorio se mantiene liviano y siempre consultas la fuente oficial.'
+      'Los PDF abren directamente en <a href="https://www.icfes.gov.co" target="_blank" rel="noopener noreferrer">icfes.gov.co</a> en una pestaña nueva.'
     ));
 
     var filters = [
@@ -766,7 +783,7 @@
       { id: 'Marco', label: 'Marcos y Niveles' }
     ];
     var activeFilter = 'all';
-    var filterBar = el('div', { class: 'row section', style: 'margin-top:20px' });
+    var filterBar = el('div', { class: 'filter-scroll section', style: 'margin-top:16px' });
     var gridHost = el('div', { class: 'resource-grid section' });
 
     function paintResources() {
@@ -786,7 +803,7 @@
         }, [
           r.image
             ? el('img', { src: r.image, alt: 'Vista previa de ' + r.title, loading: 'lazy' })
-            : el('span', { style: 'font-size:2.6rem', text: '📄' })
+            : UI.icon('doc', 'ui-icon--lg')
         ]);
 
         var linkBtn = el('a', {
@@ -840,19 +857,19 @@
 
     /* Estrategias clave para el día de la prueba */
     wrap.appendChild(el('section', { class: 'card section' }, [
-      el('h2', { text: 'Estrategias clave para el día del examen' }),
+      el('h2', { text: 'Estrategias para el día de la prueba' }),
       el('div', { class: 'grid grid--3' }, [
         el('div', { class: 'essay-criterion-card' }, [
-          el('h4', { text: '⏱️ Gestión del tiempo' }),
-          el('p', { class: 'small muted mb-0', text: 'Dispones en promedio de ~2 minutos por pregunta. Si un ítem te bloquea más de 2,5 minutos, márcalo y continúa.' })
+          el('h4', { class: 'inline-with-icon' }, [UI.icon('clock', 'ui-icon--sm'), el('span', { text: 'Gestión del tiempo' })]),
+          el('p', { class: 'small muted mb-0', text: 'Calcula ~2 min por ítem. Si uno te frena más de 2,5 min, márcalo y sigue.' })
         ]),
         el('div', { class: 'essay-criterion-card' }, [
-          el('h4', { text: '🔍 Técnica de descarte' }),
-          el('p', { class: 'small muted mb-0', text: 'Descarta primero afirmaciones extremas («siempre», «nunca», «todos») o que agreguen ideas ausentes en el estímulo.' })
+          el('h4', { class: 'inline-with-icon' }, [UI.icon('target', 'ui-icon--sm'), el('span', { text: 'Técnica de descarte' })]),
+          el('p', { class: 'small muted mb-0', text: 'Elimina primero absolutos («siempre», «nunca») o ideas ajenas al estímulo.' })
         ]),
         el('div', { class: 'essay-criterion-card' }, [
-          el('h4', { text: '📊 Lectura de gráficas y tablas' }),
-          el('p', { class: 'small muted mb-0', text: 'Antes de operar números, lee el título, las unidades de medida, la escala de los ejes y las convenciones.' })
+          el('h4', { class: 'inline-with-icon' }, [UI.icon('chart', 'ui-icon--sm'), el('span', { text: 'Gráficas y tablas' })]),
+          el('p', { class: 'small muted mb-0', text: 'Antes de operar cifras, verifica título, unidades, escalas y convenciones.' })
         ])
       ])
     ]));
@@ -1070,10 +1087,13 @@
       var det = el('details', { class: 'review-item' });
       var tone = a.correct ? 'ok' : (a.chosenKey ? 'bad' : 'warn');
       det.appendChild(el('summary', null, [
-        el('span', { class: 'badge badge--' + tone, text: a.correct ? '✔ Correcta' : (a.chosenKey ? '✘ Incorrecta' : '— Sin responder') }),
+        el('span', { class: 'badge badge--' + tone }, [
+          a.correct ? UI.icon('check', 'ui-icon--sm') : (a.chosenKey ? UI.icon('x', 'ui-icon--sm') : null),
+          el('span', { text: a.correct ? 'Correcta' : (a.chosenKey ? 'Incorrecta' : 'Sin responder') })
+        ]),
         el('span', { text: 'Pregunta ' + a.number }),
         el('span', { class: 'small muted', text: q ? q.moduleName : '' }),
-        el('span', { class: 'small muted', text: 'Tu respuesta: ' + (a.chosenKey || '—') + ' · Correcta: ' + (q && q.correct ? q.correct : '—') })
+        el('span', { class: 'small muted', text: 'Tu respuesta: ' + (a.chosenKey || '—') + ' · Clave: ' + (q && q.correct ? q.correct : '—') })
       ]));
 
       var body = el('div', { class: 'review-item__body' });
@@ -1105,15 +1125,13 @@
       var fbWrap = el('div', { class: 'feedback ' + (a.correct ? 'feedback--ok' : 'feedback--bad') });
       fbWrap.appendChild(el('div', { class: 'feedback__head' }, [
         el('div', { class: 'feedback__head-top' }, [
-          el('span', { text: a.correct ? '✔ Respondiste correctamente (' + a.chosenKey + ')' : (a.chosenKey ? '✘ Elegiste (' + a.chosenKey + '), correcta (' + q.correct + ')' : '— No respondiste (correcta ' + q.correct + ')') })
+          a.correct ? UI.icon('check', 'ui-icon--sm') : UI.icon('x', 'ui-icon--sm'),
+          el('span', { text: a.correct ? 'Respondiste correctamente (' + a.chosenKey + ')' : (a.chosenKey ? 'Elegiste (' + a.chosenKey + '), clave (' + q.correct + ')' : 'Sin respuesta (clave ' + q.correct + ')') })
         ])
       ]));
       var fbBody = el('div', { class: 'feedback__body' });
       if (fb.conceptTip) {
-        fbBody.appendChild(el('div', { class: 'concept-tip' }, [
-          el('strong', { text: '💡 ' + fb.conceptTip.title }),
-          el('p', { text: fb.conceptTip.body })
-        ]));
+        fbBody.appendChild(UI.conceptTipBox(fb.conceptTip));
       }
       var correctOpt = fb.byOption.filter(function (o) { return o.key === q.correct; })[0];
       var explain = (correctOpt && correctOpt.feedback) || q.generalFeedback;

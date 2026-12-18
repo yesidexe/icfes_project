@@ -1,4 +1,4 @@
-# Especificación del banco de preguntas (SaberPro Master)
+# Especificación del banco de preguntas (Criterio)
 
 Este documento es la fuente de verdad para el formato de los datos. Todo archivo
 `.json` que se produzca debe cumplir este esquema.

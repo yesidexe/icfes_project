@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ==========================================================================
-   test/run-tests.js — suite integral sin navegador para SaberPro Master.
+   test/run-tests.js — suite integral sin navegador para Criterio.
    Verifica integridad del banco de 196 preguntas, corrección de claves de
    regresión, mejoras de UX, SPA en 7 rutas, Práctica (sueltas + bloques),
    Simulacro (bloqueo + reanudación + <dialog>), Modo oscuro, Audio,

@@ -28,7 +28,7 @@
 
     wrap.appendChild(el('div', { class: 'section__head' }, [
       el('h1', { text: 'Taller de Comunicación Escrita' }),
-      el('p', { text: 'Practica la redacción argumentativa con los temas oficiales del ICFES, tiempos reales (10 min de planeación + 30 min de redacción), analizador automático de estructura y rúbrica oficial.' })
+      el('p', { text: 'Redacción argumentativa cronometrada (10 min planeación + 30 min escritura) con diagnóstico estructural y rúbrica.' })
     ]));
 
     if (!data.prompts.length) {
@@ -41,7 +41,7 @@
     data.prompts.forEach(function (p) {
       grid.appendChild(el('div', { class: 'module-card' }, [
         el('div', { class: 'module-card__top' }, [
-          el('div', { class: 'module-card__icon', text: '✍️' }),
+          el('div', { class: 'module-card__icon' }, [UI.icon('pen')]),
           el('div', null, [
             el('h3', { text: p.topic || ('Tema ' + p.number) }),
             el('div', { class: 'module-card__meta' }, [
@@ -147,7 +147,7 @@
 
   function downloadText(essay) {
     var header = [
-      'SaberPro Master — Módulo de Comunicación escrita',
+      'Criterio — Módulo de Comunicación escrita',
       'Tema: ' + (essay.topic || ''),
       'Pregunta: ' + (essay.question || ''),
       'Fecha: ' + new Date(essay.date).toLocaleString('es-CO'),
@@ -215,13 +215,16 @@
     function updateCounter() {
       var w = wordCount(textarea.value);
       counter.className = w >= RECOMMENDED_WORDS ? 'small' : 'small muted';
-      counter.textContent = w + ' palabras' + (w >= RECOMMENDED_WORDS ? ' ✔' : ' (recomendado: ' + RECOMMENDED_WORDS + ' o más)');
+      counter.textContent = w + ' palabras' + (w >= RECOMMENDED_WORDS ? ' · meta alcanzada' : ' (sugerido: ' + RECOMMENDED_WORDS + '+)');
     }
     textarea.addEventListener('input', UI.debounce(updateCounter, 150));
 
     var analysisHost = el('div', { style: 'margin-top:16px' });
 
-    var analyzeBtn = el('button', { class: 'btn btn--ghost', type: 'button', text: 'Analizar estructura automáticamente' });
+    var analyzeBtn = el('button', { class: 'btn btn--ghost', type: 'button' }, [
+      UI.icon('spark', 'ui-icon--sm'),
+      el('span', { text: 'Diagnosticar estructura' })
+    ]);
     analyzeBtn.addEventListener('click', function () {
       var text = textarea.value.trim();
       if (wordCount(text) < 15) { UI.toast('Escribe al menos 15 palabras para ejecutar el diagnóstico.'); return; }
@@ -424,25 +427,54 @@
     var badgeTone = { logrado: 'ok', parcial: 'warn', por_mejorar: 'bad' };
     var badgeLabel = { logrado: 'Logrado', parcial: 'Parcial', por_mejorar: 'Por mejorar' };
 
-    var box = el('div', { class: 'notice', style: 'margin-top:8px' }, [
+    var box = el('div', { class: 'essay-scorecard' }, [
       el('div', { class: 'row row--between' }, [
-        el('strong', { text: 'Diagnóstico estructural: ' + res.band }),
-        el('span', { class: 'small muted', text: res.word_count + ' palabras · ' + res.paragraph_count + ' párrafo(s)' })
-      ]),
-      el('p', { class: 'small muted', style: 'margin-top:4px', text: res.disclaimer })
+        el('strong', { class: 'inline-with-icon' }, [
+          UI.icon('spark', 'ui-icon--sm'),
+          el('span', { text: 'Diagnóstico estructural · ' + res.band })
+        ]),
+        res.icfes_level_label ? UI.badge(res.icfes_level_label, res.icfes_level >= 3 ? 'ok' : (res.icfes_level === 2 ? 'warn' : 'muted')) : null
+      ])
     ]);
+
+    var metrics = el('div', { class: 'essay-scorecard__metrics' }, [
+      UI.statBlock(res.score_300 ? (res.score_300 + ' / 300') : res.band, 'Proyección orientativa'),
+      UI.statBlock(res.word_count + ' pal.', res.paragraph_count + ' párrafo(s)'),
+      UI.statBlock((res.connectors_found || []).length, 'Conectores lógicos'),
+      UI.statBlock((res.lexical_diversity != null ? res.lexical_diversity + ' %' : '—'), 'Diversidad léxica')
+    ]);
+    box.appendChild(metrics);
+
+    var signals = el('div', { class: 'row', style: 'gap:6px;margin-bottom:8px' }, [
+      UI.badge(res.has_counterargument ? 'Con contraargumento' : 'Sin contraargumento', res.has_counterargument ? 'ok' : 'muted'),
+      UI.badge(res.has_evidence ? 'Con evidencia / ejemplo' : 'Falta ejemplo concreto', res.has_evidence ? 'ok' : 'warn')
+    ]);
+    box.appendChild(signals);
 
     var grid = el('div', { class: 'essay-analysis-grid' });
     (res.criteria || []).forEach(function (c) {
+      var pct = c.score != null ? c.score : (c.status === 'logrado' ? 100 : (c.status === 'parcial' ? 58 : 22));
       grid.appendChild(el('div', { class: 'essay-criterion-card' }, [
         el('div', { class: 'row row--between', style: 'margin-bottom:6px' }, [
           el('strong', { class: 'small', text: c.criterion }),
           UI.badge(badgeLabel[c.status] || c.status, badgeTone[c.status] || 'muted')
         ]),
+        el('div', { style: 'margin-bottom:8px' }, [UI.pctBar(pct, badgeTone[c.status] || 'warn')]),
         el('p', { class: 'small muted mb-0', text: c.detail })
       ]));
     });
     box.appendChild(grid);
+
+    if (Array.isArray(res.next_steps) && res.next_steps.length) {
+      var stepsList = el('ul', { class: 'small', style: 'margin:12px 0 4px;padding-left:18px' });
+      res.next_steps.forEach(function (st) { stepsList.appendChild(el('li', { text: st })); });
+      box.appendChild(el('div', { style: 'margin-top:12px' }, [
+        el('strong', { class: 'small', text: 'Prioridad de mejora:' }),
+        stepsList
+      ]));
+    }
+
+    box.appendChild(el('p', { class: 'small muted mb-0', style: 'margin-top:8px', text: res.disclaimer }));
     host.appendChild(box);
   }
 

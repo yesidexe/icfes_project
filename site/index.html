@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaberPro Master</title>
-<meta name="description" content="Simulador académico para las pruebas ICFES Saber Pro con 196 preguntas oficiales, retroalimentación pedagógica detallada, tablas semánticas, figuras HD, tema claro/oscuro y taller de escritura.">
+<title>Criterio — Simulador no oficial Saber Pro</title>
+<meta name="description" content="Simulador académico independiente y no oficial para practicar las pruebas Saber Pro con 196 preguntas públicas del ICFES, simulacro cronometrado y taller de escritura.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -16,37 +16,119 @@
 <body>
 
 <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
-  <symbol id="logo-saberpro" viewBox="0 0 64 64">
-    <polygon points="32,10 57,22 32,34 7,22" fill="currentColor"/>
-    <path d="M18 27 V39 c0 5.2 6.3 9 14 9 s14-3.8 14-9 V27 L32 34 Z" fill="currentColor" opacity=".82"/>
-    <path d="M57 22 v14" stroke="#e09634" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-    <circle cx="57" cy="39" r="3.2" fill="#e09634"/>
+  <symbol id="logo-criterio" viewBox="0 0 64 64">
+    <path d="M32 10 L51 32 L32 54 L13 32 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M32 19 L43 32 L32 45" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
+    <circle cx="32" cy="32" r="5" fill="#e09634"/>
   </symbol>
-  <symbol id="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
     <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
   </symbol>
-  <symbol id="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="4"/>
     <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
   </symbol>
-  <symbol id="ic-vol-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="ic-vol-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
     <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
     <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
     <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
   </symbol>
-  <symbol id="ic-vol-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="ic-vol-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
     <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
     <line x1="22" y1="9" x2="16" y2="15"/>
     <line x1="16" y1="9" x2="22" y2="15"/>
   </symbol>
-  <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
     <line x1="4" y1="7" x2="20" y2="7"/>
     <line x1="4" y1="12" x2="20" y2="12"/>
     <line x1="4" y1="17" x2="20" y2="17"/>
   </symbol>
-  <symbol id="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
     <line x1="18" y1="6" x2="6" y2="18"/>
     <line x1="6" y1="6" x2="18" y2="18"/>
+  </symbol>
+  <symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 4.5A2.5 2.5 0 0 1 4.5 2H11v18H4.5A2.5 2.5 0 0 0 2 22.5z"/>
+    <path d="M22 4.5A2.5 2.5 0 0 0 19.5 2H13v18h6.5a2.5 2.5 0 0 1 2.5 2.5z"/>
+  </symbol>
+  <symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 3v18h18"/>
+    <rect x="7" y="12" width="3" height="5" rx="1"/>
+    <rect x="12.5" y="8" width="3" height="9" rx="1"/>
+    <rect x="18" y="5" width="3" height="12" rx="1"/>
+  </symbol>
+  <symbol id="ic-scales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3v18M8 21h8M4 7h16"/>
+    <path d="M5 7l-2.5 6a3 3 0 0 0 5 0z"/>
+    <path d="M19 7l-2.5 6a3 3 0 0 0 5 0z"/>
+  </symbol>
+  <symbol id="ic-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+    <path d="M2 2l7.586 7.586"/>
+    <circle cx="11" cy="11" r="2"/>
+  </symbol>
+  <symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.5"/>
+    <path d="M2.5 12h19"/>
+    <path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19"/>
+  </symbol>
+  <symbol id="ic-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 3h6M10 3v6.2L4.8 18a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9.2V3"/>
+    <path d="M7.2 15h9.6"/>
+  </symbol>
+  <symbol id="ic-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="16 18 22 12 16 6"/>
+    <polyline points="8 6 2 12 8 18"/>
+    <line x1="14" y1="4" x2="10" y2="20"/>
+  </symbol>
+  <symbol id="ic-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.5"/>
+    <polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"/>
+  </symbol>
+  <symbol id="ic-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 18h6M10 22h4"/>
+    <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/>
+  </symbol>
+  <symbol id="ic-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+    <polyline points="14 2 14 8 20 8"/>
+    <line x1="8" y1="13" x2="16" y2="13"/>
+    <line x1="8" y1="17" x2="13" y2="17"/>
+  </symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.5"/>
+    <polyline points="12 7 12 12 15.5 14"/>
+  </symbol>
+  <symbol id="ic-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.5"/>
+    <circle cx="12" cy="12" r="5.5"/>
+    <circle cx="12" cy="12" r="1.5"/>
+  </symbol>
+  <symbol id="ic-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3v18"/>
+    <path d="M5 4h13l-2.5 4.5L18 13H5"/>
+  </symbol>
+  <symbol id="ic-flag-fill" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3v18"/>
+    <path d="M5 4h13l-2.5 4.5L18 13H5z"/>
+  </symbol>
+  <symbol id="ic-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+    <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+    <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+    <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+  </symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="20 6 9 17 4 12"/>
+  </symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="18" y1="6" x2="6" y2="18"/>
+    <line x1="6" y1="6" x2="18" y2="18"/>
+  </symbol>
+  <symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/>
+    <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>
   </symbol>
 </svg>
 
@@ -56,11 +138,11 @@
   <div class="topbar__inner">
     <a class="brand" href="#/" data-nav>
       <span class="brand__badge" aria-hidden="true">
-        <svg class="brand__mark" focusable="false"><use href="#logo-saberpro"></use></svg>
+        <svg class="brand__mark" focusable="false"><use href="#logo-criterio"></use></svg>
       </span>
       <span class="brand__text">
-        <strong>SaberPro Master</strong>
-        <small>Simulador oficial ICFES</small>
+        <strong>Criterio</strong>
+        <small>Simulador no oficial · Saber Pro</small>
       </span>
     </a>
 
@@ -107,14 +189,13 @@
 <footer class="footer">
   <div class="footer__inner">
     <p>
-      <strong>SaberPro Master</strong> — herramienta académica sin ánimo de lucro.
-      Las preguntas, claves y criterios provienen de publicaciones oficiales del
-      <a href="https://www.icfes.gov.co" target="_blank" rel="noopener noreferrer">ICFES</a>,
-      usadas exclusivamente con fines de estudio.
+      <strong>Criterio</strong> — simulador académico independiente y <strong>no oficial</strong>, sin afiliación con el
+      <a href="https://www.icfes.gov.co" target="_blank" rel="noopener noreferrer">ICFES</a>.
+      Los reactivos y rúbricas provienen de cuadernillos públicos usados con fines exclusivos de estudio.
     </p>
     <p class="footer__meta">
-      Los puntajes mostrados son <strong>estimaciones orientativas de práctica</strong> y no reemplazan el modelo psicométrico oficial.
-      <span id="storageWarn" hidden class="warn-inline">Tu navegador bloqueó el almacenamiento local: el progreso no se guardará.</span>
+      Puntajes y diagnósticos orientativos; no sustituyen la calificación psicométrica oficial.
+      <span id="storageWarn" hidden class="warn-inline">Almacenamiento local bloqueado: el progreso no se guardará.</span>
       <span class="footer__status" id="syncModeBadge" hidden></span>
       <span class="footer__version" id="appVersion" hidden></span>
     </p>
@@ -125,7 +206,7 @@
   <div class="lightbox-box">
     <div class="lightbox-head">
       <strong id="lightboxTitle">Vista ampliada</strong>
-      <button type="button" class="btn btn--ghost btn--sm" id="lightboxClose" aria-label="Cerrar imagen">Cerrar ✕</button>
+      <button type="button" class="btn btn--ghost btn--sm" id="lightboxClose" aria-label="Cerrar imagen">Cerrar</button>
     </div>
     <div class="lightbox-body">
       <img id="lightboxImg" src="" alt="">

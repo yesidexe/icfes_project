@@ -30,7 +30,7 @@
     var wrap = el('div');
     wrap.appendChild(el('div', { class: 'section__head' }, [
       el('h1', { text: 'Simulacro cronometrado' }),
-      el('p', { text: 'Condiciones reales de examen: cronómetro regresivo, navegación libre, marcado de preguntas y cero retroalimentación hasta entregar la prueba.' })
+      el('p', { text: 'Reloj regresivo, navegación libre y resultados consolidados al entregar.' })
     ]));
 
     wrap.appendChild(UI.requirementNote(
@@ -82,7 +82,7 @@
       var box = el('label', { class: 'check' + (input.checked ? ' check--on' : ''), 'aria-disabled': qs.length ? null : 'true' }, [
         input,
         el('span', null, [
-          el('span', { class: 'check__label', text: m.icon + '  ' + m.name }),
+          el('span', { class: 'check__label' }, [UI.icon(m.icon, 'ui-icon--sm'), el('span', { text: m.name })]),
           el('span', { class: 'check__hint', text: qs.length + ' preguntas · ' + window.SPBank.groupLabel(m.group) })
         ])
       ]);
@@ -226,7 +226,7 @@
     Object.keys(perModule).forEach(function (mid) {
       var m = window.SPBank.moduleById(mid);
       list.appendChild(el('li', null, [
-        el('span', { text: m.icon + ' ' + m.name }),
+        el('span', { class: 'inline-with-icon' }, [UI.icon(m.icon, 'ui-icon--sm'), el('span', { text: m.name })]),
         el('strong', { text: perModule[mid] + ' preguntas' })
       ]));
     });
@@ -237,7 +237,7 @@
         el('p', { class: 'mb-0', html: 'Vas a responder <strong>' + chosen.length + ' preguntas</strong> en <strong>' + state.minutes + ' minutos</strong>. El cronómetro inicia cuando pulses «Comenzar simulacro».' }),
         list,
         el('div', { class: 'notice' }, [
-          el('p', { class: 'mb-0', text: 'Consejo: si una pregunta te bloquea, márcala con ☆ (tecla M o F) y sigue. Vuelve al final desde el navegador lateral.' })
+          el('p', { class: 'mb-0', text: 'Consejo: si un ítem te frena, usa «Marcar» (tecla M o F) y retómalo al final desde el mapa.' })
         ])
       ]),
       el('div', { class: 'row', style: 'margin-top:24px' }, [

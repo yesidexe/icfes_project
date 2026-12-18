@@ -37,6 +37,7 @@
 
     var timerId = null;
     var root = null;
+    var mobileMapOpen = false;
     var optionOrder = Object.create(null);
 
     function optionsFor(q) {
@@ -206,9 +207,9 @@
           text: 'Pregunta ' + primera.number + ' - ' + questions[b.items[b.items.length - 1]].number
         }),
         window.SPUI.groupBadge(primera.group),
-        el('span', { class: 'badge badge--muted', text: primera.moduleIcon + ' ' + primera.moduleName }),
+        el('span', { class: 'badge badge--muted' }, [window.SPUI.icon(primera.moduleIcon, 'ui-icon--sm'), el('span', { text: primera.moduleName })]),
         primera.sourceKind === 'ejemplos_explicados'
-          ? el('span', { class: 'badge badge--accent', text: 'Explicada ICFES' })
+          ? el('span', { class: 'badge badge--accent', text: 'Explicada' })
           : (primera.year ? el('span', { class: 'badge badge--muted', text: 'Cuadernillo ' + primera.year }) : null),
         revelado
           ? (function () {
@@ -225,7 +226,8 @@
       ]);
 
       var card = el('div', { class: 'qcard' }, [head, body, foot]);
-      var view = el('div', { class: 'runner' }, [card, aside()]);
+      var mainCol = el('div', null, [mobileHud(), card]);
+      var view = el('div', { class: 'runner' }, [mainCol, aside()]);
       if (root) { root.innerHTML = ''; root.appendChild(view); }
       return view;
     }
@@ -249,10 +251,7 @@
         caja.appendChild(el('p', { class: 'mb-0', text: (!fb.correct ? 'Por qué es correcta: ' : '') + explica }));
       }
       if (fb.conceptTip) {
-        caja.appendChild(el('div', { class: 'concept-tip', style: 'margin-top:8px;margin-bottom:0' }, [
-          el('strong', { text: '💡 ' + fb.conceptTip.title }),
-          el('p', { text: fb.conceptTip.body })
-        ]));
+        caja.appendChild(window.SPUI.conceptTipBox(fb.conceptTip, 'margin-top:8px;margin-bottom:0'));
       }
       return caja;
     }
@@ -331,7 +330,7 @@
           el('span', { class: 'option__key', 'aria-hidden': 'true', text: opt.key }),
           el('span', { class: 'option__text', html: opt.text.split('\n').map(esc).join('<br>') }),
           (isChosen && !revelar)
-            ? el('span', { class: 'option__check', 'aria-hidden': 'true', text: '✓ tu respuesta' })
+            ? el('span', { class: 'option__check', 'aria-hidden': 'true' }, [window.SPUI.icon('check', 'ui-icon--sm'), el('span', { text: 'tu respuesta' })])
             : null
         ]);
 
@@ -377,9 +376,11 @@
 
       var flagBtn = el('button', {
         class: 'btn btn--ghost', type: 'button',
-        text: state.flagged[q.id] ? '★ Marcada' : '☆ Marcar',
         'aria-pressed': state.flagged[q.id] ? 'true' : 'false'
-      });
+      }, [
+        window.SPUI.icon(state.flagged[q.id] ? 'flag-fill' : 'flag', 'ui-icon--sm'),
+        el('span', { text: state.flagged[q.id] ? 'Marcada' : 'Marcar' })
+      ]);
       flagBtn.addEventListener('click', function () {
         if (state.flagged[q.id]) delete state.flagged[q.id];
         else state.flagged[q.id] = true;
@@ -428,9 +429,9 @@
       var head = el('div', { class: 'qcard__head' }, [
         el('span', { class: 'qcard__num', text: 'Pregunta ' + (state.index + 1) + ' de ' + questions.length }),
         window.SPUI.groupBadge(q.group),
-        el('span', { class: 'badge badge--muted', text: q.moduleIcon + ' ' + q.moduleName }),
+        el('span', { class: 'badge badge--muted' }, [window.SPUI.icon(q.moduleIcon, 'ui-icon--sm'), el('span', { text: q.moduleName })]),
         q.sourceKind === 'ejemplos_explicados'
-          ? el('span', { class: 'badge badge--accent', text: 'Explicada ICFES' })
+          ? el('span', { class: 'badge badge--accent', text: 'Explicada' })
           : (q.year ? el('span', { class: 'badge badge--muted', text: 'Cuadernillo ' + q.year }) : null),
         q.difficulty ? el('span', {
           class: 'badge ' + (q.difficulty === 'alta' ? 'badge--warn' : 'badge--muted'),
@@ -439,9 +440,49 @@
       ]);
 
       var card = el('div', { class: 'qcard' }, [head, body, foot]);
-      var view = el('div', { class: 'runner' }, [card, aside()]);
+      var mainCol = el('div', null, [mobileHud(), card]);
+      var view = el('div', { class: 'runner' }, [mainCol, aside()]);
       if (root) { root.innerHTML = ''; root.appendChild(view); }
       return view;
+    }
+
+    function mobileHud() {
+      var answered = questions.filter(function (qq) {
+        var a = state.answers[qq.id];
+        return !!(a && (a.locked || !immediate));
+      }).length;
+      var meta = el('div', { class: 'runner-hud__meta' }, [
+        el('span', { text: 'Avance: ' + answered + ' / ' + questions.length })
+      ]);
+      if (state.remaining != null) {
+        meta.appendChild(el('span', {
+          class: 'runner-hud__clock' + (state.remaining <= 60 ? ' timer--low' : ''),
+          id: 'clockMobile',
+          text: window.SPScoring.formatClock(state.remaining)
+        }));
+      }
+      var drawer = el('div', { class: 'runner-hud__drawer' + (mobileMapOpen ? '' : ' hidden') }, [
+        navGrid(function () { mobileMapOpen = false; })
+      ]);
+      var mapBtn = el('button', {
+        class: 'btn btn--ghost btn--sm',
+        type: 'button',
+        'aria-expanded': mobileMapOpen ? 'true' : 'false'
+      }, [
+        window.SPUI.icon('map', 'ui-icon--sm'),
+        el('span', { text: mobileMapOpen ? 'Cerrar mapa' : 'Mapa' })
+      ]);
+      mapBtn.addEventListener('click', function () {
+        mobileMapOpen = !mobileMapOpen;
+        drawer.classList.toggle('hidden', !mobileMapOpen);
+        mapBtn.setAttribute('aria-expanded', mobileMapOpen ? 'true' : 'false');
+        var sp = mapBtn.querySelector && mapBtn.querySelector('span:last-child');
+        if (sp) sp.textContent = mobileMapOpen ? 'Cerrar mapa' : 'Mapa';
+      });
+      return el('div', { class: 'runner-hud' }, [
+        el('div', { class: 'runner-hud__bar' }, [meta, mapBtn]),
+        drawer
+      ]);
     }
 
     function aside() {
@@ -504,7 +545,7 @@
       return el('div', { class: 'runner__aside' }, panels);
     }
 
-    function navGrid() {
+    function navGrid(onNavigate) {
       var grid = el('div', { class: 'qnav' });
       var actual = bloqueDe[state.index];
 
@@ -535,7 +576,10 @@
           class: cls, type: 'button', text: etiqueta,
           title: esGrupo ? 'Texto con ' + indices.length + ' preguntas' : 'Ir a la pregunta ' + etiqueta
         });
-        btn.addEventListener('click', function () { irABloque(bi); });
+        btn.addEventListener('click', function () {
+          if (onNavigate) onNavigate();
+          irABloque(bi);
+        });
         grid.appendChild(btn);
       });
       return grid;
@@ -551,8 +595,9 @@
 
       wrap.appendChild(el('div', { class: 'feedback__head' }, [
         el('div', { class: 'feedback__head-top' }, [
-          el('span', { text: fb.correct ? '✔ ¡Correcto!' : '✘ Incorrecto' }),
-          !fb.correct && fb.correctKey ? el('span', { class: 'badge badge--ok', text: 'Correcta: ' + fb.correctKey }) : null
+          window.SPUI.icon(fb.correct ? 'check' : 'x', 'ui-icon--sm'),
+          el('span', { text: fb.correct ? '¡Correcto!' : 'Incorrecto' }),
+          !fb.correct && fb.correctKey ? el('span', { class: 'badge badge--ok', text: 'Clave: ' + fb.correctKey }) : null
         ]),
         el('div', { class: 'feedback__head-sub', text: headSub })
       ]));
@@ -560,10 +605,7 @@
       var body = el('div', { class: 'feedback__body' });
 
       if (fb.conceptTip) {
-        body.appendChild(el('div', { class: 'concept-tip' }, [
-          el('strong', { text: '💡 ' + fb.conceptTip.title }),
-          el('p', { text: fb.conceptTip.body })
-        ]));
+        body.appendChild(window.SPUI.conceptTipBox(fb.conceptTip));
       }
 
       if (!fb.correct) {
@@ -749,9 +791,15 @@
         state.remaining -= Math.round((now - last) / 1000);
         last = now;
         var clock = root && root.querySelector('#clock');
+        var clockMob = root && root.querySelector('#clockMobile');
+        var formatted = window.SPScoring.formatClock(state.remaining);
         if (clock) {
-          clock.textContent = window.SPScoring.formatClock(state.remaining);
+          clock.textContent = formatted;
           if (state.remaining <= 60) clock.classList.add('timer--low');
+        }
+        if (clockMob) {
+          clockMob.textContent = formatted;
+          if (state.remaining <= 60) clockMob.classList.add('timer--low');
         }
         if (state.remaining <= 0) {
           stopTimer();

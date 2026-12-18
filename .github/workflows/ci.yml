@@ -29,8 +29,9 @@ jobs:
           python3 tools/validate_bank.py
           python3 tools/check_figures.py
 
-      - name: Run WCAG AA contrast, layout, and SPA tests
+      - name: Run WCAG AA contrast, layout, backend, and SPA tests
         run: |
           node test/contrast-audit.js
           node test/layout-audit.js
           node test/run-tests.js
+          python3 test/backend-test.py

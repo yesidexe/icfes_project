@@ -1,5 +1,5 @@
 # ==============================================================================
-# SaberPro Master — .gitignore (Vercel + Git limpio)
+# Criterio — .gitignore (Vercel + Git limpio)
 # ==============================================================================
 
 # --- Entornos virtuales y compilación Python ---
@@ -17,6 +17,7 @@ __pycache__/
 *.db
 *.db-journal
 *.db-wal
+*.db-shm
 *.sqlite3
 
 # --- PDF originales del ICFES (~64 MB) ---

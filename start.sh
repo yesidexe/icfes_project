@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# start.sh — arranca SaberPro Master en http://localhost:8000
+# start.sh — arranca Criterio en http://localhost:8000
 #
 # Sincroniza work/data -> site/data, actualiza site/version.json y levanta
 # server.py (con API REST + SQLite local y soporte estático idéntico a Vercel).
@@ -34,7 +34,7 @@ es_este_proyecto() {
   titulo="$(curl -s --max-time 4 "http://localhost:${p}/" 2>/dev/null \
     | grep -o '<title>[^<]*</title>' || true)"
   case "$titulo" in
-    *"SaberPro Master"*) return 0 ;;
+    *"Criterio"*) return 0 ;;
     *) return 1 ;;
   esac
 }
@@ -105,7 +105,7 @@ fi
 
 export PORT="$PUERTO"
 cat <<EOF
-SaberPro Master — Dual-Mode (Estático + SQLite API)
+Criterio — Simulador no oficial Saber Pro (Estático + SQLite API)
 ---------------------------------------------------
 Sirviendo:  $SITE
 Dirección:  http://localhost:$PUERTO

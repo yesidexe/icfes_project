@@ -1,0 +1,1115 @@
+{
+  "module_id": "razonamiento_cuantitativo",
+  "module_name": "Razonamiento cuantitativo",
+  "source_pdf": "02_02_Cuadernillo_de_preguntas_razonamiento_cuantitativo_saber_pro_2018.pdf",
+  "year": 2018,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y la distribución de aquellos con magnitud mayor a 5,0.\n\nMagnitud   | 2001  | 2002  | 2003  | 2004  | 2005  | 2006  | 2007  | 2008  | 2009  | 2010  | Total por magnitud\n5,0 - 5,9  | 1.224 | 1.201 | 1.203 | 1.514 | 1.693 | 1.712 | 2.074 | 1.768 | 1.832 | 1.944 | 16.165\n6,0 - 6,9  |   121 |   127 |   140 |   141 |   140 |   142 |   121 |   168 |   151 |   151 | 1.459\n7,0 - 7,9  |    15 |    13 |    14 |    14 |    10 |     9 |    15 |    12 |    21 |    21 | 143\n8,0 - 8,9  |     1 |     0 |     1 |     1 |     1 |     2 |     1 |     0 |     1 |     1 | 12\nTotal por año (*) | 3.362 | 3.343 | 3.361 | 3.674 | 3.849 | 3.871 | 3.362 | 3.956 | 4.014 | 4.127 | 36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "Un sismólogo afirma que en cualquier año era más probable que hubiese sismos de baja que de alta magnitud. Según el registro histórico, la relación que justifica la opinión del sismólogo es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A mayor magnitud, mayor cantidad de sismos."
+        },
+        {
+          "key": "B",
+          "text": "A mayor magnitud, menor cantidad de sismos."
+        },
+        {
+          "key": "C",
+          "text": "A mayor cantidad de sismos, menor magnitud de estos."
+        },
+        {
+          "key": "D",
+          "text": "A mayor cantidad de sismos, mayor magnitud de estos."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La tabla muestra lo contrario: la fila de 5,0 a 5,9 suma 16.165 sismos, la de 6,0 a 6,9 suma 1.459, la de 7,0 a 7,9 suma 143 y la de 8,0 a 8,9 apenas 12.",
+        "B": "Al subir la magnitud, la cantidad total de sismos baja en cada rango (16.165, 1.459, 143 y 12), de modo que los de baja magnitud son los más frecuentes y por eso es más probable que ocurran.",
+        "C": "Invierte la relación al tomar la cantidad de sismos como punto de partida; el registro se organiza por magnitud y muestra que a mayor magnitud hay menos sismos.",
+        "D": "Los años con más sismos totales (2009 y 2010, con 4.014 y 4.127) no concentran los de mayor magnitud: los sismos de 8,0 a 8,9 nunca pasan de 2 en un año."
+      },
+      "general_feedback": "Basta comparar la columna “Total por magnitud”: 16.165; 1.459; 143 y 12. La frecuencia disminuye a medida que la magnitud aumenta, y eso respalda la opinión del sismólogo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "estadistica"
+      ],
+      "original_figure": "figures/rc_01_tabla.png"
+    },
+    {
+      "number": 2,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y la distribución de aquellos con magnitud mayor a 5,0.\n\nMagnitud   | 2001  | 2002  | 2003  | 2004  | 2005  | 2006  | 2007  | 2008  | 2009  | 2010  | Total por magnitud\n5,0 - 5,9  | 1.224 | 1.201 | 1.203 | 1.514 | 1.693 | 1.712 | 2.074 | 1.768 | 1.832 | 1.944 | 16.165\n6,0 - 6,9  |   121 |   127 |   140 |   141 |   140 |   142 |   121 |   168 |   151 |   151 | 1.459\n7,0 - 7,9  |    15 |    13 |    14 |    14 |    10 |     9 |    15 |    12 |    21 |    21 | 143\n8,0 - 8,9  |     1 |     0 |     1 |     1 |     1 |     2 |     1 |     0 |     1 |     1 | 12\nTotal por año (*) | 3.362 | 3.343 | 3.361 | 3.674 | 3.849 | 3.871 | 3.362 | 3.956 | 4.014 | 4.127 | 36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "A partir de los datos, una persona predice que en el 2011 se presentarán exactamente 173 sismos de magnitud igual o superior a 6,0 grados.\n\nQue suceda lo que esta persona predice es",
+      "options": [
+        {
+          "key": "A",
+          "text": "imposible, pues el número de sismos, de cualquier magnitud, ha ido disminuyendo desde 2007."
+        },
+        {
+          "key": "B",
+          "text": "poco probable, porque, de acuerdo con la tendencia, el número de sismos en el 2011 será mayor que 173."
+        },
+        {
+          "key": "C",
+          "text": "incierto, pues a partir del número de sismos de cualquier magnitud presentado en el pasado no se puede predecir el número de sismos futuros."
+        },
+        {
+          "key": "D",
+          "text": "seguro, pues la tendencia de los dos años anteriores a 2011 indica que se presentarán 151 sismos de magnitud entre 6,0 y 6,9; 21 de magnitud entre 7,0 y 7,9, y 1 de magnitud superior a 8,0."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El número de sismos de cualquier magnitud no disminuye desde 2007: pasó de 3.362 en 2007 a 3.956 en 2008, 4.014 en 2009 y 4.127 en 2010.",
+        "B": "La tendencia de los sismos de magnitud 6,0 o más es estable o descendente (168 en 2008, 151 en 2009 y 151 en 2010), así que no hay base para afirmar que en 2011 serán más de 173.",
+        "C": "La tabla recoge lo ocurrido entre 2001 y 2010; ningún registro histórico permite determinar cuántos sismos habrá en 2011, por lo que la predicción de un número exacto es incierta.",
+        "D": "Repetir los datos de 2010 (151 + 21 + 1 = 173) no garantiza que en 2011 vuelvan a darse esas mismas cantidades: es una coincidencia, no una certeza."
+      },
+      "general_feedback": "La suma 151 + 21 + 1 = 173 solo repite lo observado en 2010. Los datos de una década describen el pasado y no permiten asegurar el número exacto de sismos de un año futuro.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "estadistica",
+        "prediccion"
+      ],
+      "original_figure": "figures/rc_01_tabla.png",
+      "concept_tip": {
+        "title": "Concepto clave: Datos históricos vs. predicción determinista",
+        "body": "Un promedio o conteo histórico describe lo ocurrido en un periodo, pero no garantiza un valor exacto futuro en fenómenos aleatorios como los sismos."
+      }
+    },
+    {
+      "number": 3,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y la distribución de aquellos con magnitud mayor a 5,0.\n\nMagnitud   | 2001  | 2002  | 2003  | 2004  | 2005  | 2006  | 2007  | 2008  | 2009  | 2010  | Total por magnitud\n5,0 - 5,9  | 1.224 | 1.201 | 1.203 | 1.514 | 1.693 | 1.712 | 2.074 | 1.768 | 1.832 | 1.944 | 16.165\n6,0 - 6,9  |   121 |   127 |   140 |   141 |   140 |   142 |   121 |   168 |   151 |   151 | 1.459\n7,0 - 7,9  |    15 |    13 |    14 |    14 |    10 |     9 |    15 |    12 |    21 |    21 | 143\n8,0 - 8,9  |     1 |     0 |     1 |     1 |     1 |     2 |     1 |     0 |     1 |     1 | 12\nTotal por año (*) | 3.362 | 3.343 | 3.361 | 3.674 | 3.849 | 3.871 | 3.362 | 3.956 | 4.014 | 4.127 | 36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "¿Cuál de los siguientes cocientes permite estimar la cantidad de sismos mensuales?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Total de sismos sobre meses del año."
+        },
+        {
+          "key": "B",
+          "text": "Total de sismos por año sobre meses del año."
+        },
+        {
+          "key": "C",
+          "text": "Total de sismos por año sobre días del año."
+        },
+        {
+          "key": "D",
+          "text": "Total de sismos sobre su magnitud."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El cociente correcto usa el total de un año; si se divide el total de la década (36.919) entre 12 se obtiene un promedio mensual del decenio, no la cantidad mensual de un año.",
+        "B": "La tabla da el total de sismos de cada año, así que dividir ese total entre los 12 meses del año estima cuántos sismos ocurren por mes.",
+        "C": "Dividir el total anual entre los días del año da un promedio diario, no mensual.",
+        "D": "Dividir sismos entre magnitud no tiene sentido: se estarían repartiendo conteos entre unidades de magnitud y el resultado no describe ningún mes."
+      },
+      "general_feedback": "Para estimar un promedio mensual se necesita el total del período que se quiere repartir (un año) y el número de meses de ese período: total de sismos por año dividido entre 12.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "cociente"
+      ],
+      "original_figure": "figures/rc_01_tabla.png"
+    },
+    {
+      "number": 4,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y la distribución de aquellos con magnitud mayor a 5,0.\n\nMagnitud   | 2001  | 2002  | 2003  | 2004  | 2005  | 2006  | 2007  | 2008  | 2009  | 2010  | Total por magnitud\n5,0 - 5,9  | 1.224 | 1.201 | 1.203 | 1.514 | 1.693 | 1.712 | 2.074 | 1.768 | 1.832 | 1.944 | 16.165\n6,0 - 6,9  |   121 |   127 |   140 |   141 |   140 |   142 |   121 |   168 |   151 |   151 | 1.459\n7,0 - 7,9  |    15 |    13 |    14 |    14 |    10 |     9 |    15 |    12 |    21 |    21 | 143\n8,0 - 8,9  |     1 |     0 |     1 |     1 |     1 |     2 |     1 |     0 |     1 |     1 | 12\nTotal por año (*) | 3.362 | 3.343 | 3.361 | 3.674 | 3.849 | 3.871 | 3.362 | 3.956 | 4.014 | 4.127 | 36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "El promedio anual de sismos en la primera década del siglo XXI fue 3.783. Los años con el número de sismos más cercano y más lejano al promedio son",
+      "options": [
+        {
+          "key": "A",
+          "text": "2007 y 2010, respectivamente."
+        },
+        {
+          "key": "B",
+          "text": "2006 y 2005, respectivamente."
+        },
+        {
+          "key": "C",
+          "text": "2005 y 2002, respectivamente."
+        },
+        {
+          "key": "D",
+          "text": "2002 y 2008, respectivamente."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "2007 está a 421 sismos del promedio y 2010 a 344: ninguno de los dos es el más cercano ni el más lejano.",
+        "B": "2006 queda a 88 sismos del promedio, pero 2005 está más cerca (66); además, 2005 no es el año más lejano.",
+        "C": "2005 registró 3.849 sismos, a 66 del promedio de 3.783, la diferencia más pequeña; 2002 registró 3.343, a 440, la diferencia más grande de la década.",
+        "D": "2002 es el año más lejano al promedio, no el más cercano, y 2008 (a 173) no es el más lejano."
+      },
+      "general_feedback": "Se calcula la diferencia absoluta de cada año frente a 3.783: 2005 queda a 66; 2006 a 88; 2004 a 109; 2008 a 173; 2009 a 231; 2010 a 344; 2001 y 2007 a 421; 2003 a 422 y 2002 a 440.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "promedio"
+      ],
+      "original_figure": "figures/rc_01_tabla.png"
+    },
+    {
+      "number": 5,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y la distribución de aquellos con magnitud mayor a 5,0.\n\nMagnitud   | 2001  | 2002  | 2003  | 2004  | 2005  | 2006  | 2007  | 2008  | 2009  | 2010  | Total por magnitud\n5,0 - 5,9  | 1.224 | 1.201 | 1.203 | 1.514 | 1.693 | 1.712 | 2.074 | 1.768 | 1.832 | 1.944 | 16.165\n6,0 - 6,9  |   121 |   127 |   140 |   141 |   140 |   142 |   121 |   168 |   151 |   151 | 1.459\n7,0 - 7,9  |    15 |    13 |    14 |    14 |    10 |     9 |    15 |    12 |    21 |    21 | 143\n8,0 - 8,9  |     1 |     0 |     1 |     1 |     1 |     2 |     1 |     0 |     1 |     1 | 12\nTotal por año (*) | 3.362 | 3.343 | 3.361 | 3.674 | 3.849 | 3.871 | 3.362 | 3.956 | 4.014 | 4.127 | 36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "En la primera década del siglo XXI, la proporción de sismos de magnitud entre 8,0 y 8,9 es de, aproximadamente,",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 de cada 3.000 sismos."
+        },
+        {
+          "key": "B",
+          "text": "1 de cada 12 sismos."
+        },
+        {
+          "key": "C",
+          "text": "12 de cada 18.000 sismos."
+        },
+        {
+          "key": "D",
+          "text": "12 de cada 4.000 sismos."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "En la década se registraron 12 sismos de magnitud entre 8,0 y 8,9 de un total de 36.919; 36.919 ÷ 12 ≈ 3.077, es decir, aproximadamente 1 de cada 3.000 sismos.",
+        "B": "Confunde la cantidad de sismos de ese rango (12) con la proporción: 1 de cada 12 sería 12 casos entre 144 sismos, y el total de la década es 36.919.",
+        "C": "12 de cada 18.000 equivalen a 1 de cada 1.500, el doble de la proporción real, y 18.000 no aparece en la tabla.",
+        "D": "12 de cada 4.000 toman como total el promedio anual de sismos (unos 3.783, redondeado a 4.000) en lugar del total de la década (36.919)."
+      },
+      "general_feedback": "La proporción se calcula con el total del período: 12 ÷ 36.919 ≈ 0,000325, esto es, 1 sismo de esa magnitud por cada 3.077 sismos, aproximadamente 1 de cada 3.000.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "proporcion"
+      ],
+      "original_figure": "figures/rc_01_tabla.png"
+    },
+    {
+      "number": 6,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "Antes de fallecer, la señora Antonia organizará su testamento en el que hereda a sus sobrinos y a los hijos de estos, pues, son sus familiares más cercanos. La señora Antonia tiene una casa que actualmente vale $240.000.000 y un porcentaje en un apartamento que actualmente vale $160.000.000. A continuación se muestra un esquema de los herederos de la señora Antonia y un fragmento de su testamento.\n\nEl valor que me corresponde en cada uno de los bienes en los que tengo participación debe distribuirse en partes iguales entre mis cinco sobrinos. El dinero correspondiente a cada sobrino ya fallecido debe distribuirse en partes iguales entre los hijos que este haya tenido.",
+      "stimulus_type": "grafico",
+      "stem": "Patricia está muy contenta, pues afirma que, de la forma en que su tía repartió el dinero de sus bienes, ella obtendrá más dinero que si la herencia se dividiera en partes iguales entre los familiares vivos de la tía según el esquema.\n\nLa afirmación de Patricia es",
+      "options": [
+        {
+          "key": "A",
+          "text": "incorrecta, pues de cualquiera de las dos formas los herederos reciben $32.000.000."
+        },
+        {
+          "key": "B",
+          "text": "correcta, pues según el testamento la herencia se distribuye entre 6 personas; de la otra forma se debe repartir entre 8."
+        },
+        {
+          "key": "C",
+          "text": "incorrecta, pues Patricia recibirá 10% de la herencia, que es menos que el 12,5% que recibiría con la otra distribución."
+        },
+        {
+          "key": "D",
+          "text": "correcta, pues el dinero se divide solo entre ella y su hermano."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "De ninguna de las dos formas se reciben 32.000.000: esa cifra equivale a una quinta parte de los 160.000.000 del apartamento, no del total de los bienes (400.000.000).",
+        "B": "El testamento no reparte entre 6 personas: divide los bienes en cinco partes iguales entre los sobrinos y solo la parte del sobrino fallecido se subdivide entre sus hijos; además, el número de beneficiarios no determina el monto de Patricia.",
+        "C": "Con el testamento, Patricia recibe la mitad de la quinta parte de su madre fallecida, es decir, el 10 % de 400.000.000 = 40.000.000; si se repartiera por partes iguales entre los 8 familiares vivos, recibiría el 12,5 % = 50.000.000. Su afirmación es falsa.",
+        "D": "Solo se divide entre Patricia y Jaime la parte que le habría correspondido a su madre (el 20 % del total); el resto de los bienes se distribuye entre las otras ramas."
+      },
+      "general_feedback": "Hay que comparar los dos repartos sobre el valor total de los bienes (240.000.000 + 160.000.000 = 400.000.000): 20 % para cada sobrino, con la parte de los fallecidos repartida entre sus hijos (10 % para Patricia), frente al 12,5 % que recibiría cada uno de los 8 familiares vivos.",
+      "figure": "figures/razonamiento_cuantitativo_q06.png",
+      "figure_page": 6,
+      "figure_bbox": [
+        118,
+        556,
+        525,
+        684
+      ],
+      "tags": [
+        "esquema",
+        "porcentaje",
+        "herencia"
+      ]
+    },
+    {
+      "number": 7,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "Antes de fallecer, la señora Antonia organizará su testamento en el que hereda a sus sobrinos y a los hijos de estos, pues, son sus familiares más cercanos. La señora Antonia tiene una casa que actualmente vale $240.000.000 y un porcentaje en un apartamento que actualmente vale $160.000.000. A continuación se muestra un esquema de los herederos de la señora Antonia y un fragmento de su testamento.\n\nEl valor que me corresponde en cada uno de los bienes en los que tengo participación debe distribuirse en partes iguales entre mis cinco sobrinos. El dinero correspondiente a cada sobrino ya fallecido debe distribuirse en partes iguales entre los hijos que este haya tenido.",
+      "stimulus_type": "grafico",
+      "stem": "¿Qué parte de la herencia le corresponde a Juan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La quinta parte."
+        },
+        {
+          "key": "B",
+          "text": "La mitad."
+        },
+        {
+          "key": "C",
+          "text": "La octava parte."
+        },
+        {
+          "key": "D",
+          "text": "La tercera parte."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Juan es hijo único de Antonio, un sobrino fallecido, y ocupa el lugar de su padre en la quinta parte que a este le correspondía: recibe el 20 % de la herencia, es decir, 80.000.000.",
+        "B": "La mitad de la herencia no le corresponde a ningún heredero: la porción individual más grande del testamento es la quinta parte de un sobrino vivo.",
+        "C": "La octava parte es lo que recibiría cada uno de los 8 familiares vivos si los bienes se repartieran por partes iguales entre todos, criterio que no es el del testamento.",
+        "D": "La tercera parte resultaría de repartir la herencia solo entre los tres sobrinos vivos, grupo al que Juan no pertenece."
+      },
+      "general_feedback": "El testamento divide los bienes en cinco partes iguales entre los sobrinos; Juan hereda por representación de su padre fallecido y, al ser hijo único, concentra esa quinta parte.",
+      "figure": "figures/razonamiento_cuantitativo_q07.png",
+      "figure_page": 6,
+      "figure_bbox": [
+        118,
+        556,
+        525,
+        684
+      ],
+      "tags": [
+        "esquema",
+        "fraccion",
+        "herencia"
+      ]
+    },
+    {
+      "number": 8,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "Un instructor de pilates tiene un estudio con los equipos necesarios para que una persona reciba entrenamiento personalizado. La tabla 1 muestra la cantidad de sesiones por semana, el total en el mes y el costo mensual que una persona tendría que pagar por el entrenamiento. La tabla 2 muestra, en gris, los momentos del día que ya tiene clase con alguna persona, cada semana.\n\nNo. de sesiones por semana | No. de clases al mes | Costo mensual ($)\n2 |  8 | 280.000\n3 | 12 | 384.000\n4 | 16 | 480.000\n\nTabla 1\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "Camilo quiere inscribirse a las clases de pilates ofrecidas por el instructor y escoger el total de sesiones mensual en la que el costo por sesión sea de menor precio. Camilo elige tomar 2 sesiones semanales, con esto, ¿logra Camilo cumplir su propósito de que el costo por sesión sea el de menor precio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, pues el costo por sesión de menor precio lo obtiene si toma 4 sesiones por semana."
+        },
+        {
+          "key": "B",
+          "text": "Sí, pues tomar 2 sesiones por semana tiene el menor costo mensual de todas las opciones."
+        },
+        {
+          "key": "C",
+          "text": "No, pues se paga un menor precio por sesión si toma 3 sesiones por semana."
+        },
+        {
+          "key": "D",
+          "text": "Sí, pues tomar menos sesiones garantiza pagar menos por cada una de ellas."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El precio por sesión es 280.000 ÷ 8 = 35.000 con 2 sesiones semanales, 384.000 ÷ 12 = 32.000 con 3 y 480.000 ÷ 16 = 30.000 con 4: el menor precio por sesión se obtiene con 4 sesiones, no con 2.",
+        "B": "El menor costo mensual (280.000) no implica el menor costo por sesión; el propósito de Camilo es pagar lo mínimo por cada clase, no por el paquete mensual.",
+        "C": "Con 3 sesiones por semana el precio por sesión baja a 32.000, que es menor que 35.000, pero todavía no es el más bajo: con 4 sesiones es 30.000.",
+        "D": "Ocurre lo contrario: al tomar menos sesiones el precio por sesión sube, porque el costo mensual no baja en la misma proporción."
+      },
+      "general_feedback": "Hay que comparar el costo unitario de cada plan: 280.000 ÷ 8 = 35.000; 384.000 ÷ 12 = 32.000 y 480.000 ÷ 16 = 30.000 pesos por sesión.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "costo unitario"
+      ]
+    },
+    {
+      "number": 9,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "Un instructor de pilates tiene un estudio con los equipos necesarios para que una persona reciba entrenamiento personalizado. La tabla 1 muestra la cantidad de sesiones por semana, el total en el mes y el costo mensual que una persona tendría que pagar por el entrenamiento. La tabla 2 muestra, en gris, los momentos del día que ya tiene clase con alguna persona, cada semana.\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "¿Cuál de las siguientes afirmaciones es incorrecta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hay más horas disponibles de 8 a.m. a 1 p.m., que de 1 p.m. a 7 p.m."
+        },
+        {
+          "key": "B",
+          "text": "Todos los días hay 5 horas disponibles."
+        },
+        {
+          "key": "C",
+          "text": "Hay más horas disponibles de jueves a sábado, que de lunes a miércoles."
+        },
+        {
+          "key": "D",
+          "text": "El sábado de 12 m. a 7 p.m. no hay clases asignadas."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Afirmación verdadera, así que no es la respuesta. En la franja de 8 a.m. a 1 p.m. quedan 17 horas libres (de 30 posibles) y en la de 1 p.m. a 7 p.m. quedan 13 (de 24).",
+        "B": "Es la afirmación incorrecta y, por tanto, la respuesta. El lunes solo quedan 4 horas libres, pues están ocupadas de 8 a 9, de 10 a 11, de 12 a 1, de 4 a 5 y de 6 a 7; los demás días tienen 5 o 6.",
+        "C": "Afirmación verdadera, así que no es la respuesta. De jueves a sábado quedan 16 horas libres (5 + 5 + 6) y de lunes a miércoles, 14 (4 + 5 + 5).",
+        "D": "Afirmación verdadera, así que no es la respuesta. Los únicos bloques ocupados el sábado son de 8 a 9, de 9 a 10 y de 11 a 12; desde las 12 m. no hay ninguna clase asignada."
+      },
+      "general_feedback": "Se cuentan los espacios sin sombrear de la tabla 2 por día y por franja: lunes 4 horas libres, martes 5, miércoles 5, jueves 5, viernes 5 y sábado 6. Por eso no es cierto que todos los días tengan 5 horas disponibles.",
+      "figure": "figures/razonamiento_cuantitativo_q09.png",
+      "figure_page": 7,
+      "figure_bbox": [
+        195,
+        490,
+        416,
+        700
+      ],
+      "tags": [
+        "tabla",
+        "horario"
+      ]
+    },
+    {
+      "number": 10,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "La gráfica muestra la inversión que hizo un país, en temas de seguridad vial, durante 7 años.\n\nTomado de http://elmundo.es/elmundo/2003/graficos/jun/s1/datos_renfe.html. Junio de 2003.",
+      "stimulus_type": "grafico",
+      "stem": "Durante el período 1996 – 2002, los años en los que se hizo mayor inversión en seguridad vial fueron",
+      "options": [
+        {
+          "key": "A",
+          "text": "1997, 1998, 1999 y 2000."
+        },
+        {
+          "key": "B",
+          "text": "2000, 2001 y 2002."
+        },
+        {
+          "key": "C",
+          "text": "1997, 1998 y 1999."
+        },
+        {
+          "key": "D",
+          "text": "1996, 1997, 1998 y 1999."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Incluye 1997, 1998 y 1999, que están entre los valores más bajos del período: 109,68; 110,95 y 108,96 millones de euros.",
+        "B": "Los tres valores más altos de la gráfica son los de 2000 (166,36), 2001 (195,77) y 2002 (194,39) millones de euros, todos por encima de 166.",
+        "C": "1997, 1998 y 1999 son, por el contrario, los tres años de menor inversión de todo el período.",
+        "D": "Reúne 1996 (135,10) con los tres años de menor inversión, que no son los de mayor inversión."
+      },
+      "general_feedback": "Se leen los siete valores de la gráfica (135,10; 109,68; 110,95; 108,96; 166,36; 195,77 y 194,39 millones de euros) y se identifican los tres mayores.",
+      "figure": "figures/razonamiento_cuantitativo_q10.png",
+      "figure_page": 8,
+      "figure_bbox": [
+        198,
+        392,
+        518,
+        605
+      ],
+      "tags": [
+        "grafica",
+        "lineas"
+      ]
+    },
+    {
+      "number": 11,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "La gráfica muestra la inversión que hizo un país, en temas de seguridad vial, durante 7 años.\n\nTomado de http://elmundo.es/elmundo/2003/graficos/jun/s1/datos_renfe.html. Junio de 2003.",
+      "stimulus_type": "grafico",
+      "stem": "La inversión en seguridad se realiza el 10 de enero de cada año. En enero 10 de 2002, un euro equivalía a 2.800 pesos colombianos, aproximadamente. Se proponen los siguientes procedimientos para hallar el valor de la inversión en seguridad en pesos colombianos:\nI. Convertir 194,39 millones de euros a pesos colombianos.\nII. Convertir 2.800 pesos colombianos a euros.\nIII. Multiplicar 194,39 por 2.800 y luego dividir entre el total de años.\n¿Cuál o cuáles de los procedimientos es correcto para hallar lo solicitado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "I y III solamente."
+        },
+        {
+          "key": "B",
+          "text": "I solamente."
+        },
+        {
+          "key": "C",
+          "text": "II y III solamente."
+        },
+        {
+          "key": "D",
+          "text": "II solamente."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El procedimiento III no es una conversión de unidades: dividir entre el total de años no transforma euros en pesos, solo reparte el monto en el tiempo.",
+        "B": "Solo el procedimiento I es correcto: se toma la inversión de 2002 (194,39 millones de euros) y se multiplica por 2.800 pesos, que es lo que vale un euro.",
+        "C": "El procedimiento II hace la conversión inversa (pasar pesos a euros) y el III divide entre 7 años, así que ninguno permite expresar la inversión en pesos.",
+        "D": "El procedimiento II convierte 2.800 pesos a euros, es decir, va en el sentido contrario al solicitado."
+      },
+      "general_feedback": "Para expresar en pesos una cantidad dada en euros se multiplica por el precio de un euro en pesos: 194,39 millones × 2.800 = 544.292 millones de pesos.",
+      "figure": "figures/razonamiento_cuantitativo_q11.png",
+      "figure_page": 8,
+      "figure_bbox": [
+        198,
+        392,
+        518,
+        605
+      ],
+      "tags": [
+        "grafica",
+        "conversion de unidades"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Porcentaje de cambio y valor absoluto",
+        "body": "El mismo incremento porcentual aplicado a una base mayor produce un aumento absoluto mayor; conviene comparar las diferencias nominales año a año, no solo porcentajes."
+      }
+    },
+    {
+      "number": 12,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "En una ciudad se producen en promedio 600 toneladas diarias de residuos domésticos, de las cuales el 25% corresponde a papel y cartón, materiales fácilmente reciclables; además, por cada tonelada de papel y cartón que se recicla\n• se evita la tala de 17 árboles adultos y la plantación masiva de especies para la producción de pasta de papel.\n• se ahorran 140 litros de petróleo y 50.000 litros de agua.\n\nTomado y adaptado de: http://www.papelesecologicos.com/index.php?option=com_content&view=article&id=51&Itemid=60.",
+      "stimulus_type": "texto",
+      "stem": "Se realizó una campaña de reciclaje durante tres días en una unidad residencial, en la que se recogieron 2 toneladas diarias de papel y cartón; por tanto, se evitó la tala de 2 × 3 × 17 = 102 árboles adultos.\nSi esta campaña se efectuara durante 20 días en la misma unidad y se recolectara la misma cantidad se podrían ahorrar",
+      "options": [
+        {
+          "key": "A",
+          "text": "680 litros de agua."
+        },
+        {
+          "key": "B",
+          "text": "5.600 litros de agua."
+        },
+        {
+          "key": "C",
+          "text": "300.000 litros de agua."
+        },
+        {
+          "key": "D",
+          "text": "2.000.000 litros de agua."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "680 litros salen de multiplicar 17 árboles por las 40 toneladas (2 diarias durante 20 días): ese producto cuenta árboles, no litros de agua.",
+        "B": "5.600 litros resultan de multiplicar los 140 litros de petróleo por las 40 toneladas; es el petróleo ahorrado, no el agua.",
+        "C": "300.000 litros es el agua ahorrada en los tres días de la campaña inicial (6 toneladas × 50.000), no en los 20 días.",
+        "D": "En 20 días se recogen 2 × 20 = 40 toneladas de papel y cartón y cada tonelada ahorra 50.000 litros de agua: 40 × 50.000 = 2.000.000 de litros."
+      },
+      "general_feedback": "Se escala el dato dado: 2 toneladas diarias durante 20 días son 40 toneladas y cada tonelada reciclada ahorra 50.000 litros de agua.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "proporcionalidad"
+      ]
+    },
+    {
+      "number": 13,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "En una ciudad se producen en promedio 600 toneladas diarias de residuos domésticos, de las cuales el 25% corresponde a papel y cartón, materiales fácilmente reciclables; además, por cada tonelada de papel y cartón que se recicla\n• se evita la tala de 17 árboles adultos y la plantación masiva de especies para la producción de pasta de papel.\n• se ahorran 140 litros de petróleo y 50.000 litros de agua.\n\nTomado y adaptado de: http://www.papelesecologicos.com/index.php?option=com_content&view=article&id=51&Itemid=60.",
+      "stimulus_type": "texto",
+      "stem": "Una persona afirma:\n“Como al día se ahorran 140 litros de petróleo por cada tonelada de papel y cartón reciclado en la ciudad, durante un mes se ahorrarán exactamente 30 veces 140 litros de petróleo”.\nSu afirmación es",
+      "options": [
+        {
+          "key": "A",
+          "text": "correcta, porque el número 30 indica el número de días que tiene un mes."
+        },
+        {
+          "key": "B",
+          "text": "incorrecta, porque debe tener en cuenta las 150 toneladas de papel y cartón reciclado por día."
+        },
+        {
+          "key": "C",
+          "text": "correcta, porque tiene en cuenta que día tras día hay 140 litros más de petróleo ahorrado."
+        },
+        {
+          "key": "D",
+          "text": "incorrecta, porque debe tener en cuenta las 25 toneladas de papel y cartón reciclado por día."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El número de días de un mes no es el problema: aun tomando 30 días, falta multiplicar por las toneladas que se reciclan cada día, no por una sola.",
+        "B": "La ciudad produce 600 toneladas diarias de residuos y el 25 % es papel y cartón, es decir, 150 toneladas al día; el ahorro mensual es 150 × 140 × 30 = 630.000 litros, muy distinto de 30 × 140.",
+        "C": "Acumular 140 litros por día supone que solo se recicla una tonelada diaria, cuando en la ciudad se reciclan 150 toneladas de papel y cartón cada día.",
+        "D": "El 25 no son toneladas sino el porcentaje de residuos que corresponde a papel y cartón; 25 toneladas serían apenas el 4,2 % de las 600 toneladas diarias."
+      },
+      "general_feedback": "Primero se calcula el papel y cartón reciclado por día (25 % de 600 = 150 toneladas) y después se multiplica por los 140 litros de petróleo que se ahorran por tonelada y por los 30 días.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "proporcionalidad"
+      ]
+    },
+    {
+      "number": 14,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "Un científico estudia el comportamiento de cinco aves a lo largo de cuatro sesiones de 30 minutos cada una. Durante las sesiones, el científico mide el tiempo que le toma a cada ave realizar cada una de siete actividades y lo registra en la tabla.\n\nActividades      | Ave 1 | Ave 2 | Ave 3 | Ave 4 | Ave 5\n1 Alimentación   | 30 | 21 | 27 | 15 | 45\n2 Acicalamiento  | 16 | 35 |  5 | 25 | 12\n3 Descanso       | 20 | 10 | 25 | 20 | 15\n4 Desplazamiento | 25 | 15 | 30 | 25 | 20\n5 Orientación    |  4 |  2 |  5 |  4 |  3\n6 Defecación     | 10 |  7 |  9 |  5 | 15\n7 Comunicación   | 15 | 30 | 19 | 26 | 10\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "Los resultados indican que el ave 5 tarda más alimentándose que desplazándose. Esto es correcto, puesto que el tiempo en alimentación excede al de desplazamiento en",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 minutos."
+        },
+        {
+          "key": "B",
+          "text": "25 minutos."
+        },
+        {
+          "key": "C",
+          "text": "33 minutos."
+        },
+        {
+          "key": "D",
+          "text": "45 minutos."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "20 minutos es el tiempo que el ave 5 dedica a desplazarse, uno de los datos que se comparan, no la diferencia entre las dos actividades.",
+        "B": "El ave 5 dedica 45 minutos a alimentarse y 20 a desplazarse: 45 − 20 = 25 minutos de diferencia.",
+        "C": "33 minutos resultan de comparar la alimentación (45) con el acicalamiento (12) del ave 5, una comparación distinta de la que pide el enunciado.",
+        "D": "45 minutos es el tiempo de alimentación del ave 5, es decir, uno de los valores por comparar y no la diferencia."
+      },
+      "general_feedback": "La diferencia se obtiene restando el tiempo de desplazamiento al de alimentación del ave 5: 45 − 20 = 25 minutos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "diferencia"
+      ],
+      "original_figure": "figures/rc_14_tabla.png"
+    },
+    {
+      "number": 15,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "Un científico estudia el comportamiento de cinco aves a lo largo de cuatro sesiones de 30 minutos cada una. Durante las sesiones, el científico mide el tiempo que le toma a cada ave realizar cada una de siete actividades y lo registra en la tabla.\n\nActividades      | Ave 1 | Ave 2 | Ave 3 | Ave 4 | Ave 5\n1 Alimentación   | 30 | 21 | 27 | 15 | 45\n2 Acicalamiento  | 16 | 35 |  5 | 25 | 12\n3 Descanso       | 20 | 10 | 25 | 20 | 15\n4 Desplazamiento | 25 | 15 | 30 | 25 | 20\n5 Orientación    |  4 |  2 |  5 |  4 |  3\n6 Defecación     | 10 |  7 |  9 |  5 | 15\n7 Comunicación   | 15 | 30 | 19 | 26 | 10\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "Al analizar los resultados, el científico afirma que la relación entre cada tiempo de las actividades del ave 1 y del ave 5 es 3:2.\nLa afirmación del científico es",
+      "options": [
+        {
+          "key": "A",
+          "text": "correcta, porque el tiempo invertido en las actividades 2, 5 y 6 por el ave 1 es igual al tiempo invertido en las actividades 4 y 7 por el ave 5."
+        },
+        {
+          "key": "B",
+          "text": "incorrecta, porque el tiempo invertido en las actividades 3, 6 y 7 por el ave 1 es igual al tiempo invertido en las actividades 4, 6 y 7 por el ave 5."
+        },
+        {
+          "key": "C",
+          "text": "correcta, porque para la actividad Comunicación la relación entre los tiempos está dada por 15/10 = 3/2."
+        },
+        {
+          "key": "D",
+          "text": "incorrecta, porque para la actividad Alimentación la relación entre los tiempos está dada por 30/45 = 2/3."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "La igualdad entre esas sumas es cierta (16 + 4 + 10 = 30 y 20 + 10 = 30), pero una coincidencia entre totales no demuestra que la relación entre las aves sea 3:2 en cada actividad.",
+        "B": "Las sumas también coinciden (20 + 10 + 15 = 45 y 20 + 15 + 10 = 45), pero esa igualdad no prueba que la relación sea falsa ni verdadera: no informa sobre la proporción de cada actividad.",
+        "C": "En Comunicación la relación 15/10 = 3/2 sí se cumple, pero el científico afirma que se cumple “entre cada tiempo de las actividades”, y en Alimentación la relación es 30/45 = 2/3.",
+        "D": "Para la actividad Alimentación la relación entre el ave 1 y el ave 5 es 30/45 = 2/3 y no 3/2, de modo que la proporción no se mantiene en todas las actividades y la afirmación del científico es falsa."
+      },
+      "general_feedback": "La afirmación se verifica actividad por actividad: 30/45 = 2/3; 16/12 = 4/3; 20/15 = 4/3; 25/20 = 5/4; 4/3; 10/15 = 2/3 y 15/10 = 3/2. La relación cambia según la actividad.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "razon"
+      ],
+      "original_figure": "figures/rc_14_tabla.png"
+    },
+    {
+      "number": 16,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Un científico estudia el comportamiento de cinco aves a lo largo de cuatro sesiones de 30 minutos cada una. Durante las sesiones, el científico mide el tiempo que le toma a cada ave realizar cada una de siete actividades y lo registra en la tabla.\n\nActividades      | Ave 1 | Ave 2 | Ave 3 | Ave 4 | Ave 5\n1 Alimentación   | 30 | 21 | 27 | 15 | 45\n2 Acicalamiento  | 16 | 35 |  5 | 25 | 12\n3 Descanso       | 20 | 10 | 25 | 20 | 15\n4 Desplazamiento | 25 | 15 | 30 | 25 | 20\n5 Orientación    |  4 |  2 |  5 |  4 |  3\n6 Defecación     | 10 |  7 |  9 |  5 | 15\n7 Comunicación   | 15 | 30 | 19 | 26 | 10\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "El científico quiere identificar cuál de las aves presenta las características de la siguiente descripción:\n• Tarda el doble del tiempo o más en alimentarse que en descansar.\n• La defecación dura menos del 10% del tiempo total de las sesiones.\nEstas características corresponden al ave",
+      "options": [
+        {
+          "key": "A",
+          "text": "1."
+        },
+        {
+          "key": "B",
+          "text": "2."
+        },
+        {
+          "key": "C",
+          "text": "3."
+        },
+        {
+          "key": "D",
+          "text": "5."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El ave 1 dedica 30 minutos a alimentarse y 20 a descansar; 30 no alcanza el doble de 20, así que no cumple la primera condición.",
+        "B": "El ave 2 se alimenta 21 minutos y descansa 10, es decir, más del doble, y su defecación dura 7 minutos, menos del 10 % de los 120 minutos de las cuatro sesiones (12 minutos).",
+        "C": "El ave 3 se alimenta 27 minutos y descansa 25: la diferencia es mínima y no llega al doble.",
+        "D": "El ave 5 sí dedica a la alimentación más del doble que al descanso (45 frente a 15), pero su defecación dura 15 minutos y supera el 10 % del tiempo total (12 minutos)."
+      },
+      "general_feedback": "Las cuatro sesiones de 30 minutos suman 120 minutos, así que el 10 % del tiempo total es 12 minutos. Hay que comprobar en cada ave las dos condiciones: alimentación igual o mayor al doble del descanso y defecación inferior a 12 minutos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "porcentaje"
+      ],
+      "original_figure": "figures/rc_14_tabla.png"
+    },
+    {
+      "number": 17,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Las pistas de aterrizaje de los aeropuertos se marcan en sus extremos de acuerdo con su alineación con el norte magnético.\nDe esta manera, cada pista recibe dos números, uno en cada extremo, según la dirección en la que se orienta una aeronave cuando se aproxima para aterrizar en ese extremo. Los dos números corresponden a las dos direcciones en que se puede aterrizar en una pista.\nComo marcas se usan los dos primeros dígitos de la dirección magnética en grados. Por ejemplo, en la figura, la aeronave de color oscuro está orientada hacia los 120º magnéticos en su aterrizaje, por lo que aterriza en el extremo 12.",
+      "stimulus_type": "grafico",
+      "stem": "Una pista marcada en un extremo con el número 24, en el extremo opuesto está marcada con el número",
+      "options": [
+        {
+          "key": "A",
+          "text": "06"
+        },
+        {
+          "key": "B",
+          "text": "18"
+        },
+        {
+          "key": "C",
+          "text": "36"
+        },
+        {
+          "key": "D",
+          "text": "42"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Los extremos de una pista se marcan con direcciones opuestas: 24 − 18 = 06, que corresponde a 240° − 180° = 60°.",
+        "B": "18 no es la marca del extremo opuesto: 180° es la diferencia entre las dos direcciones, no el número que se pinta en el otro extremo.",
+        "C": "36 no resulta de ninguna operación con 24; 36 es simplemente el límite de la numeración de pistas, que va de 01 a 36.",
+        "D": "42 sale de sumar 18 a 24 sin reducir al rango de la numeración; como las pistas se numeran de 01 a 36, 42 − 36 = 06."
+      },
+      "general_feedback": "Los dos extremos de una pista difieren en 180°, es decir, 18 unidades en la marca: al restar 18 a 24 se obtiene 06.",
+      "figure": "figures/razonamiento_cuantitativo_q17.png",
+      "figure_page": 11,
+      "figure_bbox": [
+        85,
+        224,
+        510,
+        378
+      ],
+      "tags": [
+        "figura",
+        "angulos",
+        "brujula"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Numeración de pistas de aterrizaje (rumbos magnéticos)",
+        "body": "Las pistas se numeran dividiendo el rumbo magnético (0° a 360°) entre 10. Como un sentido y su opuesto difieren en 180°, sus números en pista siempre difieren en 18."
+      }
+    },
+    {
+      "number": 18,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Las pistas de aterrizaje de los aeropuertos se marcan en sus extremos de acuerdo con su alineación con el norte magnético.\nDe esta manera, cada pista recibe dos números, uno en cada extremo, según la dirección en la que se orienta una aeronave cuando se aproxima para aterrizar en ese extremo. Los dos números corresponden a las dos direcciones en que se puede aterrizar en una pista.\nComo marcas se usan los dos primeros dígitos de la dirección magnética en grados. Por ejemplo, en la figura, la aeronave de color oscuro está orientada hacia los 120º magnéticos en su aterrizaje, por lo que aterriza en el extremo 12.",
+      "stimulus_type": "grafico",
+      "stem": "Al piloto de un avión que está alineado para aterrizar en el extremo 24 se le pide que cambie su rumbo girando 30 grados a su derecha para que use una pista libre. El número que encuentra en la nueva pista es",
+      "options": [
+        {
+          "key": "A",
+          "text": "06"
+        },
+        {
+          "key": "B",
+          "text": "21"
+        },
+        {
+          "key": "C",
+          "text": "27"
+        },
+        {
+          "key": "D",
+          "text": "54"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "06 es la marca del otro extremo de la misma pista 24 (240° − 180° = 60°), no la de una pista a la que se llega girando 30°.",
+        "B": "El número de la pista son las dos primeras cifras de la dirección magnética: el extremo 24 corresponde a 240° y el giro de 30° lleva el rumbo a 210°, que se marca como 21.",
+        "C": "27 corresponde a 270°, el rumbo que resultaría si los 30° se sumaran a los 240° en lugar de restarse; con el cambio de rumbo que plantea el enunciado, la marca es 21.",
+        "D": "54 resulta de sumar 30 al número 24, es decir, de tratar los grados como unidades de la marca; además, la numeración de pistas solo llega a 36."
+      },
+      "general_feedback": "Cada número de pista son las dos primeras cifras de la dirección magnética en grados, de modo que 24 equivale a 240°; un giro de 30° son tres unidades en la marca y lleva a 210°, la pista 21. NOTA SOBRE EL ENUNCIADO: el texto oficial del cuadernillo dice «girando 30 grados a su derecha», pero con la convención que él mismo explica (el número de pista son las dos primeras cifras del rumbo magnético) un giro de 30° a la derecha desde 240° daría 270°, es decir la pista 27. La clave oficial del ICFES es la pista 21, que corresponde a 210°. En el examen real conviene responder la clave oficial; este simulador la respeta y aquí se explica el razonamiento que la sostiene.",
+      "figure": "figures/razonamiento_cuantitativo_q18.png",
+      "figure_page": 11,
+      "figure_bbox": [
+        85,
+        224,
+        510,
+        378
+      ],
+      "tags": [
+        "figura",
+        "angulos",
+        "brujula"
+      ]
+    },
+    {
+      "number": 19,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Las pistas de aterrizaje de los aeropuertos se marcan en sus extremos de acuerdo con su alineación con el norte magnético.\nDe esta manera, cada pista recibe dos números, uno en cada extremo, según la dirección en la que se orienta una aeronave cuando se aproxima para aterrizar en ese extremo. Los dos números corresponden a las dos direcciones en que se puede aterrizar en una pista.\nComo marcas se usan los dos primeros dígitos de la dirección magnética en grados. Por ejemplo, en la figura, la aeronave de color oscuro está orientada hacia los 120º magnéticos en su aterrizaje, por lo que aterriza en el extremo 12.",
+      "stimulus_type": "grafico",
+      "stem": "Un avión que despega en dirección al extremo 32, va hacia el",
+      "options": [
+        {
+          "key": "A",
+          "text": "sureste."
+        },
+        {
+          "key": "B",
+          "text": "noreste."
+        },
+        {
+          "key": "C",
+          "text": "suroeste."
+        },
+        {
+          "key": "D",
+          "text": "noroeste."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La marca 32 corresponde al rumbo 320°, así que ese extremo está situado al sureste de la pista: un avión que despega hacia ese extremo parte del extremo opuesto y vuela hacia el sureste (140°).",
+        "B": "El noreste (45°) no pertenece al eje de la pista 14-32: sería la dirección perpendicular a ese eje.",
+        "C": "El suroeste (225°) es la dirección perpendicular opuesta al noreste y tampoco coincide con el eje de la pista.",
+        "D": "El noroeste (320°) es el rumbo de quien aterriza en el extremo 32 o despega desde él; el avión que despega moviéndose hacia ese extremo lo hace en sentido contrario."
+      },
+      "general_feedback": "Hay que ubicar el extremo 32 en la rosa de los vientos: la marca corresponde al rumbo 320°, de modo que ese extremo queda al sureste y el despegue hacia él se hace con rumbo 140°, hacia el sureste.",
+      "figure": "figures/razonamiento_cuantitativo_q19.png",
+      "figure_page": 11,
+      "figure_bbox": [
+        85,
+        224,
+        510,
+        378
+      ],
+      "tags": [
+        "figura",
+        "orientacion",
+        "brujula"
+      ]
+    },
+    {
+      "number": 20,
+      "competency": "Interpretación",
+      "difficulty": null,
+      "stimulus": "Una microempresa de productos de aseo elabora jabón de tocador en dos presentaciones, y ofrece tres contenidos para cada una (ver tabla). Cada presentación y contenido se encuentra disponible en tres aromas: natural, coco y vainilla.\n\nPrecios por unidad de diferentes presentaciones del producto “jabón de tocador”\nPresentación | Contenido | Precio por unidad\nBarra  | 110g  | $1.760\nBarra  | 125g  | $2.000\nBarra  | 150g  | $2.400\nLíquido | 300mL | $5.100\nLíquido | 500mL | $8.500\nLíquido | 700mL | $11.900\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "Un tanque almacena exactamente la cantidad de jabón líquido necesaria para envasar exactamente 50 unidades de cada tipo de contenido. Teniendo en cuenta que 1 Litro contiene 1.000 mL, ¿cuál es la capacidad del tanque?",
+      "options": [
+        {
+          "key": "A",
+          "text": "15 litros."
+        },
+        {
+          "key": "B",
+          "text": "75 litros."
+        },
+        {
+          "key": "C",
+          "text": "1.500 litros."
+        },
+        {
+          "key": "D",
+          "text": "75.000 litros."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "15 litros corresponden a 50 unidades de 300 mL, es decir, a uno solo de los tres contenidos líquidos.",
+        "B": "El tanque debe llenar 50 unidades de 300 mL, 50 de 500 mL y 50 de 700 mL: (300 + 500 + 700) × 50 = 75.000 mL, que equivalen a 75 litros.",
+        "C": "1.500 litros salen de sumar los contenidos (300 + 500 + 700 = 1.500 mL) y leer esa cifra como litros, sin multiplicar por las 50 unidades.",
+        "D": "75.000 litros confunde mililitros con litros: el volumen total es 75.000 mL, que son 75 litros."
+      },
+      "general_feedback": "Se suman los tres contenidos líquidos (300 + 500 + 700 = 1.500 mL), se multiplica por las 50 unidades de cada tipo (75.000 mL) y se convierte a litros dividiendo entre 1.000.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "conversion de unidades"
+      ],
+      "original_figure": "figures/rc_23_tabla.png"
+    },
+    {
+      "number": 21,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Una microempresa de productos de aseo elabora jabón de tocador en dos presentaciones, y ofrece tres contenidos para cada una (ver tabla). Cada presentación y contenido se encuentra disponible en tres aromas: natural, coco y vainilla.\n\nPrecios por unidad de diferentes presentaciones del producto “jabón de tocador”\nPresentación | Contenido | Precio por unidad\nBarra  | 110g  | $1.760\nBarra  | 125g  | $2.000\nBarra  | 150g  | $2.400\nLíquido | 300mL | $5.100\nLíquido | 500mL | $8.500\nLíquido | 700mL | $11.900\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "De acuerdo con la información de la tabla, si se conservara la relación entre el contenido y el precio por unidad, ¿cuál debería ser el precio de la presentación de jabón líquido con contenido de 1.800 mL?",
+      "options": [
+        {
+          "key": "A",
+          "text": "$15.300"
+        },
+        {
+          "key": "B",
+          "text": "$18.000"
+        },
+        {
+          "key": "C",
+          "text": "$30.600"
+        },
+        {
+          "key": "D",
+          "text": "$31.660"
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "15.300 pesos corresponden a 900 mL con el mismo precio unitario: es la mitad del contenido pedido.",
+        "B": "18.000 pesos resultan de multiplicar 1.800 mL por 10 pesos, una razón que ninguna presentación de la tabla tiene.",
+        "C": "Las tres presentaciones líquidas cuestan 17 pesos por mililitro (5.100 ÷ 300 = 8.500 ÷ 500 = 11.900 ÷ 700 = 17), de modo que 1.800 mL deberían costar 1.800 × 17 = 30.600 pesos.",
+        "D": "31.660 pesos no conservan la relación constante de 17 pesos por mililitro que cumplen las tres presentaciones líquidas de la tabla."
+      },
+      "general_feedback": "La relación contenido-precio se conserva si se mantiene el precio por mililitro: las tres presentaciones líquidas dan 17 pesos por mL, así que 1.800 mL costarían 30.600 pesos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "proporcionalidad"
+      ],
+      "original_figure": "figures/rc_23_tabla.png"
+    },
+    {
+      "number": 22,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Una microempresa de productos de aseo elabora jabón de tocador en dos presentaciones, y ofrece tres contenidos para cada una (ver tabla). Cada presentación y contenido se encuentra disponible en tres aromas: natural, coco y vainilla.\n\nPrecios por unidad de diferentes presentaciones del producto “jabón de tocador”\nPresentación | Contenido | Precio por unidad\nBarra  | 110g  | $1.760\nBarra  | 125g  | $2.000\nBarra  | 150g  | $2.400\nLíquido | 300mL | $5.100\nLíquido | 500mL | $8.500\nLíquido | 700mL | $11.900\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "La etiqueta del jabón debe especificar tres aspectos: presentación, contenido y aroma. ¿Cuántas etiquetas diferentes debe utilizar la fábrica?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "6"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "18"
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "2 es solo el número de presentaciones (barra y líquido); no cubre los contenidos ni los aromas.",
+        "B": "6 cuenta las combinaciones de presentación y contenido (3 barras y 3 líquidos), pero deja por fuera los tres aromas.",
+        "C": "12 no resulta de multiplicar los tres criterios: sale de combinar mal los factores, por ejemplo duplicando los 6 pares de presentación y contenido.",
+        "D": "Hay 6 combinaciones de presentación y contenido y, para cada una, 3 aromas: 6 × 3 = 18 etiquetas diferentes."
+      },
+      "general_feedback": "Se multiplican las alternativas de cada aspecto que debe figurar en la etiqueta: 6 pares presentación-contenido por 3 aromas dan 18 etiquetas.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "combinatoria"
+      ],
+      "original_figure": "figures/rc_23_tabla.png",
+      "concept_tip": {
+        "title": "Concepto clave: Principio multiplicativo de conteo",
+        "body": "Cuando una elección combina características independientes (presentación × contenido × aroma), el total de combinaciones distintas es el producto de las opciones de cada categoría."
+      }
+    },
+    {
+      "number": 23,
+      "competency": "Formulación y ejecución",
+      "difficulty": null,
+      "stimulus": "Una microempresa de productos de aseo elabora jabón de tocador en dos presentaciones, y ofrece tres contenidos para cada una (ver tabla). Cada presentación y contenido se encuentra disponible en tres aromas: natural, coco y vainilla.\n\nPrecios por unidad de diferentes presentaciones del producto “jabón de tocador”\nPresentación | Contenido | Precio por unidad\nBarra  | 110g  | $1.760\nBarra  | 125g  | $2.000\nBarra  | 150g  | $2.400\nLíquido | 300mL | $5.100\nLíquido | 500mL | $8.500\nLíquido | 700mL | $11.900\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "La microempresa otorga incentivos a los vendedores cuyas ventas semanales sean superiores a $500.000. La tabla muestra los registros de ventas de tres vendedores durante una semana.\n\nRegistro de ventas semanales\nPresentación | Contenido | Unidades vendidas Vendedor I | Vendedor II | Vendedor III\nBarra   | 110 g |  10 | 100 | 10\nBarra   | 125 g | 200 | 100 | 10\nBarra   | 150 g |   0 |   0 | 10\nLíquido | 300 mL | 100 | 100 | 10\nLíquido | 500 mL |  10 |  50 | 10\nLíquido | 700 mL |  10 |  50 | 10\n\n¿A cuál o cuáles de los vendedores se debe dar el incentivo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "I solamente."
+        },
+        {
+          "key": "B",
+          "text": "III solamente."
+        },
+        {
+          "key": "C",
+          "text": "I y II solamente."
+        },
+        {
+          "key": "D",
+          "text": "I, II y III."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El vendedor II también supera el umbral: 100 × 1.760 + 100 × 2.000 + 100 × 5.100 + 50 × 8.500 + 50 × 11.900 = 1.906.000 pesos.",
+        "B": "El vendedor III vende 10 unidades de cada referencia y solo alcanza 316.600 pesos, por debajo de los 500.000 exigidos.",
+        "C": "El vendedor I suma 1.131.600 pesos (10 × 1.760 + 200 × 2.000 + 100 × 5.100 + 10 × 8.500 + 10 × 11.900) y el vendedor II suma 1.906.000; ambos superan los 500.000, mientras que el III se queda en 316.600.",
+        "D": "El vendedor III no alcanza el incentivo: sus 10 unidades de cada una de las seis referencias suman 316.600 pesos."
+      },
+      "general_feedback": "Para cada vendedor se multiplican las unidades vendidas por el precio unitario de cada referencia y se comparan los totales con el umbral de 500.000 pesos: solo los vendedores I y II lo superan.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "porcentaje"
+      ],
+      "original_figure": "figures/rc_23_tabla.png"
+    },
+    {
+      "number": 24,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Usualmente, las distancias en el espacio se miden en años luz. Un año luz corresponde a la distancia que recorre la luz en un año (aproximadamante 9,46 × 10¹² km). Un estudiante sabe que el diámetro de la Vía Láctea mide aproximadamente 10²¹ m, y para determinar la cantidad de años luz a la que esto equivale usa la siguiente expresión:\n\n10²¹ / (9,46 x 10¹²) = 10⁹ / 9,46 = 10⁶ millones\n\nEl estudiante concluye que el diámetro es 10⁶ millones de años luz. El anterior procedimiento es incorrecto, porque",
+      "options": [
+        {
+          "key": "A",
+          "text": "el denominador de la fracción debe expresarse en potencias de diez."
+        },
+        {
+          "key": "B",
+          "text": "no se tiene en cuenta la equivalencia de unidades entre las magnitudes involucradas."
+        },
+        {
+          "key": "C",
+          "text": "para obtener el diámetro se debe determinar el producto entre ambas medidas relacionadas."
+        },
+        {
+          "key": "D",
+          "text": "el resultado no se expresa en potencias de diez como los otros datos."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El denominador ya está expresado en potencias de diez (9,46 × 10¹²); eso no es lo que falla en el procedimiento.",
+        "B": "El diámetro está en metros y el año luz se define en kilómetros: antes de dividir hay que llevar 10²¹ m a kilómetros (10¹⁸ km); sin esa equivalencia el cociente no queda expresado en años luz.",
+        "C": "Convertir una distancia a años luz requiere una división, no un producto: se reparte la distancia entre lo que mide un año luz.",
+        "D": "El resultado sí está expresado en potencias de diez (10⁶); el problema no es la notación, sino las unidades empleadas."
+      },
+      "general_feedback": "El procedimiento correcto es convertir primero 10²¹ m a kilómetros (10¹⁸ km) y después dividir entre lo que mide un año luz: 10¹⁸ ÷ (9,46 × 10¹²) ≈ 1,06 × 10⁵ años luz, unos 100.000 años luz.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "notacion cientifica",
+        "conversion de unidades"
+      ]
+    },
+    {
+      "number": 25,
+      "competency": "Argumentación",
+      "difficulty": null,
+      "stimulus": "Para una fiesta infantil se tiene una fuente de chocolate con tres niveles, cuyos recipientes son cilíndricos, como lo muestra la figura. El tubo cilíndrico que los une permite que el chocolate suba desde el nivel más bajo hasta el más alto. Cuando el nivel superior se llena, el chocolate se desborda al nivel medio y, cuando este se llena, el chocolate pasa al nivel inferior.",
+      "stimulus_type": "grafico",
+      "stem": "El organizador de la fiesta quiere estimar cuál es la capacidad de la fuente, para lo cual mide la altura y el radio del recipiente en el nivel inferior.\nDe las medidas halladas por el organizador para estimar la capacidad total de la fuente, es verdadero afirmar que",
+      "options": [
+        {
+          "key": "A",
+          "text": "no son suficientes, pues falta conocer el peso del chocolate y la resistencia que tiene el material de los recipientes."
+        },
+        {
+          "key": "B",
+          "text": "son suficientes, pues si se llenan los otros recipientes, el chocolate se saldrá de la fuente cuando esta comience a operar."
+        },
+        {
+          "key": "C",
+          "text": "no son suficientes, pues no toman en cuenta la capacidad de los otros recipientes y el chocolate del tubo de circulación."
+        },
+        {
+          "key": "D",
+          "text": "son suficientes, pues el recipiente más bajo es el que recibe el chocolate que se vierte de los otros dos."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El peso del chocolate y la resistencia del material no determinan la capacidad: esta se mide en unidades de volumen.",
+        "B": "Que el chocolate se desborde cuando los tres recipientes estén llenos no reemplaza las medidas que faltan; la capacidad buscada es justamente la de los tres niveles.",
+        "C": "Las medidas del nivel inferior solo dan el volumen de ese recipiente: la capacidad total incluye los otros dos cilindros y el tubo que los conecta, que también se llena de chocolate.",
+        "D": "Aunque el nivel inferior reciba lo que se vierte de los otros, la capacidad total es la suma de los tres recipientes y del tubo; con las medidas del más bajo no se obtiene esa suma."
+      },
+      "general_feedback": "La capacidad de la fuente es la suma de los volúmenes de los tres recipientes cilíndricos más el del tubo de circulación, y en la figura los niveles tienen tamaños distintos: medir solo el inferior no alcanza.",
+      "figure": "figures/razonamiento_cuantitativo_q25.png",
+      "figure_page": 14,
+      "figure_bbox": [
+        212,
+        158,
+        520,
+        300
+      ],
+      "tags": [
+        "figura",
+        "cuerpos geometricos",
+        "volumen"
+      ]
+    }
+  ],
+  "competency_note": "Este cuadernillo no asigna una afirmación distinta a cada pregunta: clasifica cada una dentro de una de las tres competencias del módulo (Interpretación, Formulación y ejecución, y Argumentación)."
+}

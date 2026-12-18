@@ -1,0 +1,30 @@
+{
+  "note": "Enlaces oficiales a los PDF del ICFES usados como fuente del banco de preguntas. Se enlazan directamente al sitio del ICFES en lugar de alojar copias, para respetar sus términos de uso y para que el estudiante siempre consulte la versión vigente.",
+  "origin": "https://www.icfes.gov.co",
+  "documents": {
+    "01_02_Cuadernillo_de_preguntas_Lectura_Critica-_Saber-Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2024/12/01_02_Cuadernillo_de_preguntas_Lectura_Critica-_Saber-Pro.pdf",
+    "02_02_Cuadernillo_de_preguntas_razonamiento_cuantitativo_saber_pro_2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2024/12/02_02_Cuadernillo_de_preguntas_razonamiento_cuantitativo_saber_pro_2018.pdf",
+    "02_diseno_software_MR-Diseno-de-ingenieria-Saber-Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/02_diseno_software_MR-Diseno-de-ingenieria-Saber-Pro.pdf",
+    "03_02_Cuadernillo_de_preguntas_competencias_ciudadanas_Saber_Pro_2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/03_02_Cuadernillo_de_preguntas_competencias_ciudadanas_Saber_Pro_2018.pdf",
+    "03_formulacion_proyectos_ingenieria_Niveles-de-desempeno-formulacion-de-proyectos-de-ingenieria-saber-pro-2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/03_formulacion_proyectos_ingenieria_Niveles-de-desempeno-formulacion-de-proyectos-de-ingenieria-saber-pro-2018.pdf",
+    "03_pensamiento_cientifico_Niveles-de-desempeno-pensamiento-cientifico-saber-pro-2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/03_pensamiento_cientifico_Niveles-de-desempeno-pensamiento-cientifico-saber-pro-2018.pdf",
+    "04_02_Cuadernillo_de_preguntas_comunicacion_escrita_Saber_Pro_2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/04_02_Cuadernillo_de_preguntas_comunicacion_escrita_Saber_Pro_2018.pdf",
+    "14_02_diseno_software_Cuadernillo_de_preguntas_diseno_de_software_saber_pro_2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/14_02_diseno_software_Cuadernillo_de_preguntas_diseno_de_software_saber_pro_2018.pdf",
+    "20-mayo-cuadernillo-pensamiento-cientifico-saber-pro-2026.pdf": "https://www.icfes.gov.co/wp-content/uploads/2026/06/20-mayo-cuadernillo-pensamiento-cientifico-saber-pro-2026.pdf",
+    "20_02_Cuadernillo_de_preguntas-formulacion_de_proyectos_de_ingenieria_Saber_Pro_2018.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/20_02_Cuadernillo_de_preguntas-formulacion_de_proyectos_de_ingenieria_Saber_Pro_2018.pdf",
+    "27-septiembre-ingles-saber-pro-2024.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/12/27-septiembre-ingles-saber-pro-2024.pdf",
+    "978-958-11-0988-3_Preguntas_Explicadas_Comunicacion_Escrita_Saber_Pro_2019.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/978-958-11-0988-3_Preguntas_Explicadas_Comunicacion_Escrita_Saber_Pro_2019.pdf",
+    "Ejemplos_de_preguntas_explicadas_Ingles_Saber_Pro_2021.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/Ejemplos_de_preguntas_explicadas_Ingles_Saber_Pro_2021.pdf",
+    "Ejemplos_de_preguntas_explicadas_competencias_ciudadanas_saber_pro_2019.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/Ejemplos_de_preguntas_explicadas_competencias_ciudadanas_saber_pro_2019.pdf",
+    "Ejemplos_de_preguntas_explicadas_lectura_critica_saber_pro_2019.pdf": "https://www.icfes.gov.co/wp-content/uploads/2024/12/Ejemplos_de_preguntas_explicadas_lectura_critica_saber_pro_2019.pdf",
+    "Ejemplos_de_preguntas_explicadas_razonamiento_cuantitativo_saber_pro_2019.pdf": "https://www.icfes.gov.co/wp-content/uploads/2024/12/Ejemplos_de_preguntas_explicadas_razonamiento_cuantitativo_saber_pro_2019.pdf",
+    "Infografia_Diseno_de_Software_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/Infografia_Diseno_de_Software_Saber_Pro.pdf",
+    "Infografia_Formulacion_de_Proyectos_de_Ingenieria_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/Infografia_Formulacion_de_Proyectos_de_Ingenieria_Saber_Pro.pdf",
+    "Infografia_Pensamiento_Cientifico-_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/Infografia_Pensamiento_Cientifico-_Saber_Pro.pdf",
+    "MR_Formulacion_de_proyectos_de-ingenieria_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/MR_Formulacion_de_proyectos_de-ingenieria_Saber_Pro.pdf",
+    "MR_pensamiento_cientifico_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/03/MR_pensamiento_cientifico_Saber_Pro.pdf",
+    "Preguntas_explicadas_Diseno_de_software_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/Preguntas_explicadas_Diseno_de_software_Saber_Pro.pdf",
+    "Preguntas_explicadas_Formulacion_de_proyectos_de_ingenieria_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/01/Preguntas_explicadas_Formulacion_de_proyectos_de_ingenieria_Saber_Pro.pdf",
+    "Preguntas_explicadas_Pensamiento_científico_Saber_Pro.pdf": "https://www.icfes.gov.co/wp-content/uploads/2025/04/Preguntas_explicadas_Pensamiento_cienti%CC%81fico_Saber_Pro.pdf"
+  }
+}

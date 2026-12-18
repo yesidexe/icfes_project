@@ -1,0 +1,1081 @@
+{
+  "module_id": "pensamiento_cientifico",
+  "module_name": "Pensamiento científico",
+  "source_pdf": "20-mayo-cuadernillo-pensamiento-cientifico-saber-pro-2026.pdf",
+  "year": 2026,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Analizar críticamente los resultados y derivar conclusiones.",
+      "difficulty": null,
+      "stimulus": "Algunas sustancias pueden emitir luz, característica conocida como fluorescencia. Esta propiedad puede usarse en la construcción de sensores, en los cuales la detección se basa en la disminución considerable de la cantidad de luz emitida por la sustancia (decaimiento de la fluorescencia). A continuación, se muestran las gráficas de fluorescencia de dos candidatos para la construcción de un sensor, tanto aislados como en presencia de la molécula X que se quiere detectar (ver figura).",
+      "stimulus_type": "grafico",
+      "stem": "Con base en la información anterior, ¿cuál es el mejor candidato para la construcción de un sensor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El candidato 2, porque presenta mayor fluorescencia que el candidato 1."
+        },
+        {
+          "key": "B",
+          "text": "El candidato 1, porque, aunque hay una disminución en la fluorescencia, el valor no llega a ser cero."
+        },
+        {
+          "key": "C",
+          "text": "El candidato 1, porque presenta la mayor disminución de la fluorescencia."
+        },
+        {
+          "key": "D",
+          "text": "El candidato 2, porque la fluorescencia no se afecta tanto por la presencia de X."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "No es el criterio que exige un sensor: el candidato 2 conserva casi toda su fluorescencia cuando está presente la molécula X (las dos curvas quedan muy próximas), de modo que la señal apenas cambia y no permitiría detectar X. Una fluorescencia alta en ausencia de X no sirve si no hay contraste con la señal en presencia de X.",
+        "B": "El argumento no es válido: para detectar X no se necesita que la fluorescencia llegue a cero, sino que la disminución sea grande y medible. El candidato 1 cumple esa condición (la curva punteada, aislado, está muy por encima de la continua, en presencia de X) y el hecho de que quede señal no lo descalifica.",
+        "C": "En el candidato 1 la fluorescencia cae de forma marcada al añadir X: la curva en presencia de X queda muy por debajo de la curva del candidato aislado. Esa caída es la magnitud que el sensor traduce en detección, y cuanto mayor es el decaimiento, mayor la sensibilidad.",
+        "D": "Es la situación opuesta a la deseada: precisamente porque la fluorescencia del candidato 2 casi no se afecta con X, la respuesta del sensor sería insensible a la presencia del analito."
+      },
+      "general_feedback": "El sensor funciona por decaimiento de la fluorescencia: la señal útil es la diferencia entre la fluorescencia sin X y con X. El mejor candidato es el que presenta la mayor disminución (candidato 1), no el que emite más luz en ausencia de X ni el que resulta casi inafectado por X.",
+      "figure": "figures/pensamiento_cientifico_q01.png",
+      "figure_page": 6,
+      "figure_bbox": [
+        141.9,
+        250.1,
+        470.1,
+        457.6
+      ],
+      "tags": [
+        "grafica",
+        "fluorescencia"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Analizar críticamente los resultados y derivar conclusiones.",
+      "difficulty": null,
+      "stimulus": "En un estudio, se investigó si entrenar a 2.500 metros sobre el nivel del mar (m s. n. m.) mejora el desempeño de los atletas en competencias de ciudades costeras.\n\nEn el estudio se comparó el desempeño de tres atletas (H1, H2 y H3) que entrenaban en una ciudad a 2.500 m s. n. m. con otros tres atletas (L1, L2 y L3) que entrenaban en una ciudad costera al nivel del mar. Posteriormente, se midió el desempeño de los seis atletas, a varias intensidades de ejercicio, en la ciudad costera. Los resultados se muestran en la gráfica (ver figura).\n\nLos investigadores concluyeron que el desempeño dependía del atleta y no de la altitud del lugar donde se entrenaba.",
+      "stimulus_type": "grafico",
+      "stem": "¿Qué cambios en la metodología propuesta por los investigadores les ayudaría a determinar mejor el efecto del entrenamiento a 2.500 m s. n. m. sobre el desempeño de los atletas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cambiar a un grupo de atletas de menor edad al evaluado en el primer experimento para medir el consumo de O2."
+        },
+        {
+          "key": "B",
+          "text": "Aumentar el rango de alturas del entrenamiento para estar más seguros de las conclusiones."
+        },
+        {
+          "key": "C",
+          "text": "Medir el consumo de oxígeno del mismo grupo de atletas antes y después de dos semanas de realizar el entrenamiento en altitud."
+        },
+        {
+          "key": "D",
+          "text": "Medir el consumo de oxígeno de los atletas después de la competencia en la ciudad costera."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "No. Cambiar la población (atletas de menor edad) introduce una nueva variable y rompe la comparación con los resultados ya obtenidos, sin resolver el problema de fondo: cada atleta se midió una sola vez.",
+        "B": "No. Ampliar el rango de alturas agrega tratamientos, pero mantiene el diseño de un solo atleta por condición: la variabilidad entre individuos seguiría confundida con el efecto de la altitud.",
+        "C": "Al medir el mismo grupo de atletas antes y después del entrenamiento en altitud, cada atleta sirve como su propio control: se elimina la variabilidad entre individuos (la que llevó a concluir que el desempeño dependía del atleta) y el cambio observado puede atribuirse al entrenamiento en altitud.",
+        "D": "No. Medir después de la competencia agrega variables no controladas (el esfuerzo y el momento de la competencia) y no establece la comparación antes/después del estímulo de altitud."
+      },
+      "general_feedback": "El estudio comparó 3 atletas entrenados a 2.500 m s. n. m. con 3 entrenados al nivel del mar, con una sola medición por atleta: con una muestra tan pequeña la diferencia individual se mezcla con el efecto de la altitud. Para aislarlo se necesita el mismo grupo medido antes y después del entrenamiento en altitud (diseño de medidas repetidas).",
+      "figure": "figures/pensamiento_cientifico_q02.png",
+      "figure_page": 7,
+      "figure_bbox": [
+        158.6,
+        275.5,
+        470.0,
+        518.5
+      ],
+      "tags": [
+        "grafica",
+        "diseno_experimental"
+      ]
+    },
+    {
+      "number": 3,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "Para mejorar la obtención de nitrógeno en suelos deficientes, se inocula a las leguminosas con bacterias Rhyzobium. Se recomienda no aplicar abono nitrogenado en altas dosis al momento de la siembra, pues si bien una alta concentración de nitrógeno mejora el crecimiento inicial, inhibe la asociación simbiótica y produce un desarrollo deficiente de la planta en etapas posteriores.",
+      "stimulus_type": "grafico",
+      "stem": "Con base en la información anterior, ¿cuál de las siguientes gráficas mostraría los resultados esperados del crecimiento de un cultivo de fríjol inoculado con Rhyzobium, con una sola fertilización inicial y sin fertilización inicial con abono nitrogenado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gráfica A (ver figura)."
+        },
+        {
+          "key": "B",
+          "text": "Gráfica B (ver figura)."
+        },
+        {
+          "key": "C",
+          "text": "Gráfica C (ver figura)."
+        },
+        {
+          "key": "D",
+          "text": "Gráfica D (ver figura)."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "En la gráfica A la curva con aplicación inicial de abono nitrogenado se mantiene por encima de la curva sin aplicación durante todo el periodo: eso describiría un fertilizante que siempre favorece el crecimiento y no recoge la inhibición de la simbiosis.",
+        "B": "La gráfica B reproduce los dos efectos descritos: con la fertilización inicial (línea continua) el cultivo crece más rápido al comienzo, pero luego se estanca en un peso seco menor, mientras que sin fertilización inicial (línea punteada) el arranque es más lento (la simbiosis con Rhizobium tarda en establecerse) y al final el peso seco supera al del tratamiento fertilizado.",
+        "C": "En la gráfica C la curva sin fertilización alcanza a la fertilizada, pero solo se igualan: no muestra el desarrollo deficiente final del tratamiento con abono inicial.",
+        "D": "En la gráfica D la curva sin abono inicial está por encima desde el comienzo, lo que niega el efecto positivo de la fertilización inicial sobre el crecimiento temprano."
+      },
+      "general_feedback": "La información describe un compromiso: el nitrógeno aplicado al momento de la siembra estimula el crecimiento inicial, pero inhibe la asociación simbiótica y por eso el desarrollo posterior es deficiente. La gráfica esperada debe mostrar la curva fertilizada por encima al principio y por debajo al final (gráfica B).",
+      "figure": "figures/pensamiento_cientifico_q03.png",
+      "figure_page": 8,
+      "figure_bbox": [
+        102.0,
+        299.0,
+        549.8,
+        570.7
+      ],
+      "tags": [
+        "grafica",
+        "opciones_graficas"
+      ]
+    },
+    {
+      "number": 4,
+      "competency": "Comprender, comparar, utilizar o proponer modelos que permiten describir, explicar y predecir fenómenos o sistemas.",
+      "difficulty": null,
+      "stimulus": "Cuando se fabrican partículas de un semiconductor (selenuro de cadmio, CdSe) a escala nanométrica, el gap energético entre la banda de conducción y la banda de valencia aumenta, respecto al gap de partículas fabricadas a escala macroscópica. En escala “nano”, el gap energético depende principalmente de las características de la nanopartícula. Para explicar este comportamiento se utiliza el modelo de la partícula en una caja, en el que se modela la energía de una sola partícula confinada en una caja tridimensional y se relacionan estas propiedades a través de la siguiente ecuación:\n\n    E_nanopartícula = E_material + (h²π²)/(2μr²)\n\n    E_nanopartícula = gap energético de las partículas de CdSe a escala nanométrica.\n    E_material = gap energético de las partículas de CdSe a escala macroscópica.\n    h = constante de Dirac.\n    μ = masa de la nanopartícula.\n    r = radio de la nanopartícula.",
+      "stimulus_type": "texto",
+      "stem": "Teniendo en cuenta el modelo de la partícula en una caja, ¿si se quiere maximizar el gap energético de las nanopartículas de CdSe, qué variables deben modificarse?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Se debe disminuir el radio (r) y la masa de las nanopartículas (μ); el gap energético de las partículas a escala macroscópica (E_material) no se puede modificar porque es una constante."
+        },
+        {
+          "key": "B",
+          "text": "Se debe disminuir el radio (r) y el gap energético de las partículas a escala macroscópica (E_material); la masa de las nanopartículas (μ) no se puede modificar porque es una constante."
+        },
+        {
+          "key": "C",
+          "text": "Se debe aumentar el radio (r) y la masa de las nanopartículas (μ); el gap energético de las partículas a escala macroscópica (E_material) debe disminuirse."
+        },
+        {
+          "key": "D",
+          "text": "Se debe aumentar la masa de las nanopartículas (μ) y el gap energético de las partículas a escala macroscópica (E_material); el radio (r) debe disminuirse."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "En E_nanopartícula = E_material + (h²π²)/(2μr²) el término de confinamiento crece si r disminuye (aparece en el denominador, al cuadrado) y si μ disminuye; E_material es una propiedad del CdSe macroscópico, es decir, una constante del modelo que no se modifica cambiando el tamaño de la nanopartícula.",
+        "B": "Invierte los papeles: en el modelo μ (masa de la nanopartícula) es la variable que se puede cambiar, mientras que E_material es la constante. Además, disminuir E_material reduciría el gap en lugar de maximizarlo.",
+        "C": "Contradice la ecuación: aumentar r y μ hace más pequeño el término (h²π²)/(2μr²) y, por tanto, el gap disminuye; E_material tampoco es una variable de diseño.",
+        "D": "Solo es correcto que r debe disminuir: aumentar μ reduce el término de confinamiento y E_material no puede modificarse (aumentarlo no depende del diseño de la nanopartícula)."
+      },
+      "general_feedback": "Para maximizar el gap hay que hacer máximo el término de confinamiento (h²π²)/(2μr²), lo que exige radio pequeño y masa pequeña de la nanopartícula; E_material es una constante del material a escala macroscópica. Es el mismo comportamiento cualitativo que explica que el gap aumente al reducir el tamaño.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "modelo",
+        "formula"
+      ]
+    },
+    {
+      "number": 5,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "La gráfica muestra los resultados obtenidos de geocronología detrítica procedente de cuatro (4) muestras tomadas de una capa de rocas sedimentarias de 210 Ma, cuya proveniencia es un complejo metamórfico formado hace 2500 Ma.",
+      "stimulus_type": "grafico",
+      "stem": "¿Cuál de las muestras en la gráfica tiene resultados más precisos para documentar un evento metamórfico ocurrido entre 1600 Ma y 2000 Ma?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La muestra 4, porque presenta una menor dispersión en el pico alrededor de 1800 Ma."
+        },
+        {
+          "key": "B",
+          "text": "La muestra 3, porque presenta una baja probabilidad relativa alrededor de 1800 Ma."
+        },
+        {
+          "key": "C",
+          "text": "La muestra 2, porque presenta probabilidades en todo el rango de 1600 Ma a 2000 Ma."
+        },
+        {
+          "key": "D",
+          "text": "La muestra 1, porque presenta la mayor probabilidad relativa a la edad de 1900 Ma."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La muestra 4 concentra su probabilidad en un pico estrecho y bien definido alrededor de 1800 Ma, con muy baja dispersión por fuera de ese valor: es la señal más precisa para acotar un evento metamórfico en la ventana 1600-2000 Ma.",
+        "B": "La muestra 3 tiene sus picos principales entre 500 y 700 Ma y una probabilidad relativa baja y dispersa en 1600-2000 Ma: una probabilidad baja en el intervalo de interés no documenta con precisión el evento.",
+        "C": "La muestra 2 reparte su probabilidad a lo largo de todo el rango 1600-2000 Ma (curva ancha y con varios picos), lo que equivale a una edad mal acotada: eso es dispersión, no precisión.",
+        "D": "La altura del pico indica la frecuencia relativa de esa edad entre los circones, no la precisión de la datación: la muestra 1 tiene su máximo cerca de 1900-2000 Ma y picos secundarios que ensanchan la distribución, por lo que acota peor el evento que la muestra 4."
+      },
+      "general_feedback": "Precisión significa concentración de la probabilidad en un intervalo estrecho, no altura del pico. Entre 1600 y 2000 Ma la muestra 4 ofrece el pico más estrecho y aislado (menor dispersión) y es la que mejor documenta un evento metamórfico en ese rango.",
+      "figure": "figures/pensamiento_cientifico_q05.png",
+      "figure_page": 10,
+      "figure_bbox": [
+        167.7,
+        219.7,
+        444.3,
+        401.7
+      ],
+      "tags": [
+        "grafica",
+        "geocronologia"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Precisión vs. dispersión en distribuciones",
+        "body": "Una medición más precisa muestra menor dispersión (pico más estrecho y concentrado alrededor de una única edad), sin picos secundarios distantes."
+      }
+    },
+    {
+      "number": 6,
+      "competency": "Establecer estrategias adecuadas para abordar y resolver problemas.",
+      "difficulty": null,
+      "stimulus": "Un atleta hace el siguiente experimento con el propósito de estimar la potencia que pueden desarrollar sus piernas. Sube trotando por las escaleras de un edificio, de altura conocida, mientras lleva cajas de 20 kg, 40 kg y 60 kg. La potencia será calculada usando la ecuación\n\n    P = mgh/t\n\nDonde m es la masa, g la aceleración de la gravedad, h la altura del edificio y t el tiempo que tarda en subir.",
+      "stimulus_type": "texto",
+      "stem": "Además de la información suministrada, ¿qué más debe conocer el atleta para lograr su propósito?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Su masa."
+        },
+        {
+          "key": "B",
+          "text": "La longitud de sus piernas."
+        },
+        {
+          "key": "C",
+          "text": "El tiempo que tarda en subir el edificio sin cajas."
+        },
+        {
+          "key": "D",
+          "text": "El promedio de los tiempos medidos para diferentes cajas."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "En P = mgh/t la masa m es la masa total que se levanta en cada ascenso: la del atleta más la de la caja (20 kg, 40 kg o 60 kg). La altura h y el tiempo t se miden y g es conocido, pero sin la masa del atleta no se puede calcular la potencia desarrollada.",
+        "B": "La longitud de las piernas no interviene en el modelo: el trabajo contra la gravedad depende de la masa y de la altura del edificio (h), no de la geometría del cuerpo.",
+        "C": "El tiempo sin cajas no aporta el dato que falta (la masa) y, además, el propósito es estimar la potencia en cada condición de carga, no comparar con un ensayo sin carga.",
+        "D": "Promediar los tiempos mejora la estimación del tiempo, pero no reemplaza la masa del atleta, que es la magnitud ausente en la ecuación."
+      },
+      "general_feedback": "En P = mgh/t todas las magnitudes deben conocerse: h (altura del edificio) y t se miden, g es constante y m es la masa levantada, es decir, la del atleta más la de la caja que lleva. Falta, entonces, la masa del atleta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "number": 7,
+      "competency": "Comprender, comparar, utilizar o proponer modelos que permiten describir, explicar y predecir fenómenos o sistemas.",
+      "difficulty": null,
+      "stimulus": "La siguiente figura muestra un modelo para el análisis de las fuerzas que actúan sobre un paracaidista cuando desciende.\n\n    |Ff| = bv²: fuerza de fricción con el aire; b es una constante y v es la velocidad con la que desciende el paracaidista.\n    mg: peso.",
+      "stimulus_type": "grafico",
+      "stem": "¿Cuál de las siguientes opciones es una predicción que se puede hacer teniendo en cuenta el modelo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cuando |Ff| es igual a |mg|, la velocidad de caída del paracaidista es cero."
+        },
+        {
+          "key": "B",
+          "text": "Si |mg| es mayor que |Ff|, la aceleración del paracaidista es hacia arriba."
+        },
+        {
+          "key": "C",
+          "text": "Si |Ff| es igual a |mg|, la aceleración del paracaidista es cero."
+        },
+        {
+          "key": "D",
+          "text": "Durante toda la caída, la aceleración del paracaidista es g."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Confunde aceleración cero con velocidad cero: si |Ff| = |mg| la fuerza neta es nula y la aceleración es cero, pero el paracaidista sigue descendiendo con velocidad constante (velocidad terminal), no en reposo.",
+        "B": "Si el peso supera a la fricción, la fuerza neta apunta hacia abajo y, por la segunda ley de Newton, la aceleración también apunta hacia abajo (el descenso se acelera): la opción invierte el sentido.",
+        "C": "Con |Ff| = |mg| las dos fuerzas se anulan, la fuerza neta es cero y, según a = F_neta/m, la aceleración es cero: el paracaidista desciende a velocidad constante (velocidad terminal).",
+        "D": "La aceleración g corresponde a la caída libre sin resistencia del aire; aquí la fricción bv² crece con la velocidad, de modo que la aceleración neta disminuye durante la caída y tiende a cero."
+      },
+      "general_feedback": "En el modelo actúan dos fuerzas: mg hacia abajo y |Ff| = bv² hacia arriba. La predicción se obtiene de la fuerza neta: cuando ambas se igualan, la fuerza neta es cero y, por lo tanto, la aceleración es cero (velocidad de descenso constante).",
+      "figure": "figures/pensamiento_cientifico_q07.png",
+      "figure_page": 11,
+      "figure_bbox": [
+        130.4,
+        516.7,
+        285.1,
+        616.9
+      ],
+      "tags": [
+        "diagrama",
+        "fuerzas"
+      ]
+    },
+    {
+      "number": 8,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "Se realiza un estudio con un grupo de estudiantes en diversas clases, para evaluar la relación entre los resultados de pares de asignaturas. Los datos se organizaron en las gráficas que se muestran a continuación.",
+      "stimulus_type": "grafico",
+      "stem": "De acuerdo con lo anterior, ¿cuál de las siguientes conclusiones sobre las notas es correcta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La nota de Español depende de la nota en Cálculo porque su correlación es alta; entre las notas de Historia y Física no hay tal dependencia."
+        },
+        {
+          "key": "B",
+          "text": "Existe una baja correlación entre las notas de Física e Historia; hay una alta correlación entre las notas de Cálculo y Español."
+        },
+        {
+          "key": "C",
+          "text": "En ninguno de los dos casos se puede concluir existencia de correlación entre las notas de las asignaturas."
+        },
+        {
+          "key": "D",
+          "text": "Dada la correlación entre las notas de Español y Cálculo, se observa que aumentos en la nota de Español ocasionan aumentos en la nota de Cálculo."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Habla de dependencia (una nota 'depende' de la otra) a partir de una correlación: la nube de puntos solo muestra asociación, no dependencia causal. Además, la muestra se limita a un grupo de estudiantes y a unas asignaturas concretas.",
+        "B": "En el primer diagrama (Cálculo-Español) los puntos se ajustan a una recta ascendente y estrecha: correlación alta y positiva; en el segundo (Física-Historia) los puntos aparecen dispersos, sin tendencia: correlación baja o nula.",
+        "C": "Niega la correlación que se observa en el primer diagrama, donde las notas de Cálculo y Español varían conjuntamente.",
+        "D": "Atribuye causalidad y una dirección ('aumentos en Español ocasionan aumentos en Cálculo') a lo que es una asociación estadística; con datos observacionales no se puede establecer que una nota cause la otra."
+      },
+      "general_feedback": "De un diagrama de dispersión se puede concluir el grado y el sentido de la asociación: alta y positiva entre Cálculo y Español (puntos alineados) y baja entre Física e Historia (puntos dispersos). La correlación no demuestra dependencia causal.",
+      "figure": "figures/pensamiento_cientifico_q08.png",
+      "figure_page": 12,
+      "figure_bbox": [
+        220.6,
+        196.3,
+        391.4,
+        543.7
+      ],
+      "tags": [
+        "dispersion",
+        "correlacion"
+      ]
+    },
+    {
+      "number": 9,
+      "competency": "Establecer estrategias adecuadas para abordar y resolver problemas.",
+      "difficulty": null,
+      "stimulus": "Un resorte de n vueltas se parametriza en el espacio como\n\n    f(s) = (x = cos(2s), y = sen(2s), z = s/π) con s en [0, nπ]",
+      "stimulus_type": "grafico",
+      "stem": "De acuerdo con la información anterior, ¿qué par de puntos sirven para calcular la distancia (d) entre cada vuelta del resorte?",
+      "options": [
+        {
+          "key": "A",
+          "text": "f(0) y f(π/2)"
+        },
+        {
+          "key": "B",
+          "text": "f(0) y f(π)"
+        },
+        {
+          "key": "C",
+          "text": "f(0) y f(π/4)"
+        },
+        {
+          "key": "D",
+          "text": "f(0) y f(1)"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Con s = π/2 el ángulo 2s avanza media revolución y la altura avanza medio paso: f(0) = (1, 0, 0) y f(π/2) = (cos π, sen π, 1/2) = (−1, 0, 0,5). La distancia entre ellos (√(2² + 0,5²) ≈ 2,06) es la separación entre los lados opuestos de una misma vuelta, no el paso entre vueltas.",
+        "B": "En este resorte una vuelta completa corresponde a un aumento de Δs = π, porque el argumento de cos y sen (2s) avanza 2π; entonces f(0) = (1, 0, 0) y f(π) = (cos 2π, sen 2π, π/π) = (1, 0, 1) son dos puntos con la misma posición angular en vueltas consecutivas y su distancia es |f(π) − f(0)| = 1 unidad, que es exactamente el avance vertical (el paso) entre vueltas.",
+        "C": "Con s = π/4 el punto es f(π/4) = (cos π/2, sen π/2, 1/4) = (0, 1, 0,25), un cuarto de vuelta después de f(0); su distancia a f(0) (≈ 1,44) recorre la curva dentro de la misma vuelta y no mide la separación entre vueltas.",
+        "D": "Con s = 1 el punto f(1) = (cos 2, sen 2, 1/π) ≈ (−0,42; 0,91; 0,32) está todavía dentro de la primera vuelta (Δs = 1 < π); su distancia a f(0) (≈ 1,71) es una cuerda de esa vuelta, no el paso del resorte."
+      },
+      "general_feedback": "Para medir el paso d hay que tomar dos puntos que ocupen la misma posición angular en vueltas contiguas: como cos(2s) y sen(2s) repiten su valor cada π unidades de s, ese par es f(0) y f(π). Al sustituir, f(0) = (1, 0, 0) y f(π) = (1, 0, 1), de modo que d = 1 unidad, el avance vertical de una vuelta completa.",
+      "figure": "figures/pensamiento_cientifico_q09.png",
+      "figure_page": 13,
+      "figure_bbox": [
+        187.0,
+        209.7,
+        425.0,
+        388.3
+      ],
+      "tags": [
+        "diagrama",
+        "geometria"
+      ]
+    },
+    {
+      "number": 10,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "Para datar la edad de las rocas sedimentarias es común el uso de fósiles, este método da como resultado intervalos de tiempo. La siguiente gráfica muestra la edad en millones de años (Ma), en la cual aparecen y se extinguen ciertos fósiles.",
+      "stimulus_type": "grafico",
+      "stem": "Después de tomar 500 muestras en una capa de rocas se encuentran los fósiles F1, F2 y F3, pero no F4. Con base en estos resultados, ¿cuál es la edad de la capa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Entre 10 y 90 millones de años."
+        },
+        {
+          "key": "B",
+          "text": "Entre 20 y 40 millones de años."
+        },
+        {
+          "key": "C",
+          "text": "Entre 20 y 50 millones de años."
+        },
+        {
+          "key": "D",
+          "text": "Entre 10 y 60 millones de años."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Entre 10 y 90 Ma es el rango de F1, el fósil más longevo del registro; la opción ignora que la presencia de F2 y F3 y la ausencia de F4 restringen mucho más el intervalo.",
+        "B": "F2 está presente entre 20 y 50 Ma y F3 entre 20 y 60 Ma, de modo que la coexistencia de los tres fósiles hallados exige una edad de 20 Ma o más; y como F4 aparece desde el intervalo 40-50 Ma y no se encontró en las 500 muestras, la capa debe ser anterior a 40 Ma. El intervalo que cumple ambas condiciones es 20-40 Ma.",
+        "C": "Corresponde a la intersección de F1, F2 y F3 (20-50 Ma), pero olvida el criterio de ausencia: en la parte alta de ese intervalo (40-50 Ma) ya debería aparecer F4, y no aparece.",
+        "D": "Es un intervalo aún más amplio: incluye edades en las que F2 ya se extinguió y en las que F4 ya existía, dos situaciones contradictorias con lo observado en la capa."
+      },
+      "general_feedback": "La edad se acota con dos criterios simultáneos: la coexistencia de los fósiles presentes (F1, F2 y F3 coexisten a partir de 20 Ma) y la ausencia de F4, cuya primera aparición es anterior a los 50 Ma. La capa debe ser más antigua que 20 Ma (es decir, tener más de 20 millones de años) y más joven que 40 Ma: entre 20 y 40 millones de años.",
+      "figure": "figures/pensamiento_cientifico_q10.png",
+      "figure_page": 14,
+      "figure_bbox": [
+        231.7,
+        212.8,
+        380.3,
+        459.1
+      ],
+      "tags": [
+        "grafica",
+        "fosiles"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Datación bioestratigráfica por coexistencia de fósiles",
+        "body": "La edad posible de una capa se acota al rango en que todos los fósiles hallados coexisten y están ausentes los fósiles guía exclusivos de rangos anteriores o posteriores."
+      }
+    },
+    {
+      "number": 11,
+      "competency": "Plantear preguntas y proponer explicaciones o conjeturas que puedan ser abordadas con rigor científico.",
+      "difficulty": null,
+      "stimulus": "A los materiales en los que la resistencia eléctrica se anula, al disminuir su temperatura por debajo de un valor crítico Tc, se les llama superconductores. En un laboratorio se preguntan si la Tc de determinado superconductor depende del ancho de la muestra. Para responder la pregunta, se midió la temperatura crítica de diferentes muestras del material superconductor cuya única diferencia fue su ancho. Los resultados se presentan en la siguiente gráfica.",
+      "stimulus_type": "grafico",
+      "stem": "Teniendo en cuenta la información anterior, ¿qué nueva pregunta podría derivarse de este estudio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "¿Por qué unos materiales son superconductores y otros no?"
+        },
+        {
+          "key": "B",
+          "text": "¿Cambia el valor de Tc cuando el ancho de la muestra es menor que 2 mm?"
+        },
+        {
+          "key": "C",
+          "text": "¿Cuál es el mejor modelo para explicar la superconductividad?"
+        },
+        {
+          "key": "D",
+          "text": "¿Cómo cambia Tc cuando el ancho de la muestra está entre 2 mm y 8 mm?"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Es una pregunta general sobre el fenómeno de la superconductividad, no se deriva de los datos obtenidos (que tratan sobre el ancho de la muestra) y no se puede responder con el montaje descrito.",
+        "B": "El estudio midió anchos entre 2 mm y 8 mm y encontró que Tc no cambia en ese intervalo; una pregunta nueva y abordable con el mismo montaje es qué ocurre fuera de lo medido, por ejemplo con muestras más delgadas que 2 mm.",
+        "C": "Pregunta por el modelo teórico de la superconductividad: corresponde a un marco teórico distinto y no se desprende de las mediciones de Tc frente al ancho.",
+        "D": "Es exactamente lo que el estudio ya respondió: entre 2 mm y 8 mm Tc se mantiene aproximadamente en 75 K, así que no es una pregunta nueva."
+      },
+      "general_feedback": "Una pregunta derivada debe surgir de los resultados y abrir un aspecto no explorado. Como el estudio cubrió anchos de 2 a 8 mm y allí Tc no varió, la extensión natural es preguntar por anchos fuera de ese rango (menores que 2 mm).",
+      "figure": "figures/pensamiento_cientifico_q11.png",
+      "figure_page": 15,
+      "figure_bbox": [
+        152.9,
+        247.5,
+        466.0,
+        365.4
+      ],
+      "tags": [
+        "grafica",
+        "superconductividad"
+      ]
+    },
+    {
+      "number": 12,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "En una tienda se utilizan tres pesas, con la certeza de que la pesa X está bien calibrada pero no se sabe cómo están las otras dos. Se pesaron cuatro productos en las tres pesas y se obtuvieron los resultados que se muestran en la siguiente tabla:\n\n                  X (kg)   Y (kg)   Z (kg)\n    Fresas          4,0      4,0      4,3\n    Naranjas        4,0      4,1      4,2\n    Manzanas        4,0      4,0      4,3\n    Limones         4,0      4,1      4,2",
+      "stimulus_type": "tabla",
+      "stem": "Teniendo en cuenta los resultados obtenidos para las pesas Y y Z, ¿cuál de las dos proporciona los resultados más exactos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La pesa Y, porque dos mediciones son iguales a las de la pesa X."
+        },
+        {
+          "key": "B",
+          "text": "La pesa Z, porque sus cuatro mediciones son cercanas entre ellas."
+        },
+        {
+          "key": "C",
+          "text": "La pesa Y, porque las cuatro mediciones son cercanas a las de la pesa X."
+        },
+        {
+          "key": "D",
+          "text": "La pesa Z, porque hay dos pares de mediciones iguales entre sí."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Identifica la pesa correcta (Y), pero con un argumento incompleto: solo menciona dos de las cuatro mediciones. La exactitud se evalúa comparando todas las lecturas con el valor de referencia.",
+        "B": "La cercanía entre las cuatro mediciones de Z indica precisión (repetibilidad), no exactitud: aunque Z es repetitiva, todas sus lecturas están desplazadas (+0,2 a +0,3 kg) respecto a la pesa patrón X.",
+        "C": "La exactitud es la cercanía al valor verdadero (la pesa X, bien calibrada): las cuatro lecturas de Y (4,0; 4,1; 4,0 y 4,1 kg) se desvían como máximo 0,1 kg de X, mientras que las de Z (4,3; 4,2; 4,3 y 4,2 kg) se desvían entre 0,2 y 0,3 kg.",
+        "D": "Que Z tenga dos pares de mediciones iguales habla otra vez de repetibilidad (precisión) y no corrige su sesgo respecto a X: no es la más exacta."
+      },
+      "general_feedback": "Exactitud es qué tan cerca está la medición del valor de referencia (X); precisión es qué tan parecidas son entre sí las mediciones repetidas. Con la pesa X como referencia, Y es la más exacta (desviación máxima 0,1 kg) y Z es más repetible pero está sesgada (0,2 a 0,3 kg por encima).",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "exactitud"
+      ],
+      "original_figure": "figures/pc_12_tabla.png",
+      "concept_tip": {
+        "title": "Concepto clave: Exactitud vs. precisión en instrumentos",
+        "body": "Exactitud es qué tan cerca está la medición del valor real (referencia calibrada X); precisión es qué tan repetibles son los valores entre sí."
+      }
+    },
+    {
+      "number": 13,
+      "competency": "Establecer estrategias adecuadas para abordar y resolver problemas.",
+      "difficulty": null,
+      "stimulus": "Una molécula diatómica puede modelarse como un sistema de dos masas unidas por un resorte, en el que la constante de elasticidad del resorte daría cuenta de la fuerza de ligadura entre los átomos de acuerdo con la ley de Hooke:\n\n    Fuerza = −K · ∆x\n\nDonde K es la constante del resorte y ∆x es la distancia entre los átomos que conforman la molécula.\n\nSi se considera el caso en el que los dos átomos son iguales, la frecuencia de oscilación de la molécula podría expresarse como\n\n    f = (1/2π) · √(2K/m)\n\nDonde m es la masa de cada átomo. En la práctica, se mide la frecuencia de oscilación de la molécula para determinar la fuerza efectiva entre los átomos.",
+      "stimulus_type": "texto",
+      "stem": "En este caso, ¿cuáles serían las variables de entrada y de salida del modelo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Entrada: la frecuencia de oscilación, la constante del resorte y la masa de los átomos. Salida: la fuerza efectiva entre los átomos."
+        },
+        {
+          "key": "B",
+          "text": "Entrada: la masa de los átomos, la frecuencia de oscilación y la distancia interatómica. Salida: la fuerza efectiva entre los átomos."
+        },
+        {
+          "key": "C",
+          "text": "Entrada: la constante del resorte, la distancia interatómica y la masa del resorte. Salida: la frecuencia de oscilación."
+        },
+        {
+          "key": "D",
+          "text": "Entrada: la fuerza entre los átomos, la frecuencia de oscilación y la masa del resorte. Salida: la energía de ligadura."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La constante del resorte no se conoce de antemano porque es justamente lo que se quiere determinar a partir del modelo.",
+        "B": "El modelo se usa para obtener la fuerza efectiva entre los átomos (salida) a partir de lo que se mide o se conoce: la frecuencia de oscilación, la masa de los átomos y la distancia interatómica, que entra por la ley de Hooke Fuerza = −K·Δx.",
+        "C": "Propone usar el modelo al revés (predecir f a partir de K), pero en el experimento K no se conoce; además, 'la masa del resorte' no es una variable del modelo (la masa que aparece es la de los átomos).",
+        "D": "Toma como entrada la fuerza entre los átomos, que es precisamente la incógnita, e introduce una salida (energía de ligadura) y una variable (masa del resorte) que no aparecen en el modelo."
+      },
+      "general_feedback": "En la práctica se mide la frecuencia de oscilación para determinar la fuerza efectiva entre los átomos: las entradas del modelo son las magnitudes medidas o conocidas (m, f y la distancia interatómica Δx) y la salida es la fuerza efectiva, que se obtiene a través de K.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "modelo",
+        "formula"
+      ]
+    },
+    {
+      "number": 14,
+      "competency": "Plantear preguntas y proponer explicaciones o conjeturas que puedan ser abordadas con rigor científico.",
+      "difficulty": null,
+      "stimulus": "Se cree que el color llamativo de los machos en ciertas especies de peces puede ser explicado por la siguiente hipótesis de selección sexual: “las hembras eligen machos con características prominentes, como aletas caudales grandes y coloridas, pero estas características tienen un costo, porque mantenerlas hasta la edad reproductiva implica mayores gastos energéticos y hace a los machos más vulnerables”.",
+      "stimulus_type": "texto",
+      "stem": "¿Cuál de las siguientes premisas apoya esta hipótesis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Los peces machos tienen color llamativo únicamente durante la época reproductiva y el color sirve para señalar vigor sexual."
+        },
+        {
+          "key": "B",
+          "text": "Los peces machos con colores llamativos son identificados más fácilmente por depredadores, pero tienen mayor probabilidad de reproducirse en la etapa adulta."
+        },
+        {
+          "key": "C",
+          "text": "Los peces machos compiten entre sí por las hembras y solo los machos vencedores se reproducen."
+        },
+        {
+          "key": "D",
+          "text": "El color llamativo de los machos es heredable y es seleccionado porque las hembras buscan tener crías con colores llamativos para continuar en la próxima generación."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Aporta la idea de señalización, pero omite el costo que sostiene la hipótesis y añade una restricción temporal ('únicamente durante la época reproductiva') que no responde al compromiso entre beneficio y gasto energético o vulnerabilidad.",
+        "B": "La premisa reúne los dos elementos de la hipótesis: el beneficio (mayor probabilidad de reproducirse) y el costo (ser detectado más fácilmente por los depredadores), que es lo que explica por qué el rasgo se mantiene a pesar de ser desventajoso para la supervivencia.",
+        "C": "Describe competencia entre machos (selección intrasexual), no la elección de las hembras, y no menciona el costo del rasgo llamativo.",
+        "D": "Cambia el mecanismo: atribuye la preferencia de las hembras a buscar crías llamativas, un beneficio indirecto que no es el vigor sexual, y tampoco incorpora el costo energético o de vulnerabilidad."
+      },
+      "general_feedback": "La hipótesis es de selección sexual con un compromiso: el rasgo atrae a las hembras (beneficio reproductivo), pero cuesta energía y aumenta la exposición a los depredadores (costo). La premisa que la apoya debe mostrar ambos lados, como hace la opción B.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "hipotesis",
+        "seleccion_sexual"
+      ]
+    },
+    {
+      "number": 15,
+      "competency": "Establecer estrategias adecuadas para abordar y resolver problemas.",
+      "difficulty": null,
+      "stimulus": "En un hospital realizaron el siguiente protocolo a algunos pacientes con infecciones bacterianas:\n\n1. Toma de muestras de las secreciones donde se presenta infección bacteriana en los pacientes.\n2. Siembra de las muestras de cada paciente en medios de cultivo con tetraciclina, penicilina o sulfonamidas como antibióticos.\n3. Tabulación de resultados en el siguiente formato de tabla, donde se colocará (+) si hay crecimiento de bacterias y (-) si no hay crecimiento de bacterias:\n\n                                        Medio con   Medio con   Medio con    Control (medio\n                                       tetraciclina penicilina sulfonamidas sin antibiótico)\n    Muestra del paciente 1\n    Muestra del paciente 2\n    Muestra del paciente 3",
+      "stimulus_type": "tabla",
+      "stem": "Con base en la información anterior, ¿qué se quiere con este protocolo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Analizar los antibióticos que causan efectos secundarios en cada paciente."
+        },
+        {
+          "key": "B",
+          "text": "Establecer el medio de cultivo que permite el crecimiento de todo tipo de bacterias."
+        },
+        {
+          "key": "C",
+          "text": "Identificar el antibiótico a usar, para que disminuya la infección de cada paciente."
+        },
+        {
+          "key": "D",
+          "text": "Cuantificar el número de bacterias que posee cada uno de los pacientes enfermos."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El protocolo mide crecimiento bacteriano en presencia de antibióticos, no efectos secundarios en los pacientes: para eso habría que hacer seguimiento clínico.",
+        "B": "No se busca un medio que permita crecer a todo tipo de bacterias: los medios con antibiótico buscan justamente lo contrario, discriminar qué bacterias crecen y cuáles no; el control sin antibiótico sirve de referencia de viabilidad.",
+        "C": "Al sembrar la muestra de cada paciente en medios con distintos antibióticos y comparar con el control sin antibiótico, se identifica en cuál de ellos no hay crecimiento: ese es el antibiótico al que la bacteria es sensible y, por tanto, el más útil para tratar la infección de ese paciente.",
+        "D": "El formato de tabulación solo registra presencia (+) o ausencia (−) de crecimiento, no el número de bacterias: no hay recuento ni diluciones."
+      },
+      "general_feedback": "El protocolo es un antibiograma: la muestra de cada paciente se expone por separado a varios antibióticos y a un control sin antibiótico. Comparar el crecimiento con el control permite establecer a qué antibiótico es sensible la bacteria de cada paciente y orientar así el tratamiento.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "microbiologia"
+      ],
+      "original_figure": "figures/pc_15_tabla.png"
+    },
+    {
+      "number": 16,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "En un estudio se quiere probar el efecto de las bacterias fijadoras de nitrógeno sobre el crecimiento de frutos en plantas de soya. Para esto se tomaron varias plantas de soya; a un grupo (P) de estas plantas se le inocularon bacterias fijadoras de nitrógeno, y al otro grupo (R) no se le inocularon. En la tabla, se muestran los resultados, después de 150 días del experimento, del peso del fruto en una muestra de 5 plantas del grupo P y 5 plantas del grupo R:\n\n                        Masa del fruto de la planta de soya (g)\n    Planta     P (inoculadas)   R (no inoculadas)\n      1             1,76              0,49\n      2               -               0,85\n      3             1,03                -\n      4             1,53              1,54\n      5               -               1,01\n\nEn algunas de estas plantas no se registraron datos porque fueron atacadas por una plaga; por tanto, hay una incertidumbre en los datos.",
+      "stimulus_type": "tabla",
+      "stem": "Para disminuir esta incertidumbre, ¿qué decisión sería más apropiada?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inocular otras plantas diferentes de la soya."
+        },
+        {
+          "key": "B",
+          "text": "Aumentar el muestreo de las plantas."
+        },
+        {
+          "key": "C",
+          "text": "Cambiar de terreno las plantas inoculadas."
+        },
+        {
+          "key": "D",
+          "text": "Probar otros instrumentos más precisos para obtener el peso."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Cambiar de especie no responde a la pregunta del estudio (el efecto de las bacterias fijadoras en la soya) y añade una fuente de variación; la incertidumbre por falta de datos seguiría igual.",
+        "B": "La incertidumbre proviene de que se perdió información: de 5 plantas por grupo quedaron solo 3 datos válidos en P y 4 en R. Aumentar el número de plantas muestreadas (más repeticiones por grupo) reduce el error de muestreo y permite comparar los grupos con mayor confianza.",
+        "C": "Mover de terreno las plantas inoculadas introduce un factor de confusión (suelo, luz y manejo distintos) y no recupera los datos perdidos por la plaga.",
+        "D": "La pérdida de datos no se debe a la precisión del instrumento de pesaje, sino a que las plantas fueron atacadas por una plaga; un instrumento más preciso no reduce esa incertidumbre biológica."
+      },
+      "general_feedback": "La incertidumbre viene del tamaño de muestra y de la pérdida de individuos (en P quedan 1,03; 1,53 y 1,76 g; en R, 0,49; 0,85; 1,01 y 1,54 g, con un valor de R que se solapa con los de P). La decisión apropiada es aumentar el muestreo, es decir, repetir el experimento con más plantas por grupo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "incertidumbre"
+      ],
+      "original_figure": "figures/pc_16_tabla.png",
+      "concept_tip": {
+        "title": "Concepto clave: Reducir incertidumbre experimental",
+        "body": "Para disminuir la incertidumbre estadística (error estándar o dispersión muestral), la medida metodológica directa es aumentar el tamaño de la muestra bajo las mismas condiciones."
+      }
+    },
+    {
+      "number": 17,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "La siguiente gráfica se usa para mostrar el comportamiento de un gas ideal, el cual, puede ser descrito como una gran cantidad de partículas que se mueven aleatoriamente mientras chocan unas con otras.\n\nLa magnitud de la velocidad de las partículas obedece una distribución de probabilidades tal que pocas partículas tienen velocidades muy pequeñas o muy altas.",
+      "stimulus_type": "grafico",
+      "stem": "Con base en lo anterior, ¿cuáles pueden ser los rótulos P, Q y R en la gráfica para que se describa la distribución de velocidades?",
+      "options": [
+        {
+          "key": "A",
+          "text": "P: Número de partículas Q: Velocidad R: Velocidad promedio."
+        },
+        {
+          "key": "B",
+          "text": "P: Velocidad Q: Número de partículas R: Velocidad promedio."
+        },
+        {
+          "key": "C",
+          "text": "P: Velocidad Q: Número de partículas R: Velocidad más probable."
+        },
+        {
+          "key": "D",
+          "text": "P: Número de partículas Q: Velocidad R: Número de partículas promedio."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Intercambia los ejes: el número de partículas no puede ir en el eje horizontal ni la velocidad en el vertical, porque una distribución de velocidades asigna a cada velocidad (eje x) cuántas partículas tienen ese valor (eje y).",
+        "B": "P (eje horizontal) es la velocidad y Q (eje vertical) el número de partículas, tal como lo exige una distribución de probabilidad de velocidades; R marca el valor representativo de la distribución, es decir, la velocidad promedio, que queda a la derecha del máximo porque la curva tiene una cola larga hacia las velocidades altas.",
+        "C": "Deja bien P y Q, pero identifica mal el punto señalado: la velocidad más probable corresponde al máximo de la curva, y en la figura la línea de R está trazada a la derecha de ese máximo.",
+        "D": "Además de intercambiar los ejes, propone un rótulo que no existe como propiedad de la distribución ('número de partículas promedio')."
+      },
+      "general_feedback": "La gráfica describe la distribución de Maxwell-Boltzmann: en el eje horizontal (P) se representa la velocidad y en el vertical (Q) el número o la fracción de partículas que tienen cada velocidad. El máximo corresponde a la velocidad más probable y R, situado a su derecha, al valor promedio de la distribución.",
+      "figure": "figures/pensamiento_cientifico_q17.png",
+      "figure_page": 21,
+      "figure_bbox": [
+        182.6,
+        208.2,
+        429.4,
+        341.6
+      ],
+      "tags": [
+        "grafica",
+        "distribucion"
+      ]
+    },
+    {
+      "number": 18,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "En una construcción, se deben transportar bloques de cemento, y para hacerlo cuentan con cuerdas que resisten un peso máximo de 500 N cada una; no se sabe cuánto pesan los bloques con el contenedor que los mantiene juntos. La masa de los bloques está entre los 60 kg y 100 kg, mientras que la del contenedor está entre 70 kg y 80 kg (suponga que la aceleración gravitacional es 10 m/s2). La figura describe la situación.",
+      "stimulus_type": "grafico",
+      "stem": "Teniendo en cuenta la información anterior, ¿cuál es el número mínimo de cuerdas que debe usarse para transportar los bloques sin que haya riesgo de ruptura?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cinco cuerdas."
+        },
+        {
+          "key": "B",
+          "text": "Una cuerda."
+        },
+        {
+          "key": "C",
+          "text": "Cuatro cuerdas."
+        },
+        {
+          "key": "D",
+          "text": "Tres cuerdas."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Cinco cuerdas también evitan la ruptura, pero no es el número mínimo: la pregunta pide el menor número de cuerdas que garantiza seguridad.",
+        "B": "Una sola cuerda resiste 500 N, muy por debajo del peso del conjunto (entre 1.300 N y 1.800 N): se rompería.",
+        "C": "En el caso más desfavorable la masa total es 100 kg (bloques) + 80 kg (contenedor) = 180 kg, es decir, 1.800 N con g = 10 m/s². Como cada cuerda resiste 500 N, se necesitan al menos 1.800/500 = 3,6 cuerdas; al redondear hacia arriba, 4 cuerdas (con 4 la capacidad es 2.000 N).",
+        "D": "Tres cuerdas soportan 1.500 N, que es menos que los 1.800 N del caso más desfavorable: habría riesgo de ruptura."
+      },
+      "general_feedback": "Se debe diseñar con el peor escenario: la masa máxima de los bloques (100 kg) más la máxima del contenedor (80 kg) dan 180 kg, es decir, 1.800 N. Dividiendo entre la resistencia de cada cuerda (500 N) resulta 3,6, y como no se pueden usar fracciones de cuerda se requieren 4.",
+      "figure": "figures/pensamiento_cientifico_q18.png",
+      "figure_page": 22,
+      "figure_bbox": [
+        185.4,
+        250.5,
+        426.6,
+        477.0
+      ],
+      "tags": [
+        "diagrama",
+        "fuerzas"
+      ]
+    },
+    {
+      "number": 19,
+      "competency": "Establecer estrategias adecuadas para abordar y resolver problemas.",
+      "difficulty": null,
+      "stimulus": "Una técnica para la deteción de errores en la transmición de mensajes en código binario (series de ceros y unos) consiste en agregar al final de cada mensaje enviado un 0 o un 1 de forma que el número total de unos en el mensaje sea siempre un número par. Si en un mensaje recibido el número de unos es impar, es porque parte del mensaje se alteró en la transmisión.\n\nUn ingeniero recibe el siguiente mensaje enviado con la técnica mencionada:\n\n    01001000 01100101 01101100 011011111",
+      "stimulus_type": "texto",
+      "stem": "Al analizarlo, él concluye que hay exactamente un número incorrecto en el mensaje. ¿Esta conclusión se puede deducir a partir del mensaje recibido?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, porque el mensaje contiene una cantidad par de unos y por lo tanto no puede contener ningún error."
+        },
+        {
+          "key": "B",
+          "text": "Sí, porque el mensaje contiene una cantidad impar de unos y esto garantiza que hubo un solo error en la transmisión."
+        },
+        {
+          "key": "C",
+          "text": "No, porque solo es posible establecer que hay números incorrectos, pero no la cantidad exacta de estos."
+        },
+        {
+          "key": "D",
+          "text": "Sí, porque el número incorrecto podría ser el último, que se agregó a propósito, y el resto del mensaje podría ser correcto."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El conteo no es par: 01001000 tiene 2 unos, 01100101 tiene 4, 01101100 tiene 4 y 011011111 tiene 7, para un total de 17 unos (impar). La opción parte, entonces, de un dato falso.",
+        "B": "Una cantidad impar de unos indica que el número de bits alterados es impar (1, 3, 5...), pero la paridad no permite saber cuántos fueron: cualquier número impar de errores produce el mismo resultado.",
+        "C": "El mensaje recibido tiene 17 unos (impar), lo que prueba que hubo alteraciones, pero el bit de paridad solo detecta que el número de errores es impar: no permite contarlos ni localizarlos, así que no se puede concluir que haya exactamente uno.",
+        "D": "Es una posibilidad, no una deducción: el error podría estar en el bit de paridad, en cualquiera de los bits de datos o ser varios bits a la vez. Del mensaje recibido no se puede saber cuál es el alterado."
+      },
+      "general_feedback": "La técnica de paridad solo verifica que el número de unos sea par. En el mensaje recibido la suma de unos es 17 (impar), luego hubo error, pero la paridad no informa cuántos bits se alteraron ni cuáles: solo se puede afirmar que el número de errores es impar.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "codigo_binario",
+        "paridad"
+      ]
+    },
+    {
+      "number": 20,
+      "competency": "Comprender, comparar, utilizar o proponer modelos que permiten describir, explicar y predecir fenómenos o sistemas.",
+      "difficulty": null,
+      "stimulus": "La masa (m) de cierto isótopo radiactivo decae exponencialmente en función del tiempo transcurrido (t). Para este isótopo se tienen las siguientes mediciones:\n\n    t    m\n    0    60\n    2    30\n    4    15\n\nUn modelo que estima el tiempo transcurrido t cuando quedan m gramos del isótopo es el siguiente:\n\n    t = 2 · log₂(m/60)",
+      "stimulus_type": "texto",
+      "stem": "¿Este modelo representa el tiempo transcurrido adecuadamente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, porque transcurren 2 horas cada vez que la masa se reduce a la mitad."
+        },
+        {
+          "key": "B",
+          "text": "No, porque cuando m > 60 la estimación del tiempo es negativa."
+        },
+        {
+          "key": "C",
+          "text": "Sí, porque cuando m = 0 el tiempo transcurrido t es 0."
+        },
+        {
+          "key": "D",
+          "text": "No, porque a medida que la masa disminuye, el tiempo estimado disminuye."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El modelo reproduce bien los tres datos (m = 60 → t = 0; 30 → 2; 15 → 4) y la reducción a la mitad cada 2 unidades de tiempo; sin embargo, esta opción solo comprueba el ajuste en los puntos medidos y no examina la validez del modelo fuera de ellos, que es lo que se cuestiona.",
+        "B": "El modelo t = 2·log₂(60/m) solo tiene sentido para 0 < m ≤ 60: si m > 60, el cociente 60/m es menor que 1 y el logaritmo resulta negativo, de modo que el modelo predice tiempos transcurridos negativos, algo físicamente imposible. Por eso no representa adecuadamente el fenómeno en todo su dominio.",
+        "C": "Falso: cuando m = 0 la expresión 60/m no está definida (el logaritmo crece sin límite) y t = 0 corresponde a m = 60, no a m = 0.",
+        "D": "Falso: al disminuir la masa, 60/m aumenta y el logaritmo también, de modo que el tiempo estimado crece; el modelo hace justamente lo esperado."
+      },
+      "general_feedback": "El modelo ajusta los tres datos, pero su dominio está limitado a 0 < m ≤ 60: para m > 60 (más masa que la inicial) predice tiempos negativos, lo que muestra que no es válido como descripción general del fenómeno; la opción B señala esa limitación. NOTA SOBRE EL MODELO: el cuadernillo imprime «t = 2 · log₂(m/60)», pero con esa fracción el modelo no reproduce las mediciones (en m = 30 daría t = −2) y la clave oficial tampoco se sostiene. La clave del ICFES corresponde a «t = 2 · log₂(60/m)», que sí ajusta los datos (m = 30 → t = 2 y m = 15 → t = 4) y con la cual la opción B es verdadera: si m > 60 el argumento es menor que 1 y el logaritmo es negativo. Se transcribe aquí la fórmula que hace coherente el ítem con su respuesta oficial.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "modelo"
+      ]
+    },
+    {
+      "number": 21,
+      "competency": "Comprender, comparar, utilizar o proponer modelos que permiten describir, explicar y predecir fenómenos o sistemas.",
+      "difficulty": null,
+      "stimulus": "La Ley de Walther establece que una sucesión vertical de rocas con características similares (facies), sin discontinuidades estratigráficas, deben haber sido el producto de ambientes asociados espacialmente. De este modo, dichas facies han sido formadas en ambientes lateralmente adyacentes. La clasificación de las facies puede ser por características litológicas (similares o distintas) o por cómo se depositaron (al mismo tiempo o en tiempos distintos). En el siguiente modelo se observa una sucesión de rocas, depositadas en tres tiempos 1, 2 y 3.",
+      "stimulus_type": "grafico",
+      "stem": "De acuerdo con lo anterior, ¿cuál de las siguientes inferencias es correcta sobre las rocas cortadas por la línea M?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Se depositaron al mismo tiempo y tienen características litológicas similares."
+        },
+        {
+          "key": "B",
+          "text": "Se depositaron en distintos tiempos y tienen características litológicas diferentes."
+        },
+        {
+          "key": "C",
+          "text": "Se depositaron al mismo tiempo y tienen características litológicas diferentes."
+        },
+        {
+          "key": "D",
+          "text": "Se depositaron en distintos tiempos y tienen características litológicas similares."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Es imposible en una sucesión vertical: las rocas cortadas por M están apiladas una sobre otra, por lo que no pudieron depositarse simultáneamente; 'al mismo tiempo' describiría ambientes lateralmente adyacentes, no una columna.",
+        "B": "Acierta en los tiempos (son distintos), pero no en la litología: en la columna que corta la línea M predomina una misma litología (las lodolitas de la leyenda) en los tres intervalos.",
+        "C": "Falla en los dos criterios: ni se depositaron al mismo tiempo (están superpuestas) ni la columna cortada por M muestra litologías diferentes.",
+        "D": "Según la Ley de Walther, una sucesión vertical de facies sin discontinuidades se genera porque ambientes lateralmente adyacentes migraron con el tiempo; por eso las rocas de la línea M, que corresponden a la misma litología (lodolitas) en los Tiempo 1, 2 y 3, se depositaron en momentos distintos."
+      },
+      "general_feedback": "Aplicando la Ley de Walther, la sucesión vertical sin discordancias equivale a la migración lateral de ambientes. Las rocas cortadas por M se acumularon en tiempos sucesivos (Tiempo 1, 2 y 3) y comparten características litológicas (lodolitas), de donde la inferencia correcta es la D.",
+      "figure": "figures/pensamiento_cientifico_q21.png",
+      "figure_page": 25,
+      "figure_bbox": [
+        79.7,
+        269.9,
+        532.3,
+        437.9
+      ],
+      "tags": [
+        "diagrama",
+        "estratigrafia"
+      ]
+    },
+    {
+      "number": 22,
+      "competency": "Adquirir e interpretar información para abordar y entender una situación problema.",
+      "difficulty": null,
+      "stimulus": "En un sistema costero, el tamaño del sedimento que predomina en la parte alta de las playas depositado por las olas indica el régimen de la dinámica del oleaje sobre la costa, es decir, si en estas zonas predominan sedimentos de tamaño grueso, el régimen es erosivo (retroceso de la línea de costa); por otro lado, si el tamaño del sedimento predominante es fino, el régimen es constructivo (avance de la línea de costa). La gráfica representa la distribución granulométrica promedio de muestras de sedimentos tomadas en la parte alta de una playa.\n\nA partir de los datos de granulometría se deduce que el régimen de la dinámica del oleaje es de estable a erosivo.",
+      "stimulus_type": "grafico",
+      "stem": "A partir de la información anterior, ¿es válida la interpretación de los datos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, porque predominan sedimentos de tamaño medio y grueso."
+        },
+        {
+          "key": "B",
+          "text": "No, porque predominan sedimentos de tamaño grueso."
+        },
+        {
+          "key": "C",
+          "text": "Sí, porque predominan sedimentos de tamaño medio y fino."
+        },
+        {
+          "key": "D",
+          "text": "No, porque predominan sedimentos de tamaño fino."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "En el histograma los tamaños medios y gruesos son los mayoritarios: grava ≈ 16 %, arena muy gruesa ≈ 10 %, arena gruesa ≈ 12 % y arena media ≈ 49 %, es decir, alrededor del 87 % de la muestra corresponde a tamaños medios y gruesos. Ese predominio corresponde a un régimen erosivo, coherente con la interpretación 'de estable a erosivo'.",
+        "B": "El tamaño grueso por sí solo no es mayoritario (grava + arenas gruesa y muy gruesa ≈ 38 %): el tamaño dominante es la arena media. Además, si predominaran los gruesos, el régimen erosivo quedaría reforzado, no invalidado.",
+        "C": "La conclusión de fondo coincide, pero el argumento es incorrecto: los sedimentos finos (arena fina ≈ 11 %, arena muy fina ≈ 2 % y lodo ≈ 2 %, en total ≈ 14 %) son los menos abundantes de la muestra.",
+        "D": "Contradice los datos: los finos son una minoría; si predominaran, el régimen sería constructivo, no erosivo."
+      },
+      "general_feedback": "Sumando las barras: gruesos ≈ 38 % (grava, arena muy gruesa y gruesa), medio ≈ 49 % (arena media) y finos ≈ 14 % (arena fina, muy fina y lodo). El predominio de tamaños gruesos y medios indica un régimen erosivo, de modo que la interpretación de los datos es válida.",
+      "figure": "figures/pensamiento_cientifico_q22.png",
+      "figure_page": 26,
+      "figure_bbox": [
+        88.9,
+        268.3,
+        523.1,
+        444.6
+      ],
+      "tags": [
+        "grafica",
+        "granulometria"
+      ]
+    },
+    {
+      "number": 23,
+      "competency": "Analizar críticamente los resultados y derivar conclusiones.",
+      "difficulty": null,
+      "stimulus": "En la fabricación de materiales, las superficies se someten a procesos como el recocido y el depositado, en los cuales se modifica la estructura química de la superficie. Un material analizado en un laboratorio se compone de níquel (Ni) y oxígeno (O), y puede estar formado por NiO o Ni2O3, según el estado de oxidación del níquel. A continuación se muestran los resultados obtenidos al analizar la superficie de este material empleando un instrumento que permite conocer la cantidad relativa de Ni2+ y Ni3+ en cada proceso.",
+      "stimulus_type": "grafico",
+      "stem": "Un investigador concluye que en el proceso de recocido el compuesto presente en mayor cantidad en la superficie del material es el NiO. Con base en lo anterior, ¿es adecuada la conclusión del investigador?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí porque se puede ver que la cantidad relativa de cada estado de oxidación del níquel varía según el proceso al que se somete el material."
+        },
+        {
+          "key": "B",
+          "text": "No porque después del recocido el Ni3+ está presente en una mayor proporción, por lo cual el Ni2O3 será el compuesto mayoritario."
+        },
+        {
+          "key": "C",
+          "text": "No porque se puede conocer la cantidad relativa de cada estado de oxidación del níquel pero no se puede determinar la identidad del óxido formado."
+        },
+        {
+          "key": "D",
+          "text": "Sí porque después del recocido el Ni3+ está presente en una mayor proporción, por lo cual el NiO será el compuesto mayoritario."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Observa algo cierto (las proporciones cambian con el proceso), pero no evalúa la conclusión: no compara las proporciones de Ni3+ y Ni2+ después del recocido ni decide cuál óxido predomina.",
+        "B": "Tras el recocido (curva punteada) el pico de Ni3+ (≈ 531,5 eV) es mucho más intenso que la contribución de Ni2+ (≈ 529,5 eV), de modo que el estado de oxidación mayoritario es Ni3+ y el óxido mayoritario es Ni2O3, no NiO. La conclusión del investigador es, por tanto, inadecuada.",
+        "C": "Falso: la proporción relativa de cada estado de oxidación sí permite decidir qué óxido predomina, porque Ni2+ corresponde a NiO y Ni3+ a Ni2O3.",
+        "D": "La premisa es correcta (después del recocido hay más Ni3+), pero la identificación está invertida: Ni3+ no forma NiO sino Ni2O3; confundir los estados de oxidación lleva a la conclusión equivocada."
+      },
+      "general_feedback": "Cada estado de oxidación tiene su pico característico (Ni3+ ≈ 531,5 eV; Ni2+ ≈ 529,5 eV). En el recocido la intensidad de Ni3+ supera claramente a la de Ni2+, luego el compuesto mayoritario es Ni2O3 (el NiO requeriría el predominio de Ni2+), y la conclusión del investigador no es adecuada.",
+      "figure": "figures/pensamiento_cientifico_q23.png",
+      "figure_page": 27,
+      "figure_bbox": [
+        206.8,
+        263.0,
+        405.2,
+        447.6
+      ],
+      "tags": [
+        "grafica",
+        "espectroscopia"
+      ]
+    },
+    {
+      "number": 24,
+      "competency": "Establecer estrategias adecuadas para abordar y resolver problemas.",
+      "difficulty": null,
+      "stimulus": "Al estudiar la reducción del permanganato de potasio (KMnO4) se colocan 5 mL de una solución de KMnO4 0,01 M en un tubo de ensayo y se adiciona un determinado volumen de ácido oxálico. A partir de la adición de ácido oxálico, se mide el tiempo transcurrido hasta el final de la reacción, que se detecta por la aparición de un color amarillo pálido. A continuación, en otro tubo se repite este mismo experimento, pero agregando unas gotas de cloruro de manganeso (II) (MnCl2) simultáneamente con el ácido oxálico. Nuevamente se mide el tiempo hasta la aparición del color amarillo pálido y se comparan los resultados obtenidos.",
+      "stimulus_type": "texto",
+      "stem": "Teniendo en cuenta la información, ¿cuál es el objetivo del experimento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Determinar la capacidad oxidante del KMnO4 en diferentes soluciones acuosas."
+        },
+        {
+          "key": "B",
+          "text": "Registrar los tiempos de reducción de las mezclas de reacción."
+        },
+        {
+          "key": "C",
+          "text": "Determinar la cantidad de KMnO4 que es reducida bajo las condiciones de reacción."
+        },
+        {
+          "key": "D",
+          "text": "Estudiar el efecto del Mn2+ sobre la velocidad de la reducción del KMnO4."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "No se comparan soluciones acuosas distintas ni se mide capacidad oxidante: se usa la misma solución de KMnO4 0,01 M y el mismo volumen en los dos tubos.",
+        "B": "Registrar los tiempos es el procedimiento de medida, no el objetivo: los tiempos solo tienen sentido como forma de comparar las dos condiciones (con y sin Mn2+).",
+        "C": "No se cuantifica cuánto KMnO4 se reduce: no se valora el permanganato remanente ni se mide el producto; solo se cronometra el cambio de color partiendo de la misma cantidad inicial en ambos tubos.",
+        "D": "Entre los dos tubos lo único que cambia es la adición de MnCl2 (que aporta Mn2+), y la variable medida es el tiempo hasta el final de la reacción; por tanto, el objetivo es estudiar el efecto del Mn2+ sobre la velocidad de la reducción del KMnO4 por el ácido oxálico."
+      },
+      "general_feedback": "Se comparan dos ensayos idénticos (5 mL de KMnO4 0,01 M más ácido oxálico) que difieren solo en la presencia de Mn2+. Al medir el tiempo hasta la aparición del color que marca el final de la reacción, el experimento mide el efecto de ese ion sobre la velocidad de reducción del permanganato.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "cinetica",
+        "quimica"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check Python syntax
+        run: python3 -m py_compile server.py tools/*.py
+
+      - name: Verify version stamp and question bank
+        run: |
+          python3 tools/stamp_version.py --check
+          python3 tools/validate_bank.py
+          python3 tools/check_figures.py
+
+      - name: Run WCAG AA contrast, layout, and SPA tests
+        run: |
+          node test/contrast-audit.js
+          node test/layout-audit.js
+          node test/run-tests.js

@@ -1,0 +1,136 @@
+{
+  "module_id": "razonamiento_cuantitativo",
+  "module_name": "Razonamiento cuantitativo",
+  "source_pdf": "Ejemplos_de_preguntas_explicadas_razonamiento_cuantitativo_saber_pro_2019.pdf",
+  "year": 2019,
+  "kind": "ejemplos_explicados",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Interpreta la información cuantitativa de una tabla de datos y argumenta cuál relación entre la magnitud y la cantidad de sismos respalda una afirmación sobre lo que es más probable que ocurra.",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y\nla distribución de aquellos con magnitud mayor o igual que 5,0.\n\nMagnitud            2001   2002   2003   2004   2005   2006   2007   2008   2009   2010  Total por magnitud\n5,0 - 5,9          1.224  1.201  1.203  1.514  1.693  1.712  2.074  1.768  1.832  1.944  16.165\n6,0 - 6,9            121    127    140    141    140    142    121    168    151    151  1.459\n7,0 - 7,9             15     13     14     14     10      9     15     12     21     21  143\n8,0 - 8,9              1      0      1      1      1      2      1      0      1      1  12\nTotal por año (*)  3.362  3.343  3.361  3.674  3.849  3.871  3.362  3.956  4.014  4.127  36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nObserve que en cada fila están los registros de la cantidad de sismos por año con respecto a su rango de magnitud.\n\nEl total de la celda de la parte inferior derecha de la tabla no es igual a la suma de los registros, pues se especifica que, en la distribución, falta los registros de sismos con magnitudes inferiores a 5,0, aunque en dicho total sí se estén.",
+      "stimulus_type": "tabla",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "stem": "Un sismólogo afirma que en cualquier año es más probable que sucedan sismos de baja que de alta magnitud. Según el registro histórico, la relación que justifica la opinión del sismólogo es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A mayor magnitud, mayor cantidad de sismos."
+        },
+        {
+          "key": "B",
+          "text": "A mayor magnitud, menor cantidad de sismos."
+        },
+        {
+          "key": "C",
+          "text": "A mayor cantidad de sismos, menor magnitud de estos."
+        },
+        {
+          "key": "D",
+          "text": "A mayor cantidad de sismos, mayor magnitud de estos."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Esta opción se elige al leer la tabla de abajo hacia arriba, asumiendo que la magnitud de los sismos aumenta en esa dirección y al hacer esta observación la cantidad de sismos también aumenta.",
+        "B": "En la tabla se observa que los sismos de mayor magnitud ocurren siempre en cantidades menores sin importar el año.\n\nEn la parte inferior de la tabla se observa que, a mayor magnitud, existen menos sismos registrados en cualquier año. Esta relación soporta la afirmación sobre lo que es más probable que suceda respecto a la magnitud de los sismos, pues se está tomando como registro los casos favorables para un suceso.",
+        "C": "Es opción se elige al considerar que el número de sismos registrados afecta la magnitud que tienen y que para cada año, hay más cantidad de sismos a medida que disminuyen en magnitud.",
+        "D": "Esta opción se elige al leer la tabla de arriba hacia abajo y de izquierda a derecha por separado pero de forma simultánea, al hacer esta observación, los valores de cantidad de sismos aumentan, y también lo hace la magnitud de los sismos."
+      },
+      "general_feedback": "En la tabla se observa que los sismos de mayor magnitud ocurren siempre en cantidades menores sin importar el año.\n\nEn la parte inferior de la tabla se observa que, a mayor magnitud, existen menos sismos registrados en cualquier año. Esta relación soporta la afirmación sobre lo que es más probable que suceda respecto a la magnitud de los sismos, pues se está tomando como registro los casos favorables para un suceso.",
+      "tags": [
+        "tabla",
+        "probabilidad",
+        "interpretación de datos"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Analiza los datos de una tabla para evaluar la validez de una predicción, reconociendo que se trata de eventos aleatorios independientes.",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y\nla distribución de aquellos con magnitud mayor o igual que 5,0.\n\nMagnitud            2001   2002   2003   2004   2005   2006   2007   2008   2009   2010  Total por magnitud\n5,0 - 5,9          1.224  1.201  1.203  1.514  1.693  1.712  2.074  1.768  1.832  1.944  16.165\n6,0 - 6,9            121    127    140    141    140    142    121    168    151    151  1.459\n7,0 - 7,9             15     13     14     14     10      9     15     12     21     21  143\n8,0 - 8,9              1      0      1      1      1      2      1      0      1      1  12\nTotal por año (*)  3.362  3.343  3.361  3.674  3.849  3.871  3.362  3.956  4.014  4.127  36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nObserve que en cada fila están los registros de la cantidad de sismos por año con respecto a su rango de magnitud.\n\nEl total de la celda de la parte inferior derecha de la tabla no es igual a la suma de los registros, pues se especifica que, en la distribución, falta los registros de sismos con magnitudes inferiores a 5,0, aunque en dicho total sí se estén.",
+      "stimulus_type": "tabla",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "stem": "A partir de los datos, una persona predice que en el 2011 se presentarán exactamente 173 sismos de magnitud igual o superior a 6,0 grados.\n\nQue esta persona acierte su predicción es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Imposible, pues el número de sismos, de cualquier magnitud, ha ido disminuyendo desde 2007."
+        },
+        {
+          "key": "B",
+          "text": "Poco probable, porque de acuerdo con la tendencia el número de sismos en el 2011 será mayor que 173."
+        },
+        {
+          "key": "C",
+          "text": "Incierta, pues a partir del número de sismos de cualquier magnitud presentado en el pasado no se puede predecir el número de sismos futuros."
+        },
+        {
+          "key": "D",
+          "text": "Seguro, pues la tendencia de los dos años anteriores a 2011 indica que se presentarán 151 sismos de magnitud entre 6,0 y 6,9; 21 de magnitud entre 7,0 y 7,9; y 1 de magnitud superior a 8,0."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Esta opción se elige al considerar que la ocurrencia de sismos en un año depende de la ocurrencia de sismos en años anteriores, es decir, considerarlo un evento dependiente de los anteriores, y observar que el número de sismos de magnitud entre 6,0 y 6,9 no aumentó desde el 2007.",
+        "B": "Esta opción se elige si se observa que la cantidad de sismos ocurridos cada año, desde 2001 hasta 2010, ha estado por encima de 3.000, por lo que si bien el número de sismos presentados en 2011 es independiente del número de sismos de años anteriores y con base en esto concluir que es poco probable que se presente un número bastante menor que 3.000.",
+        "C": "Debido a que se trata de eventos aleatorios independientes, la ocurrencia de estos en un momento dado no afecta la probabilidad de ocurrencia en otro momento.\n\nAdemás, en la situación no se explicita que haya una relación entre los datos, por tanto, solo se puede observar la independencia de estos, hecho que no permite concluir un valor.",
+        "D": "Esta opción se elige al observar que el número de sismos registrados con magnitud igual o superior a 6,0 en los años 2008 y 2009 fue de 173 (151+21+1) y considerar que la ocurrencia de sismos en un año depende de la ocurrencia de sismos en años anteriores, concluir así que en el 2011 se presentarán también 173 sismos de magnitud igual o superior a 6,0."
+      },
+      "general_feedback": "Debido a que se trata de eventos aleatorios independientes, la ocurrencia de estos en un momento dado no afecta la probabilidad de ocurrencia en otro momento.\n\nAdemás, en la situación no se explicita que haya una relación entre los datos, por tanto, solo se puede observar la independencia de estos, hecho que no permite concluir un valor.",
+      "tags": [
+        "tabla",
+        "probabilidad",
+        "predicción",
+        "eventos independientes"
+      ]
+    },
+    {
+      "number": 3,
+      "competency": "Formula el procedimiento de cálculo adecuado (el promedio mensual) para estimar una frecuencia a partir de datos consolidados por año.",
+      "difficulty": null,
+      "stimulus": "La tabla muestra el total de sismos registrados en el planeta durante la primera década del siglo XXI y\nla distribución de aquellos con magnitud mayor o igual que 5,0.\n\nMagnitud            2001   2002   2003   2004   2005   2006   2007   2008   2009   2010  Total por magnitud\n5,0 - 5,9          1.224  1.201  1.203  1.514  1.693  1.712  2.074  1.768  1.832  1.944  16.165\n6,0 - 6,9            121    127    140    141    140    142    121    168    151    151  1.459\n7,0 - 7,9             15     13     14     14     10      9     15     12     21     21  143\n8,0 - 8,9              1      0      1      1      1      2      1      0      1      1  12\nTotal por año (*)  3.362  3.343  3.361  3.674  3.849  3.871  3.362  3.956  4.014  4.127  36.919\n\n(*) Incluye datos del número de sismos con magnitud inferior a 5,0.\n\nObserve que en cada fila están los registros de la cantidad de sismos por año con respecto a su rango de magnitud.\n\nEl total de la celda de la parte inferior derecha de la tabla no es igual a la suma de los registros, pues se especifica que, en la distribución, falta los registros de sismos con magnitudes inferiores a 5,0, aunque en dicho total sí se estén.",
+      "stimulus_type": "tabla",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "stem": "Las autoridades mundiales necesitan estimar la cantidad de sismos mensuales. Una forma de determinar esta frecuencia es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "El total de sismos sobre meses del año."
+        },
+        {
+          "key": "B",
+          "text": "El total de sismos por año sobre meses del año."
+        },
+        {
+          "key": "C",
+          "text": "El total de sismos por año sobre días del año."
+        },
+        {
+          "key": "D",
+          "text": "El total de sismos sobre su magnitud."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Esta opción se elige al considerar el total de sismos de los 10 años de la tabla entre el número de meses del año, sin tener en cuenta que dicho total es el acumulado de 10 años, es decir, de 120 meses.",
+        "B": "Dado que se pide un estimado mensual y se conoce el consolidado del año, el procedimiento para determinar la frecuencia será establecer el promedio mensual, que es el total de todos los sismos que hubo en un año, entre la cantidad de meses por año.",
+        "C": "Esta opción se elige al considerar, para cada año, el total de sismos por año entre el número de días del año, sin tener en cuenta que el promedio buscado es por meses y no por días.",
+        "D": "Esta opción se elige al considerar que la tabla registra el número de sismos para 4 rangos de magnitud, y así decidir que se debe dividir el total de sismos sobre la magnitud."
+      },
+      "general_feedback": "Dado que se pide un estimado mensual y se conoce el consolidado del año, el procedimiento para determinar la frecuencia será establecer el promedio mensual, que es el total de todos los sismos que hubo en un año, entre la cantidad de meses por año.",
+      "tags": [
+        "tabla",
+        "promedio",
+        "frecuencia"
+      ]
+    }
+  ]
+}

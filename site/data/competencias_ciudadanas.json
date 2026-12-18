@@ -1,0 +1,1029 @@
+{
+  "module_id": "competencias_ciudadanas",
+  "module_name": "Competencias ciudadanas",
+  "source_pdf": "03_02_Cuadernillo_de_preguntas_competencias_ciudadanas_Saber_Pro_2018.pdf",
+  "year": 2018,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Reconoce la existencia de diferentes perspectivas en situaciones en donde interactúan diferentes partes.",
+      "difficulty": null,
+      "stimulus": "Un grupo de activistas que defiende los derechos de los animales busca evitar que un centro de investigación siga utilizando cerdos para sus experimentos, pues los tratamientos incluyen procedimientos que se consideran maltrato y que en algunos casos terminan en la muerte de los animales. Por su parte, los investigadores defienden su uso, pues estos animales proveen la mejor plataforma para desarrollar sus medicinas sin poner en riesgo vidas humanas. Además, mencionan que el laboratorio no viola ninguna de las normas existentes sobre investigación con animales y que su labor permite proteger la vida de las personas.",
+      "stimulus_type": "caso",
+      "stem": "Las divergencias de intereses entre científicos y activistas radican en que",
+      "options": [
+        {
+          "key": "A",
+          "text": "los activistas quieren oponerse al desarrollo económico, mientras que los científicos quieren mejorar la vida de todos."
+        },
+        {
+          "key": "B",
+          "text": "los activistas quieren cuestionar la efectividad de la ciencia, mientras que los científicos quieren evadir el control a su trabajo."
+        },
+        {
+          "key": "C",
+          "text": "los científicos quieren utilizar a los animales como instrumentos de investigación, mientras que los activistas quieren que todos desarrollen sentimientos de apego hacia los animales."
+        },
+        {
+          "key": "D",
+          "text": "los científicos quieren priorizar la vida humana, mientras que los activistas quieren proteger lo que consideran un derecho de los animales a su propia vida."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Atribuye a los activistas una oposición al desarrollo económico que el caso no menciona y a los científicos una intención altruista general (mejorar la vida de todos), cuando su argumento concreto es que los animales permiten desarrollar medicinas sin arriesgar vidas humanas.",
+        "B": "El caso no dice que los activistas cuestionen la efectividad de la ciencia ni que los investigadores quieran evadir controles: ellos afirman expresamente que no violan ninguna norma sobre investigación con animales.",
+        "C": "Reduce el conflicto a un asunto afectivo (sentimientos de apego): los activistas hablan de maltrato y de la vida de los animales como un derecho, no de cariño hacia ellos, y los científicos no presentan el uso de animales como un fin en sí mismo.",
+        "D": "Recoge las dos razones que el caso sí presenta: los investigadores priorizan la vida humana (medicinas que evitan poner en riesgo a las personas) y los activistas defienden lo que consideran el derecho de los animales a su propia vida."
+      },
+      "general_feedback": "El criterio es reconocer las perspectivas en juego a partir de las razones que cada parte expone: vida humana frente a vida animal. Las opciones de distracción fallan porque inventan motivos (oposición al desarrollo económico, afán de evadir controles, sentimentalismo) que el caso no respalda.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "perspectivas"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Conoce los derechos y deberes que la Constitución consagra.",
+      "difficulty": null,
+      "stimulus": "Después de una fuerte temporada de lluvias, el Gobierno nacional despliega ayudas para atender a la población afectada. No obstante, los daños materiales y de afectación a la vida y a la salud de las personas son muy grandes. Se hace un llamado a la ciudadanía para que aporte dinero y materiales y así poder brindar una mejor respuesta a la emergencia. Tras este llamado, la respuesta de la ciudadanía es casi nula.",
+      "stimulus_type": "caso",
+      "stem": "Teniendo en cuenta lo planteado en la Constitución política colombiana, esta respuesta de la ciudadanía refleja",
+      "options": [
+        {
+          "key": "A",
+          "text": "la incapacidad del Gobierno nacional para atender la emergencia."
+        },
+        {
+          "key": "B",
+          "text": "la deficiencia en la infraestructura nacional para la prevención de desastres."
+        },
+        {
+          "key": "C",
+          "text": "la inobservancia del principio de solidaridad por parte de los ciudadanos."
+        },
+        {
+          "key": "D",
+          "text": "la libertad de los ciudadanos para decidir el uso de sus recursos propios."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El caso dice que el Gobierno despliega ayudas, así que la respuesta nula de la ciudadanía no permite concluir una incapacidad estatal; además el enunciado pide leer la conducta de los ciudadanos, no la del Gobierno.",
+        "B": "La infraestructura para prevenir desastres no aparece en el caso y desvía el foco: lo descrito es la falta de respuesta al llamado a aportar dinero y materiales.",
+        "C": "La Constitución impone a los ciudadanos el deber de solidaridad (art. 95, numeral 2: responder con acciones humanitarias ante situaciones que pongan en peligro la vida o la salud); la respuesta casi nula al llamado evidencia el incumplimiento de ese deber.",
+        "D": "La libertad para disponer de los recursos propios no exonera del deber constitucional de solidaridad; se usa un derecho como excusa para no cumplir un deber."
+      },
+      "general_feedback": "El criterio es el principio de solidaridad propio del Estado social de derecho: ante una calamidad los ciudadanos tienen deberes de ayuda (art. 95 de la Constitución), y la omisión no se justifica invocando la libertad sobre los propios recursos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "derechos_y_deberes"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Acción de tutela y derechos fundamentales",
+        "body": "En Colombia, la acción de tutela (Art. 86 de la Constitución) protege de manera inmediata los derechos fundamentales (vida, salud, educación, debido proceso) cuando son vulnerados o amenazados."
+      }
+    },
+    {
+      "number": 3,
+      "competency": "Conoce los derechos y deberes que la Constitución consagra.",
+      "difficulty": null,
+      "stimulus": "Durante las épocas de lluvias, en muchas zonas rurales de Colombia se inundan escuelas y se interrumpen los caminos para llegar a estas.",
+      "stimulus_type": "caso",
+      "stem": "¿Cuál de las siguientes soluciones vulnera el derecho a la educación?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Organizar esquemas de transporte para que los estudiantes vayan a clases en escuelas no afectadas por las inundaciones."
+        },
+        {
+          "key": "B",
+          "text": "Ajustar el calendario para incluir los sábados como día escolar y que no haya clases en las épocas de inundación."
+        },
+        {
+          "key": "C",
+          "text": "Dar una parte de las clases a través de tutores a domicilio para reducir los días en que los niños tienen que asistir presencialmente al colegio."
+        },
+        {
+          "key": "D",
+          "text": "Trasladar a los niños a escuelas no inundadas dos veces por semana y reducir el número de horas de clases."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "No lo vulnera. Organizar transporte garantiza que los estudiantes sigan asistiendo a clases pese a las inundaciones, es decir, amplía el acceso y la permanencia.",
+        "B": "No lo vulnera. Reorganizar el calendario para compensar los días perdidos mantiene la continuidad del servicio educativo.",
+        "C": "No lo vulnera de manera clara. Aunque reduce la presencialidad, sustituye esas jornadas con tutores a domicilio, de modo que el servicio educativo sigue prestándose.",
+        "D": "Sí lo vulnera. Reducir la asistencia a dos días por semana y recortar las horas de clase disminuye el servicio educativo sin ninguna medida compensatoria, es decir, restringe el acceso y la permanencia que garantiza el derecho a la educación (art. 67 de la Constitución)."
+      },
+      "general_feedback": "El derecho a la educación (art. 67) exige garantizar el acceso y la continuidad del servicio; solo la opción que recorta las jornadas sin compensación alguna lo menoscaba, mientras las demás buscan mantenerlo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "derechos_y_deberes"
+      ]
+    },
+    {
+      "number": 4,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "Algunas personas critican a los policías de tránsito y los culpan de grandes congestiones de vehículos en las ciudades, porque observan que cuando hay una gran congestión es frecuente que haya un policía guiando el tránsito.",
+      "stimulus_type": "caso",
+      "stem": "¿Cuál de los siguientes es un argumento válido para contradecir la postura expuesta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Los policias no deben ser cuestionados, ya que representan a una institución que está hecha para ayudar."
+        },
+        {
+          "key": "B",
+          "text": "El hecho de que los policías estén donde hay grandes congestiones de vehículos no quiere decir que ellos sean quienes los originan."
+        },
+        {
+          "key": "C",
+          "text": "Los policías hacen adecuadamente su labor, pero no son suficientes para evitar todas las congestiones de vehículos que se presentan."
+        },
+        {
+          "key": "D",
+          "text": "El hecho de que haya grandes congestiones vehiculares no significa que los policías no estén capacitados adecuadamente."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "No discute el argumento: apela a la autoridad de la institución policial (no deben ser cuestionados) y a su finalidad de ayudar, lo que no refuta la afirmación de que los policías originan las congestiones.",
+        "B": "Ataca el razonamiento: la presencia de policías donde hay congestión es una coincidencia, y de ella no se sigue que sean la causa. Es el contraargumento pertinente frente a la postura expuesta.",
+        "C": "Acepta en parte la acusación (los policías no serían suficientes para evitar las congestiones) y desvía el debate hacia la cantidad de agentes, no hacia la relación causal.",
+        "D": "Cambia el tema a la capacitación de los policías; aunque niega una conclusión, no responde a la afirmación de que ellos generan las congestiones."
+      },
+      "general_feedback": "La solidez del argumento depende de distinguir coincidencia de causa: observar policías donde hay trancones no prueba que los provoquen. Los distractores apelan a la autoridad, conceden el punto o cambian de tema sin refutar la inferencia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 5,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "Un Gobierno ofreció reducir impuestos a las empresas privadas que generen nuevos empleos. El gerente de una reconocida empresa que anualmente paga importantes sumas de dinero en impuestos, dijo: “Para acogerse al beneficio, mi empresa puede abrir 100 nuevas plazas para operarios, siempre y cuando quienes se postulen hayan nacido en municipios de tierra fría, porque los habitantes de tierra caliente no trabajan igual. Estoy seguro de que la junta directiva de la empresa estará de acuerdo conmigo”.",
+      "stimulus_type": "caso",
+      "stem": "¿Cuál de los siguientes es una consecuencia de lo dicho por el gerente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Los miembros de la junta directiva de la empresa respaldarían el pronunciamiento porque implica seleccionar a los mejores trabajadores."
+        },
+        {
+          "key": "B",
+          "text": "Los empresarios del país respaldarían el pronunciamiento porque significaría un aumento de empleo en los municipios de tierra fría."
+        },
+        {
+          "key": "C",
+          "text": "Representantes del Gobierno se opondrían a la pretensión de la empresa de aprovechar la política para reducir sus impuestos."
+        },
+        {
+          "key": "D",
+          "text": "Representantes de los trabajadores se opondrían porque se basa en un prejuicio personal en contra de los empleados de tierra caliente."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El fundamento del gerente no es seleccionar a los mejores, sino descartar a los nacidos en tierra caliente por un prejuicio, y no hay razón para suponer que la junta respalde un criterio discriminatorio.",
+        "B": "No se sigue que los empresarios del país respalden una exclusión por lugar de nacimiento, aunque aumente el empleo en algunos municipios.",
+        "C": "El Gobierno fue quien ofreció el beneficio, de modo que no se opondría a que la empresa lo aproveche; el rechazo que provoca el dicho se dirige al prejuicio, no al uso del incentivo.",
+        "D": "La frase sobre que los habitantes de tierra caliente no trabajan igual es una generalización descalificadora sin fundamento; lo previsible es que los representantes de los trabajadores la rechacen por discriminatoria."
+      },
+      "general_feedback": "Un enunciado que excluye a un grupo por su origen es un prejuicio y no un criterio de mérito; la consecuencia más directa es el rechazo de quienes representan a los trabajadores afectados.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 6,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "Un estudio reveló que el 30% de las mujeres en Colombia son víctimas de violencia física. A partir de este estudio varias organizaciones feministas solicitaron el endurecimiento de las penas para las personas que ejercían violencia contra las mujeres. Ante esta petición un funcionario del Gobierno señaló que el estudio no era confiable, porque no consideraba los distintos contextos de estas agresiones y que era muy importante tener en cuenta la justificación de los hechos.",
+      "stimulus_type": "caso",
+      "stem": "Según la información presentada, la afirmación del funcionario podría tener como consecuencia que:",
+      "options": [
+        {
+          "key": "A",
+          "text": "se cuestione la idoneidad de los investigadores que realizaron el estudio."
+        },
+        {
+          "key": "B",
+          "text": "se entienda la necesidad de contar con estrategias efectivas para prevenir la violencia contra las mujeres."
+        },
+        {
+          "key": "C",
+          "text": "se reconozca la gravedad de los actos de violencia en contra de las mujeres."
+        },
+        {
+          "key": "D",
+          "text": "se minimice la responsabilidad de los victimarios en los casos de violencia en contra de las mujeres."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Es una consecuencia posible pero secundaria: el funcionario no cuestiona la idoneidad de los investigadores, sino la confiabilidad del estudio, y la pregunta apunta al efecto sobre la violencia contra las mujeres.",
+        "B": "Va en dirección contraria: al poner en duda el estudio, el funcionario debilita la urgencia de actuar y no promueve estrategias de prevención.",
+        "C": "También es contraria: pedir que se tenga en cuenta la justificación de los hechos relativiza la gravedad de las agresiones en lugar de reconocerla.",
+        "D": "Si las agresiones se explican por su justificación y se desconfía del estudio que las cuantifica, el efecto es atenuar la culpa de los agresores y minimizar su responsabilidad."
+      },
+      "general_feedback": "El criterio es distinguir entre discutir la validez de un dato y justificar la violencia: relativizar el estudio y buscar justificaciones de los hechos conduce a minimizar la responsabilidad de los victimarios.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 7,
+      "competency": "Analiza las diferentes perspectivas presentes en situaciones en donde interactúan diferentes partes.",
+      "difficulty": null,
+      "stimulus": "Ante los crecientes robos a residencias en algunos sectores de estratos altos de una ciudad, el alcalde está considerando autorizar el cierre de grandes sectores residenciales que agrupen varios barrios de la ciudad, para que sean vigilados por seguridad privada y para que solo se permita la entrada a los residentes o a personas autorizadas por estos.",
+      "stimulus_type": "caso",
+      "stem": "A la hora de evaluar la propuesta, ¿qué intereses podrían entrar en conflicto?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Los de las empresas de seguridad privada que buscan expandir su negocio y los de los residentes de los barrios cerrados quienes tendrían que soportar controles de seguridad a diario."
+        },
+        {
+          "key": "B",
+          "text": "Los de los residentes que buscan su seguridad, y los de los demás habitantes de la ciudad que dejarían de tener acceso a las vías y otros espacios públicos de los sectores encerrados."
+        },
+        {
+          "key": "C",
+          "text": "Los de los residentes que buscan su beneficio particular y los intereses del gobierno local que debe encargarse del bienestar de la comunidad."
+        },
+        {
+          "key": "D",
+          "text": "Los de las empresas de seguridad privada que serían contratadas para cuidar los sectores encerrados, y los de la Policía encargada de la seguridad en la ciudad."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Invierte los intereses: las empresas de seguridad ganarían con la propuesta y los residentes piden justamente los controles, no los padecen como conflicto.",
+        "B": "El cierre de sectores residenciales enfrenta el interés de los residentes por su seguridad con el de los demás habitantes, que perderían el acceso a vías y espacios públicos; la Constitución señala que el uso común del espacio público prevalece sobre el interés particular (art. 82).",
+        "C": "Plantea un enfrentamiento genérico entre residentes y gobierno local sin identificar a los terceros afectados, que es donde está el conflicto real de la medida.",
+        "D": "La relación entre seguridad privada y Policía sería de cooperación, no de intereses contrapuestos, y no es el conflicto que genera la propuesta."
+      },
+      "general_feedback": "Evaluar intereses en conflicto exige preguntar quién gana y quién pierde con la medida, incluidos los terceros: aquí, la seguridad de unos residentes frente al derecho de todos a usar las vías y el espacio público.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "perspectivas"
+      ]
+    },
+    {
+      "number": 8,
+      "competency": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas.",
+      "difficulty": null,
+      "stimulus": "A raíz de la autocensura de varios medios europeos acerca de temas de religión, en 2005 un periódico danés le pidió a varios caricaturistas expresar sus impresiones y sentimientos sobre el Islam. Como resultado, el periódico publicó doce caricaturas sobre Mahoma, los cuales despertaron la rabia de muchos musulmanes que protestaron por este hecho.",
+      "stimulus_type": "caso",
+      "stem": "En esta situación, ¿qué aspectos están en conflicto?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La libertad de expresión a través de los medios y el uso de caricaturas para tratar temas religiosos."
+        },
+        {
+          "key": "B",
+          "text": "Las democracias de los países europeos industrializados y las teocracias de algunos países de Oriente."
+        },
+        {
+          "key": "C",
+          "text": "La libertad de expresión de los caricaturistas y las creencias religiosas de un grupo de personas."
+        },
+        {
+          "key": "D",
+          "text": "Las religiones occidentales como el Cristianismo y el Judaísmo, y las religiones orientales como el Islam."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La caricatura es el medio que usaron los dibujantes, no un derecho que entre en tensión con otro; el conflicto no es sobre el formato.",
+        "B": "Traslada el caso a un enfrentamiento entre bloques políticos (democracias industrializadas frente a teocracias) que el estímulo no plantea.",
+        "C": "El caso contrapone la libertad de expresión de los caricaturistas (art. 20 de la Constitución) con las creencias religiosas de los musulmanes que se sintieron ofendidos (art. 19).",
+        "D": "El conflicto no es entre religiones (cristianismo, judaísmo e islam), sino entre un derecho de expresión y unas creencias religiosas."
+      },
+      "general_feedback": "El criterio es identificar los derechos o valores que efectivamente chocan en el caso (libertad de expresión y libertad de creencias), y no etiquetas culturales o geopolíticas que el texto no menciona.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dimensiones"
+      ]
+    },
+    {
+      "number": 9,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "El Gobierno ha anunciado que otorgará beneficios a las empresas que contraten a personas que hayan dejado de consumir sustancias psicoactivas y se hayan rehabilitado. Una empresa decide acogerse a este beneficio y, tras un proceso de selección, contrata a varias personas rehabilitadas. En un conversatorio con los empleados, uno de los directivos dice lo siguiente: “Esta empresa tiene gran compromiso social. Aunque es muy difícil que los nuevos puedan tener un nivel de desempeño alto en la compañía, dadas sus adicciones anteriores, nosotros cumplimos con darles el beneficio de la duda\".",
+      "stimulus_type": "caso",
+      "stem": "¿Cuál podría ser un efecto de lo que dijo este directivo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Que los nuevos trabajadores sientan el respaldo de la compañía."
+        },
+        {
+          "key": "B",
+          "text": "Que los demás trabajadores duden de las capacidades laborales de los nuevos."
+        },
+        {
+          "key": "C",
+          "text": "Que los nuevos trabajadores les colaboren en sus labores a los demás."
+        },
+        {
+          "key": "D",
+          "text": "Que los demás trabajadores desconfíen de las habilidades sociales de los nuevos."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El mensaje del directivo no es de respaldo: parte de que los nuevos tendrán un desempeño bajo por sus adicciones previas, lo que descalifica en lugar de apoyar.",
+        "B": "Como el directivo afirma que será muy difícil que los nuevos alcancen un nivel alto, lo previsible es que sus compañeros pongan en duda sus capacidades laborales.",
+        "C": "Nada en el dicho del directivo sugiere colaboración; la expectativa que transmite es de bajo desempeño.",
+        "D": "El directivo se refiere al desempeño laboral, no a las habilidades sociales; el efecto del comentario recae sobre la confianza en su trabajo."
+      },
+      "general_feedback": "Un discurso que presenta a un grupo como limitado por su pasado genera estigmatización: el efecto directo es que los demás duden de las capacidades laborales de los nuevos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 10,
+      "competency": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas.",
+      "difficulty": null,
+      "stimulus": "Para solucionar los problemas de basura de la capital del departamento, se decidió construir un relleno sanitario en un lote de otro municipio cercano, al cual se le compensaría económicamente por prestar este servicio a la capital. Según el gobierno departamental, la escogencia del lote se hizo conjuntamente con las autoridades ambientales y con la alcaldía del municipio. El proyecto del relleno sanitario cuenta con todas las licencias ambientales requeridas y su construcción es necesaria para la salubridad de la capital. En una consulta popular, los habitantes del municipio cercano votaron 96 % en contra de la construcción del relleno, porque consideran que este es una amenaza para la salud de la población y el ecosistema, y disminuiría el valor de la tierra circundante.",
+      "stimulus_type": "caso",
+      "stem": "En esta situación, ¿cuáles de los siguientes aspectos están en conflicto?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El medio ambiente en la capital y la voluntad del gobierno departamental."
+        },
+        {
+          "key": "B",
+          "text": "La economía del municipio y las políticas medioambientales de la capital."
+        },
+        {
+          "key": "C",
+          "text": "La salubridad de la capital y la voluntad de los habitantes del municipio."
+        },
+        {
+          "key": "D",
+          "text": "Las políticas económicas de la alcaldía del municipio y la salubridad de la capital."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El gobierno departamental respalda el relleno y no se opone al medio ambiente de la capital; no hay dos intereses contrapuestos en esos términos.",
+        "B": "El valor de la tierra es un argumento secundario de los habitantes y no se enfrenta con políticas medioambientales de la capital, que no aparecen en el caso.",
+        "C": "De un lado está la salubridad de la capital, que motiva el relleno con todas las licencias ambientales; del otro, la voluntad del 96 % de los habitantes del municipio, que lo rechazan por temor a su salud y al ecosistema.",
+        "D": "La alcaldía del municipio participó en la escogencia del lote, luego no hay conflicto entre sus políticas económicas y la salubridad de la capital."
+      },
+      "general_feedback": "El criterio es identificar las dos partes y sus intereses reales: la necesidad sanitaria de la capital y la decisión mayoritaria del municipio receptor, expresada en la consulta popular.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dimensiones"
+      ]
+    },
+    {
+      "number": 11,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "El problema del tráfico de drogas ilícitas ha generado que gobernantes, académicos y miembros de la sociedad civil de países productores debatan sobre el asunto con el fin de encontrar soluciones. Algunos proponen que, para defender el bien común, se deben legalizar las drogas.",
+      "stimulus_type": "texto",
+      "stem": "¿Cuál de los siguientes es el argumento que está a favor de la propuesta de legalización?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Una gran parte de la violencia mundial está asociada al tráfico y consumo de drogas, por tanto, su comercialización debe tener estrictos controles."
+        },
+        {
+          "key": "B",
+          "text": "En los países productores no existe ninguna responsabilidad en el tráfico de drogas; la responsabilidad debe recaer sobre los controles de los países consumidores."
+        },
+        {
+          "key": "C",
+          "text": "Una gran parte quienes consumen drogas son personas enfermas que necesitan que el Estado garantice ambientes sanos para que puedan superar su adicción."
+        },
+        {
+          "key": "D",
+          "text": "En los países productores, la prohibición ha generado problemas sociales más graves que aquellos efectos económicos que se querían evitar con esta medida."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Proponer estrictos controles a la comercialización no es legalizar: es mantener la prohibición con más regulación.",
+        "B": "Trasladar toda la responsabilidad a los países consumidores elude el problema y no aporta una razón a favor de la legalización.",
+        "C": "Presenta a los consumidores como personas enfermas que requieren ambientes sanos; es un argumento de salud pública, no una razón para legalizar.",
+        "D": "Sostiene que la prohibición ha generado problemas sociales más graves que los efectos económicos que se querían evitar, lo que constituye una razón directa para legalizar."
+      },
+      "general_feedback": "Pertinencia del argumento: solo respalda la legalización el enunciado que ofrece una razón para cambiar la prohibición (sus consecuencias sociales más graves), no los que piden más controles, eluden responsabilidades o hablan de tratamiento.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 12,
+      "competency": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas.",
+      "difficulty": null,
+      "stimulus": "Durante siglos, los practicantes judíos y musulmanes les han practicado la circuncisión a sus hijos. En Alemania, un juez tomó la decisión de prohibir la circuncisión a niños menores de 14 años de edad. A esa edad, cada niño decidirá por sí mismo si se la realiza. Las grandes comunidades de judíos y musulmanes piensan que este es un ataque en contra de sus creencias e invitan a seguir practicando circuncisiones a temprana edad. El asunto ha generado polémica, pues se considera un nuevo ataque a las costumbres y herencia judía y musulmana, pueblos que siguen siendo discriminados por su cultura a pesar de sus grandes aportes económicos a los países europeos.",
+      "stimulus_type": "caso",
+      "stem": "En la descripción de esta situación, se le da mayor énfasis a",
+      "options": [
+        {
+          "key": "A",
+          "text": "las consecuencias económicas de la discriminación a un pueblo con grandes capitales."
+        },
+        {
+          "key": "B",
+          "text": "los efectos de la decisión del juez en las relaciones internacionales alemanas."
+        },
+        {
+          "key": "C",
+          "text": "las creencias religiosas y tradiciones que respaldan la práctica de la circuncisión."
+        },
+        {
+          "key": "D",
+          "text": "los derechos de los menores de edad y la responsabilidad de sus padres de respetarlos."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Los aportes económicos se mencionan de pasada para señalar que la discriminación persiste, no para analizar consecuencias económicas.",
+        "B": "El caso no menciona relaciones internacionales de Alemania.",
+        "C": "El texto se detiene en la circuncisión como práctica religiosa de judíos y musulmanes, en la reacción de esas comunidades que la consideran un ataque a sus creencias y en su herencia cultural.",
+        "D": "Los derechos de los menores aparecen solo como fundamento de la decisión del juez; el énfasis del relato está en las creencias y tradiciones de las comunidades religiosas."
+      },
+      "general_feedback": "Hay que distinguir el énfasis del texto de los elementos marginales: la situación se narra desde las creencias y tradiciones religiosas que respaldan la circuncisión, no desde los derechos de los menores ni desde la economía.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dimensiones"
+      ]
+    },
+    {
+      "number": 13,
+      "competency": "Comprende qué es la Constitución Política de Colombia y sus principios fundamentales.",
+      "difficulty": null,
+      "stimulus": "Recientemente se propuso un proyecto de ley ordinaria que condena el satanismo, porque es contrario a las creencias religiosas de la mayoría de la población colombiana.",
+      "stimulus_type": "texto",
+      "stem": "¿Por qué este proyecto no podría aprobarse?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porque contradice lo dicho en la Constitución, la cual protege todas las creencias religiosas y no solo las de la mayoría."
+        },
+        {
+          "key": "B",
+          "text": "Porque contradice los derechos de los legisladores que pertenezcan a una religión minoritaria, quienes tendrían que renunciar al Congreso."
+        },
+        {
+          "key": "C",
+          "text": "Porque contradice las normas internacionales, las cuales establecen que las creencias religiosas son del dominio de las iglesias y no de los estados."
+        },
+        {
+          "key": "D",
+          "text": "Porque contradice las leyes actuales, las cuales establecen que la religión es un asunto privado que no interesa al Estado."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La Constitución garantiza la libertad de cultos (art. 19) y el pluralismo; una ley que condena una creencia por ser minoritaria o contraria a la mayoría contradice ese mandato, que protege por igual a todas las religiones y también a quienes no profesan ninguna.",
+        "B": "La renuncia de legisladores de religiones minoritarias es una consecuencia inventada; el problema de fondo es la protección de todas las creencias.",
+        "C": "Confunde la laicidad con dejar la religión en manos de las iglesias: la libertad religiosa es un derecho constitucional que el Estado debe garantizar, no un asunto ajeno al ordenamiento.",
+        "D": "El fundamento no es una ley cualquiera, sino la propia Constitución; además el Estado no es indiferente a la religión, pues debe proteger su libre ejercicio."
+      },
+      "general_feedback": "La Constitución protege la libertad de cultos y el pluralismo (arts. 1 y 19) y no solo las creencias de la mayoría; por eso un proyecto que condena una religión minoritaria no puede aprobarse.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "constitucion"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Supremacía de la Constitución (Art. 4)",
+        "body": "Ninguna ley, proyecto o decreto puede contradecir las normas y derechos consagrados en la Constitución Política, que es la «norma de normas»."
+      }
+    },
+    {
+      "number": 14,
+      "competency": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas.",
+      "difficulty": null,
+      "stimulus": "Un municipio turístico colombiano está altamente afectado por el manejo incontrolado de las basuras. La administración municipal decide trabajar en una solución que contempla varias dimensiones. En lo político se implementan acuerdos y ordenanzas en cuanto al mejoramiento del medio ambiente; en lo social se brinda capacitación a los habitantes del lugar en el manejo de residuos y se comienza a reciclar; en lo económico se asignan recursos del presupuesto municipal a la adecuación de los edificios públicos para facilitar el reciclaje y la separación de las basuras.",
+      "stimulus_type": "caso",
+      "stem": "¿Cuál de las siguientes opciones muestra un aspecto que NO se contempló en la solución propuesta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El poco compromiso de la administración con la conservación del medio ambiente."
+        },
+        {
+          "key": "B",
+          "text": "El desconocimiento del manejo de residuos sólidos por parte de la población."
+        },
+        {
+          "key": "C",
+          "text": "La inversión de dineros públicos para llevar a cabo las obras de infraestructura necesarias."
+        },
+        {
+          "key": "D",
+          "text": "La existencia de turistas poco comprometidos con el manejo de las basuras en el lugar."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El caso muestra lo contrario: la administración expide ordenanzas, capacita y asigna recursos, es decir, sí se compromete con el medio ambiente.",
+        "B": "El desconocimiento de la población se atiende expresamente con la capacitación en el manejo de residuos.",
+        "C": "La inversión de dineros públicos está contemplada en la dimensión económica de la solución.",
+        "D": "La solución abarca lo político (normas y ordenanzas), lo social (capacitación y reciclaje) y lo económico (recursos del presupuesto); el comportamiento de los turistas, actores externos, no aparece contemplado en ninguna de esas dimensiones."
+      },
+      "general_feedback": "El criterio es contrastar las dimensiones que la solución sí aborda (política, social y económica) con el aspecto que queda por fuera: el papel de los turistas, que el caso no incluye.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dimensiones"
+      ]
+    },
+    {
+      "number": 15,
+      "competency": "Conoce la organización del Estado de acuerdo con la Constitución.",
+      "difficulty": null,
+      "stimulus": "Suponga que en el país se discute la conveniencia de reformar la Constitución para permitir la pena de muerte.",
+      "stimulus_type": "texto",
+      "stem": "De acuerdo con la Constitución política de Colombia, ¿podrían los ciudadanos acudir a un mecanismo de participación directa para pronunciarse sobre este tema?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, los asuntos penales son competencia exclusiva de la Rama Judicial."
+        },
+        {
+          "key": "B",
+          "text": "No, la decisión debe ser tomada por el presidente vía decreto."
+        },
+        {
+          "key": "C",
+          "text": "Sí, a través de un referendo constitucional."
+        },
+        {
+          "key": "D",
+          "text": "Sí, a través de un plebiscito convocado por el presidente."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La reforma de la Constitución no es competencia exclusiva de la Rama Judicial; los jueces aplican la Constitución, no la reforman.",
+        "B": "El presidente no puede reformar la Constitución por decreto; esa vía no existe en el ordenamiento colombiano.",
+        "C": "La Constitución puede reformarse por el pueblo mediante referendo (art. 374), y el referendo es un mecanismo de participación directa (art. 103) previsto precisamente para aprobar o rechazar reformas constitucionales.",
+        "D": "El plebiscito es un pronunciamiento convocado por el presidente para respaldar o rechazar una decisión del Ejecutivo, no el mecanismo previsto para reformar la Constitución."
+      },
+      "general_feedback": "Los mecanismos de participación directa tienen alcances distintos: la reforma constitucional por el pueblo se tramita por referendo (arts. 374 y 103), mientras que el plebiscito se refiere a decisiones del Ejecutivo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "organizacion_estado"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Mecanismos de participación ciudadana",
+        "body": "La Constitución contempla mecanismos como el referendo, plebiscito, consulta popular, cabildo abierto, revocatoria del mandato e iniciativa legislativa según el alcance territorial o normativo."
+      }
+    },
+    {
+      "number": 16,
+      "competency": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas.",
+      "difficulty": null,
+      "stimulus": "Una paciente debe someterse a cirugía. El médico tratante conoce las prohibiciones que por su religión tiene la paciente en cuanto a las trasfusiones de sangre y le advierte que podría haber hemorragia durante la intervención quirúrgica. El médico diligencia los formularios de rutina y la paciente firma el \"consentimiento informado\" para recibir transfusiones si las llegara a necesitar. Días después de la cirugía presenta una fuerte hemorragia, por lo que se hacen necesarias las trasfusiones. Los padres de la paciente le dicen a los médicos que para ellos es más importante la salud de su hija que la religión. Sin embargo, la paciente le dice al cirujano que cambió de opinión y que no autoriza la transfusión.",
+      "stimulus_type": "caso",
+      "stem": "Al tomar esta decisión final, ¿qué dimensión está privilegiando la paciente?",
+      "options": [
+        {
+          "key": "A",
+          "text": "sus creencias religiosas y el estilo de vida que ellas exigen."
+        },
+        {
+          "key": "B",
+          "text": "las consecuencias en su salud y estado físico en un futuro tras la cirugía."
+        },
+        {
+          "key": "C",
+          "text": "las recomendaciones médicas y evidencia científica que respalda las transfusiones."
+        },
+        {
+          "key": "D",
+          "text": "sus relaciones familiares y el concepto que tienen sus padres."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Pese al riesgo para su salud y a la opinión de sus padres, la paciente se retracta de la autorización para privilegiar sus creencias religiosas y el estilo de vida que ellas le exigen.",
+        "B": "Al negar la transfusión la paciente está desestimando las consecuencias sobre su salud, no priorizándolas.",
+        "C": "No privilegia las recomendaciones médicas: son justamente las que indican la transfusión que ella rechaza.",
+        "D": "Sus padres le piden aceptar la transfusión, de modo que su decisión no obedece a las relaciones familiares ni al concepto que ellos tienen."
+      },
+      "general_feedback": "El caso pide identificar la dimensión que orienta la decisión final: la paciente antepone su convicción religiosa, aun por encima del riesgo para su salud y de la opinión de su familia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dimensiones"
+      ]
+    },
+    {
+      "number": 17,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "Los autores de un tiroteo fueron identificados como tres personas que dedicaban largas horas de sus días a jugar videojuegos de acción y violencia. Como consecuencia de esto, se prohibió la comercialización de todo videojuego de carácter violento como medida de prevención para este tipo de atentados.",
+      "stimulus_type": "caso",
+      "stem": "Sobre la justificación de esta propuesta, se puede afirmar que realiza",
+      "options": [
+        {
+          "key": "A",
+          "text": "una demostración de la relación casual entre el uso de videojuegos y comportamientos violentos, lo cual permite saber cómo fortalecer la seguridad."
+        },
+        {
+          "key": "B",
+          "text": "un argumento acerca de la comercialización de los juegos de video como problema de fondo, pues si están disponibles los jóvenes siempre los jugarán."
+        },
+        {
+          "key": "C",
+          "text": "un juicio hacia los jóvenes que juegan cualquier tipo de videojuego, acusándolos de ser muy poco empáticos y de tener actitudes violentas con las personas que los rodean."
+        },
+        {
+          "key": "D",
+          "text": "una generalización sobre la coincidencia del uso de videojuegos violentos y un comportamiento violento, pues aplica en este caso en particular, pero nada garantiza que siempre sea así."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El caso no demuestra una relación de causa: solo constata que los autores del tiroteo jugaban videojuegos violentos, lo que es una coincidencia.",
+        "B": "Atribuye a la medida una afirmación que el caso no contiene (que si los juegos están disponibles los jóvenes siempre los jugarán) y no discute la justificación de la prohibición.",
+        "C": "Exagera el alcance: el estímulo no acusa a los jóvenes que juegan de ser poco empáticos ni de tener actitudes violentas con quienes los rodean.",
+        "D": "La medida generaliza a partir de un caso: la coincidencia entre jugar videojuegos violentos y un comportamiento violento se da en este episodio, pero nada garantiza que se repita siempre."
+      },
+      "general_feedback": "Solidez del argumento: de una coincidencia particular no puede derivarse una regla general (falsa causa y generalización apresurada), que es exactamente lo que hace la justificación de la prohibición.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 18,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "Entre el 2007 y 2008, la Corte Constitucional extendió a parejas homosexuales los beneficios del régimen contributivo de salud y del derecho a la pensión de sobrevivientes.",
+      "stimulus_type": "texto",
+      "stem": "¿Cuál de los siguientes argumentos respalda esta decisión de la Corte?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Se requiere garantizar la igualdad de derechos para todos los ciudadanos."
+        },
+        {
+          "key": "B",
+          "text": "Es necesaria la protección de los derechos de los ciudadanos pensionados."
+        },
+        {
+          "key": "C",
+          "text": "Se requieren proteger los derechos derivados del matrimonio entre hombres y mujeres."
+        },
+        {
+          "key": "D",
+          "text": "Es necesario que las instituciones garanticen la preservación de los valores tradicionales."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Extender a las parejas homosexuales los beneficios del régimen contributivo de salud y de la pensión de sobrevivientes se fundamenta en el principio de igualdad y en la prohibición de discriminar por orientación sexual (art. 13).",
+        "B": "La decisión no se limita a proteger a quienes ya son pensionados; su punto es ampliar el acceso a un grupo antes excluido.",
+        "C": "Invocar los derechos derivados del matrimonio entre hombres y mujeres justificaría la exclusión, es decir, lo contrario de la decisión de la Corte.",
+        "D": "La preservación de valores tradicionales es un argumento para negar la extensión de derechos, no para respaldarla."
+      },
+      "general_feedback": "El argumento que respalda la decisión es la igualdad de derechos de todos los ciudadanos (art. 13): las prestaciones no pueden depender de la orientación sexual. Las demás opciones defienden la restricción o reducen el caso a un grupo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 19,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "El Fondo Monetario Internacional (FMI) enfatizó que en América Latina se evidencian altas tasas de participación laboral y resaltó la necesidad de una mayor innovación tecnológica como principal reto para el desarrollo económico. En respuesta a estas afirmaciones, una analista económica sostuvo que “el verdadero problema en esta región es que el 50 % de las mujeres en edad de trabajar, en promedio más educadas que los hombres, se dedican a la economía del cuidado, es decir, a la atención del hogar, sin ningún tipo de salario o reconocimiento económico ni social”.",
+      "stimulus_type": "texto",
+      "stem": "En relación con lo anterior, se podría afirmar que el argumento de la analísta económica es válido para",
+      "options": [
+        {
+          "key": "A",
+          "text": "respaldar el concepto del FMI, pues ella muestra que se subutiliza el potencial que las mujeres tienen para hacer de la región un área más tecnificada."
+        },
+        {
+          "key": "B",
+          "text": "refutar el análisis del FMI, pues ella demuestra que la desigualdad de género es el principal obstáculo para el desarrollo económico y no la falta de tecnología."
+        },
+        {
+          "key": "C",
+          "text": "rechazar el diagnóstico de FMI, pues demuestra que para el caso de América Latina la innovación tecnológica no tiene ningún efecto en el desarrollo económico."
+        },
+        {
+          "key": "D",
+          "text": "apoyar la explicación de FMI, pues ambos muestran que la población femenina de América Latina ha aumentado su participación en el mercado laboral."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La analista no respalda al FMI: al mostrar que la mitad de las mujeres trabaja sin salario ni reconocimiento, cuestiona la lectura optimista sobre la participación laboral.",
+        "B": "La analista desplaza el diagnóstico: el principal obstáculo no sería la falta de innovación tecnológica, sino la desigualdad de género y la economía del cuidado no reconocida.",
+        "C": "Exagera: ella no afirma que la tecnología no tenga ningún efecto, solo que el verdadero problema es otro.",
+        "D": "Contradice los datos que ella aporta (mujeres dedicadas al cuidado sin salario) y, además, la analista no apoya la explicación del FMI."
+      },
+      "general_feedback": "Pertinencia y solidez: un argumento refuta un diagnóstico cuando muestra que la causa señalada no es la principal; por eso la opción correcta habla de desigualdad de género y no de negar del todo el papel de la tecnología.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 20,
+      "competency": "Reconoce la existencia de diferentes perspectivas en situaciones en donde interactúan diferentes partes.",
+      "difficulty": null,
+      "stimulus": "Una comunidad indígena ha preservado su cultura durante los últimos siglos. En donde viven no hay escuelas, carreteras ni presencia de personas ajenas a la comunidad. Un grupo de sacerdotes católicos decide fundar una escuela en la zona para educar a los niños indígenas. Un grupo de antropólogos se opone y les pide que no intervengan en esa comunidad.",
+      "stimulus_type": "caso",
+      "stem": "En este caso se presenta un conflicto, porque",
+      "options": [
+        {
+          "key": "A",
+          "text": "los antropólogos quieren que los niños indígenas no reciban ningún tipo de educación, mientras que los sacerdotes quieren enseñarles la religión católica."
+        },
+        {
+          "key": "B",
+          "text": "los sacerdotes quieren priorizar el derecho a la educación de los niños indígenas, mientras que los antropólogos privilegian el derecho a la libertad de culto."
+        },
+        {
+          "key": "C",
+          "text": "los antropólogos van en contra del derecho a la libertad de culto, mientras que los sacerdotes buscan que a los niños se les respete ese derecho."
+        },
+        {
+          "key": "D",
+          "text": "los sacerdotes buscan formar a los niños indígenas dentro de la educación católica, mientras que los antropólogos buscan proteger su cultura ancestral."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Distorsiona a los antropólogos: no piden que los niños queden sin ninguna educación, sino que no se intervenga la comunidad; además reduce la propuesta de los sacerdotes a enseñar religión.",
+        "B": "Los antropólogos no invocan la libertad de culto, sino la preservación de la cultura ancestral, y el derecho a la educación no es el eje del desacuerdo.",
+        "C": "Los antropólogos no se oponen a la libertad de culto; su objeción es a la intervención externa en la comunidad.",
+        "D": "Recoge los intereses reales: los sacerdotes quieren formar a los niños indígenas dentro de la educación católica y los antropólogos buscan proteger la cultura ancestral de la comunidad."
+      },
+      "general_feedback": "El criterio es reconocer la perspectiva de cada parte según lo que el caso dice: formación religiosa frente a preservación cultural. Las demás opciones atribuyen intenciones (negar toda educación, atacar la libertad de culto) que el estímulo no respalda.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "perspectivas"
+      ]
+    },
+    {
+      "number": 21,
+      "competency": "Comprende qué es la Constitución Política de Colombia y sus principios fundamentales.",
+      "difficulty": null,
+      "stimulus": "Colombia, por ser un Estado social de derecho constitucional, se caracteriza por su división y control recíproco entre los poderes públicos.",
+      "stimulus_type": "texto",
+      "stem": "¿Cuál de las siguientes decisiones sería una acción en contra del principio de equilibrio de poderes y por qué?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Que el presidente anunciara el cierre del Congreso, porque sería injerencia del Poder Ejecutivo en el Legislativo."
+        },
+        {
+          "key": "B",
+          "text": "Que el presidente decidiera las principales políticas de seguridad en el país, porque esto es potestad del poder Legislativo."
+        },
+        {
+          "key": "C",
+          "text": "Que la Corte Constitucional revisara si los decretos presidenciales cumplen con la Constitución, porque esto no hace parte de las funciones del Poder Judicial."
+        },
+        {
+          "key": "D",
+          "text": "Que el Congreso de la República discutiera y aprobara leyes sobre el sistema educativo del país, pues esto no hace parte de las funciones del Poder Legislativo."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La Constitución no faculta al presidente para disolver o cerrar el Congreso; hacerlo sería una injerencia del Ejecutivo sobre el Legislativo y rompería la separación y el equilibrio entre los poderes públicos (art. 113).",
+        "B": "Dirigir las políticas de seguridad y disponer de la fuerza pública corresponde al presidente como jefe de Estado y de Gobierno; no es una potestad exclusiva del Legislativo.",
+        "C": "Revisar la constitucionalidad de los decretos presidenciales es precisamente una función de la Corte Constitucional, en el control constitucional que ejerce la Rama Judicial.",
+        "D": "Discutir y aprobar leyes es la función propia del Congreso; la opción describe un ejercicio normal de sus competencias, no una violación."
+      },
+      "general_feedback": "El principio de separación y colaboración armónica de los poderes (art. 113) se rompe cuando un poder asume funciones de otro; solo el cierre del Congreso ordenado por el presidente constituye esa injerencia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "constitucion"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Separación y equilibrio de poderes",
+        "body": "Las ramas Ejecutiva, Legislativa y Judicial son independientes y ejercen control mutuo; ninguna rama puede arrogarse funciones exclusivas de otra sin romper el equilibrio institucional."
+      }
+    },
+    {
+      "number": 22,
+      "competency": "Analiza y evalúa la pertinencia y solidez de enunciados-discursos.",
+      "difficulty": null,
+      "stimulus": "“El Estado y la Iglesia deben estar separados”.",
+      "stimulus_type": "texto",
+      "stem": "¿Cuál de los siguientes enunciados es coherente con la afirmación anterior?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El único matrimonio válido frente al Estado es el matrimonio por la Iglesia católica."
+        },
+        {
+          "key": "B",
+          "text": "El diezmo será descontado automáticamente del salario de los empleados públicos."
+        },
+        {
+          "key": "C",
+          "text": "Los estudiantes de colegios públicos no están obligados a asistir a clase de religión."
+        },
+        {
+          "key": "D",
+          "text": "La fe de bautismo es el único documento que equivale al registro civil de los ciudadanos."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Incoherente. Hacer del matrimonio católico el único válido ante el Estado confunde una confesión religiosa con el ordenamiento estatal.",
+        "B": "Incoherente. Descontar el diezmo del salario de los empleados públicos implica financiar con recursos del Estado a una iglesia.",
+        "C": "Coherente. Si el Estado y la Iglesia están separados, el Estado no puede imponer una formación religiosa: los estudiantes de colegios públicos pueden optar por no asistir a la clase de religión.",
+        "D": "Incoherente. Equiparar la fe de bautismo al registro civil subordina un acto estatal a una confesión religiosa."
+      },
+      "general_feedback": "La laicidad del Estado implica neutralidad en materia religiosa: ninguna confesión puede determinar actos del Estado ni imponerse a los ciudadanos. Las demás opciones someten lo estatal a lo religioso.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "enunciados_discursos"
+      ]
+    },
+    {
+      "number": 23,
+      "competency": "Comprende que los problemas y sus soluciones involucran distintas dimensiones y reconoce relaciones entre estas.",
+      "difficulty": null,
+      "stimulus": "En vista de las dificultades para ofrecer educación de calidad a todos los pobladores de un municipio, el secretario de Educación local decretó que el número mínimo de estudiantes en el salón de clases debía pasar de 35 a 50 estudiantes. Según su opinión, la solución “es una situación gana-gana en la que más niños entran en el colegio y los colegios reciben más dinero al aumentar la cantidad de estudiantes atendidos.",
+      "stimulus_type": "caso",
+      "stem": "¿Cuál de los siguientes elementos se prioriza en la solución del secretario de Educación?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El bienestar de los estudiantes de las instituciones educativas del departamento."
+        },
+        {
+          "key": "B",
+          "text": "Las cifras de cobertura que presentan las instituciones educativas y el departamento."
+        },
+        {
+          "key": "C",
+          "text": "El impacto social de la educación en las comunidades de este departamento."
+        },
+        {
+          "key": "D",
+          "text": "La calidad de la educación ofrecida por las instituciones educativas del departamento."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El secretario justifica la medida por su efecto sobre los estudiantes (más niños entran en el colegio): el elemento que pone por delante es el beneficio de los estudiantes que logran un cupo, mientras que el aumento de recursos de los colegios es el medio para lograrlo.",
+        "B": "Las cifras de cobertura y el dinero son los indicadores con los que el secretario respalda la medida, no el elemento que la solución prioriza en beneficio de la población escolar; confundir el instrumento con el fin lleva a esta opción.",
+        "C": "El impacto social de la educación en las comunidades no se menciona ni se evalúa en el caso.",
+        "D": "La calidad es justamente lo que la medida pone en riesgo al pasar de 35 a 50 estudiantes por salón; el secretario no la prioriza."
+      },
+      "general_feedback": "El criterio es identificar qué se pone por delante al justificar la solución: el secretario la presenta como un beneficio para los estudiantes que acceden al colegio, mientras la cobertura y el dinero funcionan como argumentos instrumentales.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dimensiones"
+      ]
+    },
+    {
+      "number": 24,
+      "competency": "Conoce la organización del Estado de acuerdo con la Constitución.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "¿Cuál de los siguientes es el organismo encargado de elegir al contralor General de la República?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La Presidencia de la República."
+        },
+        {
+          "key": "B",
+          "text": "La Corte Constitucional."
+        },
+        {
+          "key": "C",
+          "text": "El Congreso de la República."
+        },
+        {
+          "key": "D",
+          "text": "La Procuraduría General de la Nación."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El presidente no elige al Contralor; esa función no está entre sus atribuciones respecto del organismo de control fiscal.",
+        "B": "La Corte Constitucional ejerce control constitucional y no elige al Contralor.",
+        "C": "El Contralor General de la República es elegido por el Congreso en pleno, por mayoría absoluta (art. 267 de la Constitución).",
+        "D": "La Procuraduría ejerce el control disciplinario y tampoco elige al Contralor."
+      },
+      "general_feedback": "El control fiscal está a cargo de la Contraloría y a su titular lo elige el Congreso en pleno (art. 267); los demás órganos cumplen funciones distintas o intervienen en otros nombramientos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "organizacion_estado"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Órganos de control en Colombia",
+        "body": "El Contralor General de la República vigila la gestión fiscal y es elegido por el Congreso en pleno (de terna conformada por las altas cortes), no por voto popular ni por el Presidente."
+      }
+    },
+    {
+      "number": 25,
+      "competency": "Conoce los derechos y deberes que la Constitución consagra.",
+      "difficulty": null,
+      "stimulus": "Una colombiana es devota del islam y todos los días cubre su cabeza con una pañoleta. En una entrevista, después de aprobar con éxito una convocatoria para un cargo en la alcaldía de su ciudad, el funcionario entrevistador le advierte que no puede tomar el trabajo si no acepta llevar la cabeza descubierta en las horas laborales.",
+      "stimulus_type": "caso",
+      "stem": "¿Tiene razón el funcionario al hacerle a la mujer esta solicitud?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sí, porque Colombia es un país católico."
+        },
+        {
+          "key": "B",
+          "text": "Sí, porque el Estado colombiano es laico."
+        },
+        {
+          "key": "C",
+          "text": "No, porque le está vulnerando el derecho a la privacidad."
+        },
+        {
+          "key": "D",
+          "text": "No, porque le está vulnerando el derecho a la igualdad."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Colombia no es un Estado católico: es un Estado laico y pluralista (arts. 1 y 19), de modo que la mayoría religiosa no puede imponer condiciones de trabajo.",
+        "B": "Se usa mal la laicidad: precisamente porque el Estado es laico no puede exigir a una persona renunciar a una práctica de su religión para acceder a un empleo público.",
+        "C": "La intimidad protege ámbitos reservados de la vida personal y familiar; aquí el problema es el trato desigual: exigir a una mujer musulmana una condición que no se exige por otras creencias.",
+        "D": "La solicitud la discrimina por su religión y vulnera la igualdad (art. 13), que prohíbe toda discriminación por razones de culto; también resulta afectada su libertad religiosa (art. 19)."
+      },
+      "general_feedback": "El criterio es la igualdad y la no discriminación por razones religiosas (art. 13) en el acceso al trabajo: ninguna convicción puede ser condición del empleo. Las opciones que responden que sí invocan mal la laicidad, y la de privacidad apunta a un derecho distinto.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "derechos_y_deberes"
+      ]
+    }
+  ]
+}

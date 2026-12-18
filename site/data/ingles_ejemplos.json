@@ -1,0 +1,148 @@
+{
+  "module_id": "ingles",
+  "module_name": "Inglés",
+  "source_pdf": "Ejemplos_de_preguntas_explicadas_Ingles_Saber_Pro_2021.pdf",
+  "year": 2021,
+  "kind": "ejemplos_explicados",
+  "questions": [
+    {
+      "number": 4,
+      "competency": "Vocabulario: relacionar definiciones (descripciones) con un conjunto de palabras. En este ejemplo, las definiciones pertenecen a 'los sentimientos'.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 1 A 5 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nLea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - H) concuerda con cada descripción?\n\nEn las preguntas 1 - 5, marque la letra correcta A - H en su hoja de respuestas.\n\nTenga en cuenta que la opción A se usa para el ejemplo.\n\nFeelings\n\nEjemplo:\n0. Some people feel this way when they see spiders because they don't like them.\nRespuesta: 0. A\n\nBanco de palabras (columna de la derecha):\nA. afraid\nB. angry\nC. cold\nD. happy\nE. hungry\nF. sad\nG. thirsty\nH. tired\n\nDescripciones (columna de la izquierda):\n1. People often cry when they feel like this.\n2. If we feel like this, we want to eat something.\n3. When we hate something, we sometimes feel like this.\n4. Some people usually feel like this when it's hot, and need to drink something.\n5. A person feels like this when they need to sleep after a long day.",
+      "stimulus_type": "caso",
+      "stem": "Some people usually feel like this when it's hot, and need to drink something.",
+      "options": [
+        {
+          "key": "A",
+          "text": "afraid"
+        },
+        {
+          "key": "B",
+          "text": "angry"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        },
+        {
+          "key": "E",
+          "text": "hungry"
+        },
+        {
+          "key": "F",
+          "text": "sad"
+        },
+        {
+          "key": "G",
+          "text": "thirsty"
+        },
+        {
+          "key": "H",
+          "text": "tired"
+        }
+      ],
+      "correct": "G",
+      "option_feedback": {
+        "A": "'afraid' significa 'asustado'; la descripción 4 no habla de miedo, sino de sentir calor y necesitar beber algo.",
+        "B": "'angry' significa 'furioso'; la descripción 4 no hace referencia al enojo, sino a una sensación física.",
+        "C": "'cold' significa 'frío'; la descripción 4 dice expresamente que la persona tiene calor ('when it's hot'), así que esta opción dice lo contrario.",
+        "D": "'happy' significa 'feliz'; la descripción 4 no describe alegría sino la necesidad de beber.",
+        "E": "'hungry' significa 'hambriento'; la descripción 4 habla de beber, no de querer comer algo (eso corresponde a la descripción 2).",
+        "F": "'sad' significa 'triste'; la descripción 4 no describe tristeza.",
+        "G": "'thirsty' significa 'sediento', y la descripción 4 se refiere a cómo se siente una persona cuando tiene calor y quiere tomar una bebida.",
+        "H": "'tired' significa 'cansado'; el cansancio corresponde a la descripción 5 (necesidad de dormir después de un día largo), no a la 4."
+      },
+      "general_feedback": "La respuesta correcta para la descripción 4 es G, 'thirsty' ('sediento'): en la descripción 4 se detalla cómo se siente una persona cuando tiene calor y quiere tomar una bebida, y ninguna otra opción se ajusta. Según el ICFES, las opciones A, B, C, D, E, F y H no son correctas dado que incluyen adjetivos que hacen referencia a estar 'asustado', 'furioso', 'frío', 'feliz', 'hambriento', 'triste' y 'cansado', lo cual no corresponde con la cuarta descripción.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_1",
+        "relacionar",
+        "vocabulario"
+      ]
+    },
+    {
+      "number": 9,
+      "competency": "Completar una conversación: escoger, entre tres opciones gramaticalmente correctas, la que mejor se ajuste a la situación de cada contexto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 6 A 10 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nComplete las cinco conversaciones.\n\nEn las preguntas 6 - 10, marque A, B o C en su hoja de respuestas.\n\nEjemplo:\nWould you like a drink?\nA. Yes, please.\nB. It's very nice.\nC. I like it.\nRespuesta: 0. A",
+      "stimulus_type": "conversacion",
+      "stem": "Let's go to the park next weekend.",
+      "options": [
+        {
+          "key": "A",
+          "text": "As soon as possible."
+        },
+        {
+          "key": "B",
+          "text": "Hope it is."
+        },
+        {
+          "key": "C",
+          "text": "Great idea."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "'As soon as possible' significa 'lo más pronto posible'; no es coherente con la invitación del interlocutor A, dado que este se refiere al 'fin de semana' (next weekend) y no a la mayor brevedad.",
+        "B": "'Hope it is' significa 'espero que lo sea'; tampoco es coherente con la invitación, dado que habla de que 'se tiene la esperanza de algo'.",
+        "C": "'Great idea' ('gran idea') expresa que el interlocutor B considera una buena idea aceptar la invitación."
+      },
+      "general_feedback": "La respuesta correcta para la conversación 9 es C, donde el interlocutor B expresa que 'es una buena idea' aceptar la invitación. La conversación 9 muestra la interacción entre dos personas, en la cual el primer participante invita al segundo a ir al parque el próximo fin de semana; es posible identificar que las tres opciones pueden relacionarse con la invitación y su gramática es correcta, pero aunque las tres estén bien escritas el estudiante debe seleccionar la opción que se relacione de manera coherente con la invitación.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_3",
+        "completar_conversacion"
+      ]
+    },
+    {
+      "number": 14,
+      "competency": "Completar un texto: categorías gramaticales (en este espacio, la forma del verbo que acompaña a 'used to').",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, (0) ________ fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n0. A. have   B. having   C. had   Respuesta: 0. A",
+      "stimulus_type": "texto",
+      "stem": "Greeks used to (14) ________ more about shape than function.",
+      "options": [
+        {
+          "key": "A",
+          "text": "worry"
+        },
+        {
+          "key": "B",
+          "text": "worries"
+        },
+        {
+          "key": "C",
+          "text": "worrying"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Al estar seguido de la forma gramatical 'used to', el verbo 'worry' debe ir en forma infinitiva (forma base), 'worry'.",
+        "B": "'worries' corresponde a la forma de la tercera persona del presente simple del verbo 'worry'; no es la forma que exige 'used to'.",
+        "C": "'worrying' corresponde a la forma progresiva del verbo 'worry'; 'used to' tampoco se construye con la forma progresiva."
+      },
+      "general_feedback": "La respuesta correcta para el espacio (14) es A: al estar seguido de la forma gramatical 'used to', el verbo 'worry' debe ir en forma infinitiva. Las opciones B ('worries', tercera persona del presente simple) y C ('worrying', forma progresiva) no son correctas porque lo que se debe seleccionar es la forma del infinitivo de este verbo, como se explicó anteriormente.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ],
+      "concept_tip": {
+        "title": "Grammar tip: «Used to» + base verb (infinitive)",
+        "body": "After «used to» expressing a past habit, always use the bare infinitive form of the verb («used to worry»), never third-person -s or progressive -ing."
+      }
+    }
+  ]
+}

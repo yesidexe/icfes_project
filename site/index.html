@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaberPro Master</title>
+<meta name="description" content="Simulador académico para las pruebas ICFES Saber Pro con 196 preguntas oficiales, retroalimentación pedagógica detallada, tablas semánticas, figuras HD, tema claro/oscuro y taller de escritura.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<meta name="theme-color" content="#184e3d">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+  <symbol id="logo-saberpro" viewBox="0 0 64 64">
+    <polygon points="32,10 57,22 32,34 7,22" fill="currentColor"/>
+    <path d="M18 27 V39 c0 5.2 6.3 9 14 9 s14-3.8 14-9 V27 L32 34 Z" fill="currentColor" opacity=".82"/>
+    <path d="M57 22 v14" stroke="#e09634" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+    <circle cx="57" cy="39" r="3.2" fill="#e09634"/>
+  </symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+  </symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+  </symbol>
+  <symbol id="ic-vol-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+  </symbol>
+  <symbol id="ic-vol-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+    <line x1="22" y1="9" x2="16" y2="15"/>
+    <line x1="16" y1="9" x2="22" y2="15"/>
+  </symbol>
+  <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="4" y1="7" x2="20" y2="7"/>
+    <line x1="4" y1="12" x2="20" y2="12"/>
+    <line x1="4" y1="17" x2="20" y2="17"/>
+  </symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="18" y1="6" x2="6" y2="18"/>
+    <line x1="6" y1="6" x2="18" y2="18"/>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="#/" data-nav>
+      <span class="brand__badge" aria-hidden="true">
+        <svg class="brand__mark" focusable="false"><use href="#logo-saberpro"></use></svg>
+      </span>
+      <span class="brand__text">
+        <strong>SaberPro Master</strong>
+        <small>Simulador oficial ICFES</small>
+      </span>
+    </a>
+
+    <nav class="topnav" aria-label="Navegación principal">
+      <a href="#/" data-nav data-route="home">Inicio</a>
+      <a href="#/practica" data-nav data-route="practica">Práctica</a>
+      <a href="#/simulacro" data-nav data-route="simulacro">Simulacro</a>
+      <a href="#/explicadas" data-nav data-route="explicadas">Explicadas</a>
+      <a href="#/escritura" data-nav data-route="escritura">Escritura</a>
+      <a href="#/progreso" data-nav data-route="progreso">Progreso</a>
+      <a href="#/material" data-nav data-route="material">Material</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button class="icon-btn" id="soundToggle" type="button" aria-pressed="true" title="Activar o silenciar efectos sonoros" aria-label="Activar o silenciar efectos sonoros">
+        <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#ic-vol-on"></use></svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-pressed="false" title="Cambiar entre tema claro y oscuro" aria-label="Cambiar entre tema claro y oscuro">
+        <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#ic-moon"></use></svg>
+      </button>
+      <button class="topbar__menu" id="menuToggle" type="button"
+              aria-expanded="false" aria-controls="topnav-mobile" aria-label="Abrir menú de navegación">
+        <svg class="ui-icon topbar__menu-icon" id="menuToggleIcon" aria-hidden="true" focusable="false"><use href="#ic-menu"></use></svg>
+        <span id="menuToggleLabel">Menú</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="topnav topnav--mobile" id="topnav-mobile" aria-label="Navegación móvil" hidden>
+    <a href="#/" data-nav data-route="home">Inicio</a>
+    <a href="#/practica" data-nav data-route="practica">Práctica</a>
+    <a href="#/simulacro" data-nav data-route="simulacro">Simulacro</a>
+    <a href="#/explicadas" data-nav data-route="explicadas">Explicadas</a>
+    <a href="#/escritura" data-nav data-route="escritura">Escritura</a>
+    <a href="#/progreso" data-nav data-route="progreso">Progreso</a>
+    <a href="#/material" data-nav data-route="material">Material</a>
+  </nav>
+</header>
+
+<main id="main" class="main" tabindex="-1">
+  <div id="view" class="view" aria-live="polite"></div>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <p>
+      <strong>SaberPro Master</strong> — herramienta académica sin ánimo de lucro.
+      Las preguntas, claves y criterios provienen de publicaciones oficiales del
+      <a href="https://www.icfes.gov.co" target="_blank" rel="noopener noreferrer">ICFES</a>,
+      usadas exclusivamente con fines de estudio.
+    </p>
+    <p class="footer__meta">
+      Los puntajes mostrados son <strong>estimaciones orientativas de práctica</strong> y no reemplazan el modelo psicométrico oficial.
+      <span id="storageWarn" hidden class="warn-inline">Tu navegador bloqueó el almacenamiento local: el progreso no se guardará.</span>
+      <span class="footer__status" id="syncModeBadge" hidden></span>
+      <span class="footer__version" id="appVersion" hidden></span>
+    </p>
+  </div>
+</footer>
+
+<dialog id="imageLightbox" class="lightbox-dialog" aria-labelledby="lightboxTitle">
+  <div class="lightbox-box">
+    <div class="lightbox-head">
+      <strong id="lightboxTitle">Vista ampliada</strong>
+      <button type="button" class="btn btn--ghost btn--sm" id="lightboxClose" aria-label="Cerrar imagen">Cerrar ✕</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="" alt="">
+    </div>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/js/audio.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/bank.js"></script>
+<script src="assets/js/scoring.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/essay_analyzer.js"></script>
+<script src="assets/js/runner.js"></script>
+<script src="assets/js/modes/practice.js"></script>
+<script src="assets/js/modes/exam.js"></script>
+<script src="assets/js/modes/essay.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

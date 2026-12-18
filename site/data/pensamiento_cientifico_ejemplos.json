@@ -1,0 +1,242 @@
+{
+  "module_id": "pensamiento_cientifico",
+  "module_name": "Pensamiento científico",
+  "source_pdf": "Preguntas_explicadas_Pensamiento_científico_Saber_Pro.pdf",
+  "year": 2019,
+  "kind": "ejemplos_explicados",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Esta pregunta evalúa la habilidad que tienen los estudiantes para adquirir e interpretar información que permita abordar y entender una situación problema, representándola en gráficas adecuadas y coherentes.",
+      "difficulty": null,
+      "stimulus": "Para mejorar la obtención de nitrógeno en suelos deficientes, se inoculan las leguminosas con bacterias Rhyzobium. Se recomienda no aplicar abono nitrogenado en altas dosis al momento de la siembra, pues si bien una alta concentración de nitrógeno mejora el crecimiento inicial, inhibe la asociación simbiótica y produce un desarrollo deficiente de la planta en etapas posteriores.",
+      "stimulus_type": "grafico",
+      "stem": "Con base en la información anterior, ¿cuál de las siguientes gráficas mostraría los resultados esperados del crecimiento de un cultivo de fríjol inoculado con Rhyzobium, con una sola fertilización inicial y sin fertilización inicial con abono nitrogenado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gráfica A (ver figura): la curva de las plantas con aplicación inicial de abono nitrogenado (línea continua) se mantiene por encima de la curva de las plantas sin aplicación inicial (línea punteada) durante todo el periodo."
+        },
+        {
+          "key": "B",
+          "text": "Gráfica B (ver figura): la curva de las plantas con aplicación inicial de abono nitrogenado (línea continua) crece más rápido al principio y luego se estanca, mientras que la curva de las plantas sin aplicación inicial (línea punteada) sigue aumentando y termina por encima de ella."
+        },
+        {
+          "key": "C",
+          "text": "Gráfica C (ver figura): la curva de las plantas con aplicación inicial de abono nitrogenado (línea continua) crece aceleradamente y se mantiene muy por encima de la curva de las plantas sin aplicación inicial (línea punteada) durante casi todo el periodo; al final ambas curvas se igualan."
+        },
+        {
+          "key": "D",
+          "text": "Gráfica D (ver figura): la curva de las plantas sin aplicación inicial de abono nitrogenado (línea punteada) se mantiene por encima de la curva de las plantas con aplicación inicial (línea continua), que se estanca en su crecimiento."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Esta opción de respuesta no es válida, puesto que la gráfica indica que las plantas con adición de abono nitrogenado estarán por encima de las que no se les adicionó abono en peso y en tamaño. Sin embargo, existe una relación negativa entre el abono y las bacterias Rhyzobium con el paso del tiempo, de acuerdo con la información suministrada en el enunciado.",
+        "B": "Opción de respuesta válida. En la gráfica presentada en la opción B se puede observar el comportamiento esperado con las condiciones dadas. Esto se debe a que, al aplicar el abono nitrogenado al principio, este le dará una ventaja a la planta y aumentará más rápido su tamaño y su peso. Sin embargo, posteriormente, esta adición de abono inhibe la asociación simbiótica y produce un desarrollo deficiente de la planta en etapas posteriores.",
+        "C": "Esta opción de respuesta no es válida, porque si bien la gráfica muestra un crecimiento acelerado de las plantas tratadas con abono, lo cual es cierto al principio, después de un tiempo este abono se torna negativo para la asociación simbiótica presente entre estas especies.",
+        "D": "Esta opción de respuesta no es válida, ya que la gráfica no representa que, en un principio, las plantas con abono crecen más rápido que aquellas que no tienen el suplemento. Aunque, cabe indicar, la gráfica sí representa que la planta abonada se estanca en su crecimiento por la asociación negativa que se presenta en esta simbiosis."
+      },
+      "general_feedback": "Respuesta correcta: B. En la gráfica presentada en la opción B se puede observar el comportamiento esperado con las condiciones dadas. Esto se debe a que, al aplicar el abono nitrogenado al principio, este le dará una ventaja a la planta y aumentará más rápido su tamaño y su peso. Sin embargo, posteriormente, esta adición de abono inhibe la asociación simbiótica y produce un desarrollo deficiente de la planta en etapas posteriores. La variable independiente es la aplicación inicial (o no) de abono nitrogenado y la variable dependiente es el peso seco total del cultivo a lo largo de las semanas, de modo que los dos tratamientos deben compararse semana a semana. La comprobación con las curvas dibujadas confirma la elección: solo en la gráfica B la curva con abono es superior en las primeras semanas y después se aplana, mientras la curva sin abono continúa subiendo y termina por encima.",
+      "figure": "figures/pensamiento_cientifico_ej_q01.png",
+      "figure_page": 1,
+      "figure_bbox": [
+        50.0,
+        545.0,
+        622.0,
+        696.0
+      ],
+      "tags": [
+        "grafica",
+        "opciones_graficas",
+        "Rhyzobium",
+        "abono_nitrogenado"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Esta pregunta busca evaluar la habilidad de los estudiantes para reconocer la validez de una conclusión, a partir de unos resultados de investigación que provienen de una situación particular, en este caso, del contexto de la química.",
+      "difficulty": null,
+      "stimulus": "Algunas sustancias pueden emitir luz, característica conocida como fluorescencia. Esta propiedad puede usarse en la construcción de sensores, en los cuales la detección se basa en la disminución considerable de la cantidad de luz emitida por la sustancia (decaimiento de la fluorescencia). En las siguientes gráficas se muestra la fluorescencia de dos candidatos para la construcción de un sensor, tanto aislados como en presencia de la molécula X que se quiere detectar.",
+      "stimulus_type": "grafico",
+      "stem": "Con base en la información anterior, se puede concluir que el mejor candidato para la construcción de un sensor es",
+      "options": [
+        {
+          "key": "A",
+          "text": "el candidato 2, porque presenta mayor fluorescencia que el candidato 1."
+        },
+        {
+          "key": "B",
+          "text": "el candidato 1, porque, aunque existe una disminución en la fluorescencia, el valor no llega a cero."
+        },
+        {
+          "key": "C",
+          "text": "el candidato 1, porque presenta la mayor disminución de la fluorescencia."
+        },
+        {
+          "key": "D",
+          "text": "el candidato 2, porque la fluorescencia no se afecta tanto por la presencia de X."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "No es válida, ya que no es el criterio que se emplea para la elección del mejor candidato en la construcción del sensor. El candidato 2 no es el óptimo para emplear en el sensor, ya que va en contra del requerimiento de una disminución en la fluorescencia considerable entre la medición del candidato sin y con presencia de la sustancia X.",
+        "B": "No es válida, ya que, si bien presenta el candidato correcto, la justificación no se basa en el criterio para la construcción del sensor sobre la disminución en la emisión. Por el contrario, emplea un criterio no mencionado como lo es la disminución parcial o total de la fluorescencia después de la detección. Esto la convierte en una conclusión no válida.",
+        "C": "Opción de respuesta válida. De acuerdo con la información que presenta la situación descrita en el enunciado, el criterio para seleccionar el candidato es la disminución en la cantidad de luz emitida en presencia de otra sustancia, en este caso la sustancia X. Esto ocurre con el candidato 1, cuya disminución en la luz emitida, en relación al candidato 2 y la sustancia X, es mayor.",
+        "D": "No es válida, ya que, de acuerdo con el criterio de selección, se busca un candidato que, en presencia de otra sustancia, disminuya su fluorescencia, afectando su emisión. Por lo anterior, el candidato 2, al asumir una mínima influencia en la emisión en presencia de la sustancia X, es incorrecto, porque va en contra del criterio de selección."
+      },
+      "general_feedback": "Respuesta correcta: C. De acuerdo con la información que presenta la situación descrita en el enunciado, el criterio para seleccionar el candidato es la disminución en la cantidad de luz emitida en presencia de otra sustancia, en este caso la sustancia X. Esto ocurre con el candidato 1, cuya disminución en la luz emitida, en relación al candidato 2 y la sustancia X, es mayor. Comprobación numérica a partir de las alturas de los picos de las gráficas (las gráficas no traen escala numérica, por lo que se miden en unidades relativas de la figura): el candidato 1 pasa de un pico de ~70 unidades aislado a ~15 en presencia de X, es decir, pierde alrededor del 79 % de su fluorescencia; el candidato 2 pasa de ~98 a ~81, es decir, pierde solo alrededor del 18 %. La variable independiente es la presencia de la molécula X y la variable dependiente es la intensidad de fluorescencia emitida; el mejor candidato para el sensor es el que produce el mayor cambio en la variable dependiente.",
+      "figure": "figures/pensamiento_cientifico_ej_q02.png",
+      "figure_page": 2,
+      "figure_bbox": [
+        216.0,
+        238.0,
+        472.0,
+        394.0
+      ],
+      "tags": [
+        "grafica",
+        "fluorescencia",
+        "sensor",
+        "validez_de_la_conclusion"
+      ]
+    },
+    {
+      "number": 3,
+      "competency": "La pregunta evalúa la habilidad de los estudiantes para analizar un diseño experimental, sus configuraciones y resultados, y determinar cuáles configuraciones pueden ser consideradas réplicas de una inicial.",
+      "difficulty": null,
+      "stimulus": "En un laboratorio se quiere determinar el tiempo característico de descarga de un condensador como el que se muestra en la figura, aplicando el siguiente protocolo:\n\nI. Se ubica el interruptor en la posición x.\nII. Se pasa el interruptor a la posición y.\nIII. Se mide la corriente I (amperios) y el voltaje V (voltios) sobre el condensador, contabilizando el tiempo.\nIV. Se relacionan I y V con carga Q y tiempo t, a través de las relaciones I = dQ/dt y V = Q/C.\nV. Se realiza la gráfica carga Q vs. logaritmo (tiempo).\nVI. Se determina, mediante la pendiente de la gráfica carga vs. logaritmo (tiempo), el tiempo característico de descarga del condensador.",
+      "stimulus_type": "caso",
+      "stem": "Se decide efectuar un proceso similar intercambiando en el protocolo el inciso I por el II y manteniendo las demás condiciones experimentales. De acuerdo con esto, ¿puede este experimento considerarse una réplica del primero?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, porque el funcionamiento del circuito resulta diferente en cada caso, a pesar de tener los mismos componentes."
+        },
+        {
+          "key": "B",
+          "text": "Sí, porque al cambiar el orden de los pasos I y II en el protocolo, el condensador se cargará de la misma manera."
+        },
+        {
+          "key": "C",
+          "text": "No, porque al cambiar el orden de los pasos I y II en el protocolo se producirá un corto circuito."
+        },
+        {
+          "key": "D",
+          "text": "Sí, porque el circuito utilizado en cada caso es es el mismo, a pesar de cambiar el orden de los pasos I y II en el protocolo."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Opción de respuesta válida. Al intercambiar los pasos I y II se estaría analizando el tiempo de carga del condensador. Lo anterior determina que los experimentos no puedan ser considerados réplicas el uno del otro, pues la configuración de factores es diferente y no tienen las mismas fuentes de variabilidad (por ejemplo, la batería).",
+        "B": "No es válida, porque en las réplicas experimentales se debe tener la misma configuración de factores.",
+        "C": "No es válida, porque al conectar un condensador descargado a un circuito cargado no se podría ocasionar una falla eléctrica; por el contrario, esta es una disposición natural que no dañaría el circuito.",
+        "D": "No es válida, porque el orden de los procedimientos, en este caso, afecta los resultados que se quieren obtener."
+      },
+      "general_feedback": "Respuesta correcta: A. Al intercambiar los pasos I y II se estaría analizando el tiempo de carga del condensador. Lo anterior determina que los experimentos no puedan ser considerados réplicas el uno del otro, pues la configuración de factores es diferente y no tienen las mismas fuentes de variabilidad (por ejemplo, la batería). En el protocolo original primero se carga el condensador (posición x) y después se descarga (posición y), de manera que se mide el tiempo característico de descarga; al invertir los pasos, primero se descarga y luego se carga, y lo que se mide es el tiempo de carga. Una réplica experimental exige mantener la misma configuración de factores (los mismos niveles de la variable independiente y las mismas fuentes de variabilidad), y aquí el cambio de orden modifica el fenómeno estudiado y las condiciones iniciales del condensador.",
+      "figure": "figures/pensamiento_cientifico_ej_q03.png",
+      "figure_page": 3,
+      "figure_bbox": [
+        244.0,
+        190.0,
+        436.0,
+        304.0
+      ],
+      "tags": [
+        "circuito",
+        "diseno_experimental",
+        "replica_experimental"
+      ]
+    },
+    {
+      "number": 4,
+      "competency": "Esta pregunta evalúa la habilidad que tienen los estudiantes para plantear preguntas y proponer explicaciones o conjeturas que puedan ser abordadas con rigor científico.",
+      "difficulty": null,
+      "stimulus": "En un pueblo se miden anualmente los siguientes valores (ver tabla 1) asociados a la calidad del agua que se consume:\n\nTabla 1\nAño   pH del agua del acueducto   Mercurio (ppm)   Sulfuros (ppm)\n2001  7,0                        0,009            0,10\n2002  7,0                        0,008            0,11\n2003  6,9                        0,009            0,10\n2004  5,1                        0,009            0,30\n2005  5,2                        0,008            0,35\n2006  5,0                        0,008            0,40\n2007  5,1                        0,008            0,40\n2008  5,0                        0,009            0,45\n\nAl observar la acidificación del agua, las autoridades se preguntan cuál es la fuente de esta contaminación. Como principales sospechosos se consideran una mina de oro y otra de carbón cercanas al acueducto, las cuales entraron en operaciones en el 2006. Al medir la calidad del agua que resulta del procesamiento en las minas en el año 2009, se obtienen los resultados que se muestran en la tabla 2.\n\nTabla 2. Parámetros de calidad del agua (2009)\nTipo de mina   Sulfuros en el agua (ppm)   Mercurio en el agua (ppm)   pH del agua\nOro            0,02                        0,009                       6,5\nCarbón         0,03                        0,008                       6,8",
+      "stimulus_type": "tabla",
+      "stem": "Con la anterior información, ¿cuál sería una nueva pregunta que podría derivarse después de observar la evidencia y los resultados del estudio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "¿Están asociados el tipo de mina con la variación del pH del acueducto?"
+        },
+        {
+          "key": "B",
+          "text": "¿Existen otras posibles fuentes de sulfuros en las cercanías del acueducto?"
+        },
+        {
+          "key": "C",
+          "text": "¿Por qué la concentración de mercurio se mantiene estable en el acueducto?"
+        },
+        {
+          "key": "D",
+          "text": "¿Desde qué año comenzó a disminuir la calidad del agua en el acueducto?"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "No es válida, porque en la tabla 2 se observa que el agua de los dos tipos de minas tiene un pH similar y mayor que el del agua en el 2008.",
+        "B": "Opción de respuesta válida. En la primera tabla se observa que el pH empezó a disminuir antes de que las minas fueran abiertas. Por tanto, se deben buscar otras fuentes; además, los sulfuros en las minas son muy bajos.",
+        "C": "No es válida, porque el mercurio es una constante durante el estudio y no existe la necesidad de estudiar su comportamiento.",
+        "D": "No es válida, porque en la tabla 1 se presenta esta información; es decir, con los insumos dados es posible saber desde qué año empezó a disminuir la calidad del agua."
+      },
+      "general_feedback": "Respuesta correcta: B. En la primera tabla se observa que el pH empezó a disminuir antes de que las minas fueran abiertas. Por tanto, se deben buscar otras fuentes; además, los sulfuros en las minas son muy bajos. Comprobación numérica: el pH del acueducto se mantiene entre 6,9 y 7,0 hasta el año 2003 y cae a 5,1 en el 2004, dos años antes de que las minas entraran en operación (2006); los sulfuros del acueducto también aumentan de 0,10 ppm en el 2003 a 0,30 ppm en el 2004, de nuevo antes del 2006. Por otra parte, el agua de las minas en el 2009 tiene 0,02-0,03 ppm de sulfuros, muy por debajo de los 0,45 ppm medidos en el acueducto en el 2008, y su pH (6,5-6,8) es menos ácido que el del acueducto (5,0). Con esos datos, la pregunta pertinente es por otras posibles fuentes de sulfuros, no por el tipo de mina.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "calidad_del_agua",
+        "acidificacion",
+        "planteamiento_de_preguntas"
+      ]
+    },
+    {
+      "number": 5,
+      "competency": "Esta pregunta evalúa la habilidad que tienen los estudiantes para interpretar información que permita abordar y entender una situación problema, analizando las posibles relaciones entre los datos representados en un conjunto de gráficas.",
+      "difficulty": null,
+      "stimulus": "Se llevó a cabo un análisis con un grupo de estudiantes en diversas clases con la intención de evaluar la correlación de los resultados por pares de asignaturas. Los datos se organizaron en las siguientes gráficas.",
+      "stimulus_type": "grafico",
+      "stem": "De las siguientes afirmaciones, la más adecuada respecto a las variables es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "La nota de Español depende de la nota en Cálculo, porque su correlación es alta; entre las notas de Historia y Física no hay tal dependencia."
+        },
+        {
+          "key": "B",
+          "text": "Existe una baja correlación entre las notas de Física e Historia; se evidencia una alta correlación entre las notas de Cálculo y Español."
+        },
+        {
+          "key": "C",
+          "text": "En ninguno de los dos casos se puede concluir la correlación entre las variables."
+        },
+        {
+          "key": "D",
+          "text": "Dada la correlación entre las notas de Español y Cálculo, se observa que los aumentos en la nota de Español ocasionan aumentos en la nota de Cálculo."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "No es válida, porque las gráficas de dispersión, por sí solas, no permiten determinar la dependencia entre las dos variables.",
+        "B": "Opción de respuesta válida. Las gráficas de dispersión muestran que hay una tendencia de correlación lineal entre los datos de las notas de Español y Cálculo, mientras que no se observa un patrón definido para las notas de Historia y Física.",
+        "C": "No es válida, porque sí se observa una tendencia en la dispersión de datos de la primera gráfica.",
+        "D": "No es válida, porque, aunque hay una tendencia de correlación lineal entre los datos de las notas de Español y Cálculo, esta no genera una relación funcional causal en la que la variable independiente sea la nota de Español y la variable dependiente la nota de Cálculo."
+      },
+      "general_feedback": "Respuesta correcta: B. Las gráficas de dispersión muestran que hay una tendencia de correlación lineal entre los datos de las notas de Español y Cálculo, mientras que no se observa un patrón definido para las notas de Historia y Física. Comprobación numérica hecha sobre los puntos leídos en cada gráfica: en el par Cálculo-Español (14 puntos) el coeficiente de correlación es r ≈ 0,84 (r² ≈ 0,70), una correlación lineal positiva alta, mientras que en el par Física-Historia (16 puntos) r ≈ 0,04 (r² ≈ 0,002), prácticamente nula. Además, una correlación no implica causalidad ni establece cuál variable es la independiente y cuál la dependiente.",
+      "figure": "figures/pensamiento_cientifico_ej_q05.png",
+      "figure_page": 5,
+      "figure_bbox": [
+        280.0,
+        194.0,
+        416.0,
+        454.0
+      ],
+      "tags": [
+        "grafica",
+        "dispersion",
+        "correlacion"
+      ]
+    }
+  ]
+}

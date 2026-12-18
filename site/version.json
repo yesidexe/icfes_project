@@ -1,0 +1,19 @@
+{
+  "build": 3,
+  "generado": "2026-12-18T17:28:06+00:00",
+  "archivos": {
+    "index.html": "b476dd36f17b",
+    "assets/css/styles.css": "3d4d05122873",
+    "assets/js/audio.js": "eaf5da672acc",
+    "assets/js/store.js": "0c12138d0e0e",
+    "assets/js/bank.js": "711d27502187",
+    "assets/js/scoring.js": "ac15e7f24416",
+    "assets/js/ui.js": "caa6c7673db1",
+    "assets/js/essay_analyzer.js": "0f986f8a6f90",
+    "assets/js/runner.js": "43f7efb82810",
+    "assets/js/modes/practice.js": "1d7b57ce57ab",
+    "assets/js/modes/exam.js": "6d8871670c41",
+    "assets/js/modes/essay.js": "6f7ffdb4c372",
+    "assets/js/app.js": "92f2f37cc2f6"
+  }
+}

@@ -1,0 +1,945 @@
+{
+  "module_id": "formulacion_proyectos",
+  "module_name": "Formulación de proyectos de ingeniería",
+  "source_pdf": "20_02_Cuadernillo_de_preguntas-formulacion_de_proyectos_de_ingenieria_Saber_Pro_2018.pdf",
+  "year": 2018,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Reconoce su papel y responsabilidad disciplinar, social y ética como ingeniero en un contexto de desempeño profesional.",
+      "difficulty": null,
+      "stimulus": "Juan trabaja en la empresa Ingenieros Consultores Ambientales. Pedro, su jefe inmediato, lo envía al campo de explotación de una empresa petrolera, que es cliente de la compañía, a desarrollar un proyecto para hacer un estudio de aguas. Juan, mientras lo realiza, encuentra que el manejo de los desechos de esa empresa es inadecuado, que la empresa está contaminando el medio ambiente y que esa acción es sancionable y multable. Al informarle esta situación a Pedro, este le ordena que reporte el estudio de aguas y que no haga comentarios sobre la situación de contaminación.",
+      "stimulus_type": "caso",
+      "stem": "Frente a su responsabilidad profesional, en el contexto dado, su acción más apropiada es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Solicitarle a su jefe inmediato que le informe al cliente de la situación de contaminación."
+        },
+        {
+          "key": "B",
+          "text": "Solicitarle al gerente general de su empresa que informe sobre la situación de contaminación."
+        },
+        {
+          "key": "C",
+          "text": "Que Juan le informe al cliente que su empresa está contaminando el medio ambiente."
+        },
+        {
+          "key": "D",
+          "text": "Que Juan le informe al Ministerio del Medio Ambiente del caso de contaminación."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Frente a un hallazgo de incumplimiento, el ingeniero debe agotar la vía interna y dejar constancia: informar a su jefe inmediato, que dirige el trabajo, tiene la relación con el cliente y la responsabilidad de corregir la situación. La decisión y la comunicación formal al cliente corresponden a la empresa, no al profesional de campo.",
+        "B": "Escalar de una vez al gerente general rompe la cadena de mando sin haber agotado el conducto regular; además, el caso no indica que el jefe inmediato se niegue a actuar ni que la situación no pueda resolverse dentro de la empresa.",
+        "C": "Que Juan informe directamente al cliente excede su rol y su relación contractual: no es el responsable de la relación con el cliente ni está facultado para revelar hallazgos internos, y expondría a la empresa sin pasar por sus canales.",
+        "D": "Acudir de inmediato al Ministerio supone una denuncia externa sin agotar los conductos internos; es una medida extrema que se justifica solo si la empresa persiste en el incumplimiento, y el caso no llega a ese punto."
+      },
+      "general_feedback": "La responsabilidad profesional obliga a reportar el incumplimiento por el conducto regular: primero al jefe inmediato, que tiene la autoridad y la relación con el cliente para corregir la situación, dejando constancia del reporte.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "etica_profesional"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Reconoce su papel y responsabilidad disciplinar, social y ética como ingeniero en un contexto de desempeño profesional.",
+      "difficulty": null,
+      "stimulus": "Un hacendado recibe la licencia ambiental para la construcción y operación de una microcentral hidroeléctrica, que se instalará en una zona boscosa en la cuenca del río; esta le permitirá cubrir la demanda de una planta procesadora de alimentos.",
+      "stimulus_type": "caso",
+      "stem": "De acuerdo con este resultado, los habitantes de la región analizaron los efectos de este proyecto y deciden objetar la licencia principalmente porque se",
+      "options": [
+        {
+          "key": "A",
+          "text": "beneficiará al propietario de la procesadora."
+        },
+        {
+          "key": "B",
+          "text": "transformará el cauce natural de este río."
+        },
+        {
+          "key": "C",
+          "text": "afectará una zona protegida para turismo."
+        },
+        {
+          "key": "D",
+          "text": "modificará flora y fauna nativa de la zona."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El beneficio para el propietario de la procesadora no es un argumento ambiental y por sí solo no justifica objetar la licencia: los proyectos se objetan por sus impactos, no por quién recibe el beneficio.",
+        "B": "Supone algo que el caso no dice: no se afirma que el proyecto modifique el cauce natural del río (una microcentral puede operar con desvío o con caudal ecológico) ni que ese sea el motivo del rechazo.",
+        "C": "Inventa un dato: el caso habla de una zona boscosa, no de una zona protegida para turismo.",
+        "D": "La microcentral se instala en una zona boscosa de la cuenca, de modo que el efecto que la comunidad identifica con mayor fuerza es la modificación de la flora y la fauna nativa del área donde se construye y opera el proyecto."
+      },
+      "general_feedback": "La objeción debe apoyarse en los efectos ambientales del proyecto tal como los describe el caso: al ubicarse en una zona boscosa de la cuenca, la intervención afecta la flora y la fauna nativa, que es el impacto señalado. Las otras opciones suponen hechos (el cauce, una zona turística protegida) o aluden a beneficios privados que no son un argumento ambiental.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "impacto_ambiental"
+      ]
+    },
+    {
+      "number": 3,
+      "competency": "Reconoce su papel y responsabilidad disciplinar, social y ética como ingeniero en un contexto de desempeño profesional.",
+      "difficulty": null,
+      "stimulus": "Durante la consolidación del informe técnico final de un proyecto del Plan de Ordenamiento Territorial (POT) de un municipio colombiano, un ingeniero copió una parte de un documento elaborado en otro estudio realizado por un profesional ajeno al presente proyecto, sin su previa autorización y sin darle los créditos a este.",
+      "stimulus_type": "caso",
+      "stem": "Teniendo en cuenta la reglamentación del ejercicio de la ingeniería y el Código de Ética Profesional, la actuación del ingeniero corresponde a una transgresión a la norma",
+      "options": [
+        {
+          "key": "A",
+          "text": "que establece los deberes del ingeniero con sus colegas y demás profesionales."
+        },
+        {
+          "key": "B",
+          "text": "que vela por el respeto a la dignidad de su profesión."
+        },
+        {
+          "key": "C",
+          "text": "que establece el respeto a sus colegas y demás profesionales."
+        },
+        {
+          "key": "D",
+          "text": "que establece el deber general de cualquier ingeniero con su profesión."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Alude al capítulo de deberes del ingeniero con sus colegas en términos generales, sin identificar el deber concreto que se vulneró; la norma transgredida es la que protege el trabajo y los créditos de otros profesionales.",
+        "B": "El respeto a la dignidad de la profesión se refiere al decoro y al prestigio del ejercicio profesional ante la sociedad, no a la apropiación del trabajo de un colega.",
+        "C": "Copiar sin autorización y sin dar créditos el documento elaborado por otro profesional es una falta de respeto a ese colega y a los demás profesionales: la norma que ordena respetar a los colegas es la que resulta transgredida.",
+        "D": "El deber general con la profesión es una formulación demasiado amplia: no precisa el bien afectado, que en este caso es el reconocimiento del trabajo ajeno."
+      },
+      "general_feedback": "El plagio de un documento ajeno, sin autorización ni créditos, vulnera el deber de respeto a los colegas y demás profesionales, que es el que protege la autoría y el reconocimiento del trabajo intelectual de otros.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "etica_profesional"
+      ]
+    },
+    {
+      "number": 4,
+      "competency": "Reconoce su papel y responsabilidad disciplinar, social y ética como ingeniero en un contexto de desempeño profesional.",
+      "difficulty": null,
+      "stimulus": "En la fase final del proyecto para la producción de un nuevo producto cerámico, se efectuaron pruebas de control de calidad, las cuales se realizaron con un equipo de laboratorio que requiere calibración semestral por una empresa certificadora.\n\nEl ingeniero a cargo del proyecto efectúa el análisis de los resultados de las pruebas realizadas en las últimas semanas, porque se aproxima la entrega del informe final ante el comité ejecutivo de la organización. El ingeniero se entera de que la certificación de calibración del equipo se venció hace un mes, por tanto, los datos registrados no son confiables.",
+      "stimulus_type": "caso",
+      "stem": "Ante esta situación y dada la premura para la entrega del informe final y las limitaciones presupuestarias, el ingeniero le propone al comité contratar un laboratorio privado que dispone de equipos calibrados y certificados, el cual cobra por prueba realizada. Como consecuencia, usted decide repetir aquellas pruebas que",
+      "options": [
+        {
+          "key": "A",
+          "text": "se elijan de manera aleatoria, de acuerdo con el cálculo del tamaño de una muestra."
+        },
+        {
+          "key": "B",
+          "text": "hayan arrojado resultados muy alejados de los esperados en el proyecto."
+        },
+        {
+          "key": "C",
+          "text": "hayan sido establecidas en la metodología definitiva del proyecto."
+        },
+        {
+          "key": "D",
+          "text": "se consideren las más relevantes para ajustar los resultados del proyecto."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Repetir una muestra elegida al azar deja en el informe la mayor parte de los datos no confiables: el cálculo del tamaño de muestra no corrige que el resto de los resultados se obtuvo con un equipo sin calibración vigente.",
+        "B": "Repetir solo los resultados alejados de lo esperado sesga el informe: se estarían 'corrigiendo' precisamente los datos que no coinciden con la expectativa, lo que constituye una manipulación de los resultados.",
+        "C": "Todas las pruebas establecidas en la metodología definitiva deben repetirse con equipos calibrados y certificados: así el informe final queda respaldado íntegramente por datos confiables y se conserva el diseño experimental previsto.",
+        "D": "Elegir 'las más relevantes' es un criterio subjetivo y deja sin repetir pruebas que también forman parte de los resultados que se van a reportar."
+      },
+      "general_feedback": "La validez del informe exige que todos los datos que lo sustentan sean confiables: si el equipo estuvo sin calibración vigente, hay que repetir el conjunto de pruebas definido en la metodología, no una parte elegida por conveniencia ni solo las que no cuadran con lo esperado.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "control_de_calidad"
+      ]
+    },
+    {
+      "number": 5,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "Una empresa colombiana está considerando ampliar su portafolio de productos y servicios, incursionando en el sector de la construcción y ha establecido dentro de su marco estratégico la producción de ladrillos y tejas derivados de la arcilla, atendiendo al mercado nacional e internacional. Para iniciar la formulación del proyecto, los ingenieros de la empresa cuentan con la siguiente información:\n\n1. Análisis de índice de precios del productor (IPP) en los 5 últimos años.\n2. Variaciones de precios del ladrillo y tejas a nivel nacional e internacional.\n3. Análisis de índice de Desarrollo Humano (IDH) nacional, en la última década.\n4. Análisis estadístico de la variación de la TRM (Tasa de cambio representativa del mercado) en los 10 últimos años.",
+      "stimulus_type": "caso",
+      "stem": "Siendo un proyecto de inversión, la información más pertinente para iniciar el análisis del entorno es la que se presenta en los numerales,",
+      "options": [
+        {
+          "key": "A",
+          "text": "1, 2 y 3."
+        },
+        {
+          "key": "B",
+          "text": "2, 3 y 4."
+        },
+        {
+          "key": "C",
+          "text": "1, 3 y 4."
+        },
+        {
+          "key": "D",
+          "text": "1, 2 y 4."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Incluye el IDH, que mide desarrollo humano y no las condiciones de mercado ni de rentabilidad del proyecto; con ese numeral el conjunto deja de ser el pertinente.",
+        "B": "Deja fuera el IPP, que es el indicador de precios del productor y permite proyectar el comportamiento de costos y precios del sector.",
+        "C": "Deja fuera la variación de precios del ladrillo y las tejas, que es la referencia directa de ingresos y de competencia del producto.",
+        "D": "Para un proyecto de inversión que atenderá mercado nacional e internacional son pertinentes los precios del productor (IPP, numeral 1), los precios del ladrillo y las tejas en los dos mercados (numeral 2) y la variación de la TRM (numeral 4), porque incide en la competitividad y en los precios del mercado externo."
+      },
+      "general_feedback": "El análisis del entorno de un proyecto de inversión se concentra en las variables que afectan precios, costos y competitividad: IPP, precios del producto en los mercados nacional e internacional y tasa de cambio. El IDH es un indicador de desarrollo social y no incide en la evaluación económica del proyecto.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "analisis_del_entorno"
+      ]
+    },
+    {
+      "number": 6,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "Una entidad gubernamental está encargada de promover, financiar y ejecutar proyectos que mejoren la competitividad del país en mercados globalizados de bienes y servicios agropecuarios, con énfasis en el análisis de la eficiencia en la asignación de recursos presupuestarios y de logro de objetivos de desarrollo del país.",
+      "stimulus_type": "caso",
+      "stem": "Para efectos de clasificación del proyecto y sus correspondientes implicaciones en cuanto a enfoques, criterios y metodologías pertinentes a su formulación y evaluación, el proyecto se considera de índole",
+      "options": [
+        {
+          "key": "A",
+          "text": "social."
+        },
+        {
+          "key": "B",
+          "text": "financiero."
+        },
+        {
+          "key": "C",
+          "text": "agrícola."
+        },
+        {
+          "key": "D",
+          "text": "económico."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "La clasificación 'social' corresponde a proyectos evaluados por su efecto en el bienestar de una población (redistribución, necesidades básicas), criterio que no es el que describe el caso.",
+        "B": "El enfoque 'financiero' evalúa el proyecto desde la perspectiva del inversionista privado (sus flujos y su rentabilidad), mientras que aquí se juzga la eficiencia en el uso de recursos públicos y el logro de objetivos de desarrollo.",
+        "C": "'Agrícola' es una clasificación sectorial (el tipo de actividad), no el criterio de formulación y evaluación que se pide clasificar.",
+        "D": "La entidad es pública, promueve proyectos de competitividad del país y los juzga por la eficiencia en la asignación de recursos presupuestarios y por el logro de objetivos de desarrollo: esa perspectiva corresponde a una evaluación económica, es decir, desde el punto de vista de la sociedad o del país."
+      },
+      "general_feedback": "La clasificación se define por el enfoque y los criterios de evaluación: si el proyecto se juzga por su contribución al desarrollo del país y por la eficiencia en el uso de recursos públicos, es de índole económica (los criterios financieros serían los del inversionista privado y los sociales, los del bienestar de una población).",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "clasificacion_de_proyectos"
+      ]
+    },
+    {
+      "number": 7,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "En la figura se muestra la red de precedencias de un proyecto que se ha planeado y tiene 9 actividades (A, B, C, D, E, F, G, H, I).\n\nFigura. Red de actividades en los nodos-AON (activity on node).",
+      "stimulus_type": "grafico",
+      "stem": "De acuerdo con el diagrama de precedencia presentado y el tiempo de cada actividad, la duración mínima del proyecto planeado será de",
+      "options": [
+        {
+          "key": "A",
+          "text": "18 días."
+        },
+        {
+          "key": "B",
+          "text": "20 días."
+        },
+        {
+          "key": "C",
+          "text": "23 días."
+        },
+        {
+          "key": "D",
+          "text": "24 días."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "18 días corresponde a la ruta Inicio-A-C-F-H (6+4+5+3 = 18), una ruta válida pero no la de mayor duración.",
+        "B": "20 días resulta de rutas como Inicio-A-C-E-H (6+4+7+3 = 20) o Inicio-A-D-G-I (6+9+3+2 = 20), que tampoco son las más largas.",
+        "C": "23 días corresponde a la ruta Inicio-A-D-F-H (6+9+5+3 = 23), la segunda más larga: le falta un día respecto de la ruta crítica.",
+        "D": "La duración mínima del proyecto es la de la ruta más larga: Inicio-A-B-E-H-Fin = 6+8+7+3 = 24 días. Las demás rutas (A-C-E-H = 20; A-D-F-H = 23; A-D-F-I = 22; A-D-G-I = 20; A-C-F-H = 18) son más cortas y tienen holgura."
+      },
+      "general_feedback": "En una red AON la duración mínima del proyecto es la ruta crítica, es decir, la suma más larga de duraciones desde el inicio hasta el fin: 6 (A) + 8 (B) + 7 (E) + 3 (H) = 24 días. Las otras rutas terminan antes y por eso tienen holgura.",
+      "figure": "figures/formulacion_proyectos_q07.png",
+      "figure_page": 7,
+      "figure_bbox": [
+        172,
+        340,
+        440,
+        448
+      ],
+      "tags": [
+        "grafica",
+        "red_de_precedencias"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Ruta crítica en diagramas PERT/CPM",
+        "body": "La ruta crítica es el camino más largo entre el inicio y el fin del proyecto; su duración determina la duración mínima total porque ningún retraso en ella puede absorberse."
+      }
+    },
+    {
+      "number": 8,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "Las siguientes actividades pueden formar parte de un proyecto para construir una línea de transmisión de energía eléctrica:\n\nActividad   Precedente      Duración\nLN1         -               3\nLN2         -               4\nLN3         -               3\nLN4         LN1             5\nLN5         LN2             5\nLN6         LN2 y LN3       2\nLN7         LN4, LN5 y LN7  5",
+      "stimulus_type": "tabla",
+      "stem": "En las anteriores actividades, forman la ruta crítica",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inicio-LN1-LN4-LN7-Fin."
+        },
+        {
+          "key": "B",
+          "text": "Inicio-LN2-LN6-LN7-Fin."
+        },
+        {
+          "key": "C",
+          "text": "Inicio-LN2-LN5-LN7-Fin."
+        },
+        {
+          "key": "D",
+          "text": "Inicio-LN3-LN6-LN7-Fin."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Inicio-LN1-LN4-LN7 suma 3+5+5 = 13 días: es una ruta válida, pero no la más larga.",
+        "B": "Inicio-LN2-LN6-LN7 suma 4+2+5 = 11 días; LN6 depende de LN2 y LN3 y su duración es corta, así que la ruta queda con holgura.",
+        "C": "Inicio-LN2-LN5-LN7 acumula 4+5+5 = 14 días, la mayor duración posible, por lo que es la ruta crítica. (En la tabla LN7 aparece como su propio precedente; debe leerse LN4, LN5 y LN6. Ese ajuste no cambia la ruta crítica, porque LN4 termina en el día 8 y LN6 en el día 6, ambos antes que LN5, que termina en el día 9.)",
+        "D": "Inicio-LN3-LN6-LN7 suma 3+2+5 = 10 días; además LN6 depende también de LN2, de modo que LN3 no impone la duración."
+      },
+      "general_feedback": "La ruta crítica es la secuencia de actividades con la mayor duración total: LN2 (4 días) + LN5 (5 días) + LN7 (5 días) = 14 días. Las rutas que pasan por LN1-LN4 (13 días) y las que pasan por LN6 (11 y 10 días) tienen holgura.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "ruta_critica"
+      ],
+      "editor_note": "Nota sobre el cuadernillo original: en la tabla del cuadernillo la fila LN7 figura con el precedente «LN4, LN5 y LN7», que se autorreferencia; se transcribe tal como está impresa. Para resolver se interpreta como «LN4, LN5 y LN6».",
+      "concept_tip": {
+        "title": "Concepto clave: Cálculo de la ruta crítica",
+        "body": "Suma la duración de cada trayectoria completa desde las actividades sin precedente hasta la actividad final: la ruta de mayor duración acumulada es la crítica."
+      }
+    },
+    {
+      "number": 9,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "En el proyecto del Acueducto La Manguera, una actividad del tramo 1 de 30 m requiere un trabajo de 3 días (8 horas por día) y la utilización de los siguientes recursos:\n\n• Un soldador calificado que trabaja a un costo de $10/h, con una dedicación de 100 % a la actividad.\n• El costo de la tubería es de $50/m.\n• Un equipo de soldar cuyo costo total de movilización es de $120 y su alquiler es de $20/hora.\n• El motor del equipo de soldadura consume gasolina a una tasa de 5 galones/hora.\n• El costo de la gasolina es de $10/galón.",
+      "stimulus_type": "caso",
+      "stem": "El costo total, el costo fijo y el costo variable de la actividad, respectivamente, son:",
+      "options": [
+        {
+          "key": "A",
+          "text": "$3.540, $1.620, $1.920"
+        },
+        {
+          "key": "B",
+          "text": "$3.540, $1.500, $2.040"
+        },
+        {
+          "key": "C",
+          "text": "$2.340, $1.620, $720"
+        },
+        {
+          "key": "D",
+          "text": "$2.340, $1.500, $840"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El tiempo efectivo es 3 días × 8 h = 24 h. Total: $1.500 de tubería (30 m × $50/m) + $120 de movilización + $240 del soldador (24 h × $10/h) + $480 de alquiler del equipo (24 h × $20/h) + $1.200 de gasolina (5 gal/h × 24 h × $10/gal) = $3.540. Fijos $1.620 (tubería y movilización, que no dependen de las horas) y variables $1.920 (mano de obra, alquiler por hora y combustible, que crecen con la duración).",
+        "B": "Conserva el total correcto, pero clasifica mal: toma como único costo fijo la tubería ($1.500) y deja la movilización del equipo ($120) entre los variables, cuando ese pago no depende de las horas trabajadas.",
+        "C": "Omite el combustible: sus costos variables son $720 (240 + 480) y el total $2.340, es decir, no incluye los $1.200 de gasolina (120 galones).",
+        "D": "Mezcla las dos clasificaciones: excluye la tubería del total ($2.340) y a la vez la toma como único costo fijo ($1.500), dejando el material fuera del costo de la actividad."
+      },
+      "general_feedback": "Primero se calcula el tiempo efectivo: 3 días × 8 h = 24 h. Los costos que dependen de esas horas (soldador 24 × $10 = $240, alquiler 24 × $20 = $480 y gasolina 5 × 24 × $10 = $1.200) son variables y suman $1.920; los que no dependen de la duración (tubería $1.500 y movilización $120) son fijos y suman $1.620. El costo total es $3.540.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "costos"
+      ]
+    },
+    {
+      "number": 10,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "En la producción de pantallas publicitarias móviles para el mercado nacional, con un diseño de alto brillo y que emitan mensajes llamativos, se implementan sistemas de bajo consumo de energía y que remplacen la tecnología tradicional de iluminación.",
+      "stimulus_type": "caso",
+      "stem": "Para estimar el volumen mensual de producción de pantallas publicitarias móviles, los diseñadores del proyecto deben inicialmente considerar la variación de",
+      "options": [
+        {
+          "key": "A",
+          "text": "los precios de los dispositivos eléctricos y electrónicos."
+        },
+        {
+          "key": "B",
+          "text": "la demanda de productos publicitarios innovadores."
+        },
+        {
+          "key": "C",
+          "text": "el volumen de insumos en la fabricación de pantallas."
+        },
+        {
+          "key": "D",
+          "text": "la oferta de fuentes de energía no convencionales."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Los precios de los dispositivos afectan los costos de producción, no la cantidad que el mercado puede absorber.",
+        "B": "El volumen de producción se dimensiona con el estudio de mercado: la demanda de productos publicitarios innovadores es la que estima cuántas pantallas se pueden vender y, por tanto, cuántas se deben producir mensualmente.",
+        "C": "El volumen de insumos es una consecuencia del plan de producción, no su punto de partida: primero se define cuánto producir y luego se calculan los insumos necesarios.",
+        "D": "La oferta de fuentes de energía no convencionales influye en la solución técnica y en los costos energéticos, pero no determina el volumen que se va a producir."
+      },
+      "general_feedback": "El tamaño de un proyecto (cuánto producir) se define a partir de la demanda estimada en el estudio de mercado; los precios de los insumos, el consumo de materiales y la oferta energética se derivan del estudio técnico y de costos, no al revés.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "estudio_de_mercado"
+      ]
+    },
+    {
+      "number": 11,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "Una empresa quiere realizar un proyecto de readecuación, modernización y puesta en operación de plantas de procesamiento de fruta, las cuales han estado fuera del servicio por varios años, por lo que se analizaron los antecedentes del mercado y de la planta en los últimos 5 años antes del cierre. Su diagnóstico identificó los siguientes aspectos como causas del cierre:\n\n• Variación de precios en el mercado, pérdidas de producto y desestimulo de los productores.\n• Bajos rendimientos y poca utilidad de los cultivos.\n• Falta de asesoría técnica al cultivador y de financiación.\n• Altos costos operativos de conservación, transporte y distribución a los centros de consumo.\n• Dificultades técnicas de procesamiento, de logística en la comercialización y deficiencias en los canales de distribución.\n• Fluctuación en volúmenes de producción, incumplimiento en entregas y aumento en la demanda insatisfecha.",
+      "stimulus_type": "caso",
+      "stem": "Para cumplir el objetivo propuesto y teniendo en cuenta lo anterior, se debe realizar un estudio de mercado. Los aspectos para tener en cuenta en ese estudio son:",
+      "options": [
+        {
+          "key": "A",
+          "text": "La oferta actual y proyectada; la demanda insatisfecha a nivel nacional y regional; la variación de los precios en los últimos 5 años; los canales de distribución y comercialización existentes."
+        },
+        {
+          "key": "B",
+          "text": "La determinación de volúmenes y precios de venta previstos para la operación de la planta; las pérdidas por conservación y transporte; las utilidades de producción y fuentes de financiación."
+        },
+        {
+          "key": "C",
+          "text": "La determinación de la variación de precios de productos en el mercado; los rendimientos de los cultivos y los costos de producción, transporte y distribución a los centros de consumo."
+        },
+        {
+          "key": "D",
+          "text": "La oferta actual y la demanda; la variación actual de los precios; la identificación de los procesos y los recursos para la readecuación y modernización de la planta de procesamiento."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Reúne los componentes propios del estudio de mercado: la oferta actual y proyectada, la demanda insuficientemente atendida (nacional y regional), el comportamiento histórico de los precios y los canales de distribución y comercialización existentes.",
+        "B": "Mezcla estudios: los volúmenes y precios previstos son resultado del mercado, pero las pérdidas por conservación y transporte son aspectos técnicos y las utilidades y fuentes de financiación pertenecen al estudio financiero.",
+        "C": "Combina precios de mercado con rendimientos de los cultivos y costos de producción, que son variables del estudio técnico y del análisis de costos.",
+        "D": "Incluye la identificación de procesos y recursos para la readecuación y modernización de la planta, que es materia del estudio técnico (ingeniería del proyecto), no del estudio de mercado."
+      },
+      "general_feedback": "El estudio de mercado responde qué se puede vender y a qué condiciones: oferta, demanda insatisfecha, precios y canales de comercialización. Lo relativo a procesos, rendimientos, pérdidas, utilidades o financiación corresponde a los estudios técnico y financiero.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "estudio_de_mercado"
+      ]
+    },
+    {
+      "number": 12,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "Una empresa productora de lácteos analiza la rentabilidad de dos de sus productos, mantequilla y queso azul, y reúne la información que se muestra en la tabla.\n\n                                         Mantequilla   Queso azul\nCosto insumos requeridos por tonelada        $500        $6.000\nSe produce en                                1 día       30 días\nGenera ingresos netos mensuales por        $30.000      $21.000\nValor presente neto                        $12.500      $12.000\nPeriodo de repago                          15 días       16 días\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "Con base en el análisis de esta información, el argumento más acertado es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "La mantequilla es más viable financieramente que el queso azul, porque su valor presente neto es mayor."
+        },
+        {
+          "key": "B",
+          "text": "El queso azul es más viable financieramente que la mantequilla, porque su periodo de repago es mayor."
+        },
+        {
+          "key": "C",
+          "text": "La mantequilla es más rentable que el queso azul, porque sus ingresos netos mensuales son mayores."
+        },
+        {
+          "key": "D",
+          "text": "El queso azul es más rentable que la mantequilla, porque el costo de sus insumos por tonelada es mayor."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El VPN es el criterio que compara alternativas en valor presente: el de la mantequilla ($12.500) supera al del queso azul ($12.000), de modo que es la opción más viable financieramente.",
+        "B": "El periodo de repago es un indicador de liquidez y riesgo, no de rentabilidad, y además está usado al revés: cuanto mayor es el periodo, más tarde se recupera la inversión, así que un repago de 16 días frente a 15 no hace más viable al queso azul.",
+        "C": "Compara un solo dato del flujo (los ingresos netos mensuales) sin llevarlo a valor presente ni relacionarlo con los recursos comprometidos; el VPN ya resume el efecto de todos los flujos y ciclos de producción de cada producto, por lo que el argumento es parcial frente al de la opción A.",
+        "D": "Confunde costo con rentabilidad: un mayor costo de insumos por tonelada es una desventaja, no una señal de mayor rentabilidad; además el queso azul tiene menores ingresos y menor VPN."
+      },
+      "general_feedback": "Para comparar la viabilidad financiera de dos productos se usa el VPN, que valora en el mismo momento todos sus flujos: la mantequilla ($12.500) supera al queso azul ($12.000). Los indicadores de liquidez (periodo de repago) y los datos parciales de ingresos o costos no sustituyen ese criterio.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "evaluacion_financiera"
+      ],
+      "original_figure": "figures/fp_12_tabla.png"
+    },
+    {
+      "number": 13,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "Con el propósito de incrementar el nivel de producción en un 20 %, una empresa Colombiana del sector privado efectúa el análisis financiero de cuatro alternativas mutuamente excluyentes, las cuales se presentan en la tabla. El gerente cuenta con autorización de la junta directiva para invertir $7.200 millones en el proyecto y la alternativa seleccionada debe ser la de mayor rentabilidad. La empresa considera que la TMAR (tasa mínima atractiva de retorno) es de 30 % anual.\n\nAlternativa   Inversión inicial (millones de $)   VPN ($)   TIR (%)\n1                        (6.000)                     0         30\n2                        (6.000)                  1.068        40\n3                        (7.200)                     0         30\n4                        (7.200)                  1.009        40\n\nTabla",
+      "stimulus_type": "tabla",
+      "stem": "De acuerdo con el análisis anterior, la alternativa que debe recomendársele a la junta directiva es la",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La alternativa 1 tiene VPN = 0 y TIR = 30 %, igual a la TMAR: no crea ni destruye valor, por lo que no puede ser la más rentable.",
+        "B": "La alternativa 2 tiene la TIR más alta (40 %, por encima de la TMAR de 30 %) y el mayor VPN ($1.068) frente a las demás alternativas; además exige una inversión de $6.000 millones, dentro del máximo autorizado de $7.200 millones.",
+        "C": "La alternativa 3 usa todo el presupuesto disponible ($7.200 millones) pero su VPN es 0 y su TIR iguala la TMAR: invertir todo el dinero no es un criterio de rentabilidad.",
+        "D": "La alternativa 4 también es rentable (VPN $1.009 y TIR 40 %), pero queda dominada por la 2: crea menos valor ($1.009 < $1.068) y requiere mayor inversión ($7.200 millones)."
+      },
+      "general_feedback": "Entre alternativas mutuamente excluyentes se elige la de mayor VPN, verificando que la TIR supere la TMAR: la alternativa 2 maximiza el valor creado ($1.068) con una TIR de 40 % y una inversión menor que el máximo autorizado. El presupuesto disponible es un límite, no una meta de gasto.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tabla",
+        "evaluacion_financiera"
+      ],
+      "original_figure": "figures/fp_13_tabla.png",
+      "concept_tip": {
+        "title": "Concepto clave: VPN, TIR y TMAR en evaluación financiera",
+        "body": "Un proyecto es financieramente viable cuando su TIR supera la TMAR (y su VPN > 0). Entre alternativas mutuamente excluyentes que quepan en el presupuesto, se prioriza la de mayor rentabilidad (mayor VPN/TIR)."
+      }
+    },
+    {
+      "number": 14,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "El equipo de ingenieros del área del diseño y desarrollo de una empresa que fabrica autopartes para vehículos automotores tiene asignado el estudio de prefactibilidad para el “Rediseño de tapas gasolina”. El comité ejecutivo de la empresa les exige que las nuevas tapas de gasolina sean una innovación y, tengan bajo costo, dada las características del producto de la competencia.",
+      "stimulus_type": "caso",
+      "stem": "En el próximo comité ejecutivo los ingenieros expondrán los resultados del estudio técnico, para lo cual deben presentar",
+      "options": [
+        {
+          "key": "A",
+          "text": "los bosquejos de la primera serie de tapas de gasolina con el nuevo diseño."
+        },
+        {
+          "key": "B",
+          "text": "los proveedores de equipo para el ensamble del nuevo diseño de tapa de gasolina."
+        },
+        {
+          "key": "C",
+          "text": "los diseños detallados y manuales de manufactura de las nuevas tapas de gasolina."
+        },
+        {
+          "key": "D",
+          "text": "los pronósticos financieros sobre la venta con el nuevo diseño de tapas de gasolina."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Los bosquejos de la primera serie corresponden al diseño conceptual o a un prototipo preliminar, no al resultado del estudio técnico que debe sustentar la prefactibilidad.",
+        "B": "Los proveedores del equipo de ensamble son solo uno de los componentes del estudio técnico (la selección de procesos y equipos), no el conjunto de sus resultados.",
+        "C": "El estudio técnico debe presentar la definición de ingeniería del producto y de su proceso: los diseños detallados y los manuales de manufactura de las nuevas tapas, que permiten precisar materiales, recursos, costos y la viabilidad de fabricarlas con las condiciones de innovación y bajo costo exigidas.",
+        "D": "Los pronósticos financieros de venta pertenecen al estudio financiero, no al técnico."
+      },
+      "general_feedback": "El estudio técnico responde cómo se hace el producto (diseño, materiales, proceso, equipos y manuales de manufactura); el estudio de mercado responde cuánto se puede vender y el financiero cuánto cuesta y cuánto retorna. En un comité de prefactibilidad lo que se expone del estudio técnico es la definición de ingeniería del producto y del proceso.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "estudio_tecnico"
+      ]
+    },
+    {
+      "number": 15,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "La compañía para la cual usted trabaja le encomienda desarrollar el cronograma del nuevo proyecto de expansión de la red de telecomunicaciones del departamento de La Guajira. De acuerdo con los objetivos por cumplir se definen las actividades que se muestran en la tabla.",
+      "stimulus_type": "grafico",
+      "stem": "La ruta crítica para el proyecto de expansión de la red de telecomunicaciones es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inicio, A1, A4, A7, Fin."
+        },
+        {
+          "key": "B",
+          "text": "Inicio, A1, A4, A6, A7, Fin."
+        },
+        {
+          "key": "C",
+          "text": "Inicio, A2, A5, A7, Fin."
+        },
+        {
+          "key": "D",
+          "text": "Inicio, A3, A6, A7, Fin."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Inicio-A1-A4-A7 acumula 3+4+5 = 12 semanas; es una ruta posible, pero no la más larga.",
+        "B": "Inicio-A1-A4-A6-A7 acumula 3+4+2+5 = 14 semanas, la mayor duración posible: A6 depende de A3 y A4, y A7 depende de A4, A6 y A5, de modo que la ruta que pasa por A1, A4 y A6 es la crítica.",
+        "C": "Inicio-A2-A5-A7 suma 3+5+5 = 13 semanas: queda a una semana de la ruta crítica.",
+        "D": "Inicio-A3-A6-A7 suma 4+2+5 = 11 semanas; A6 espera además a A4 (que termina en la semana 7), así que esta ruta tiene holgura."
+      },
+      "general_feedback": "La ruta crítica es la secuencia de actividades cuya duración total es la mayor: A1 (3) + A4 (4) + A6 (2) + A7 (5) = 14 semanas. Las rutas A2-A5-A7 (13), A1-A4-A7 (12) y A3-A6-A7 (11) terminan antes.",
+      "figure": "figures/formulacion_proyectos_q15.png",
+      "figure_page": 11,
+      "figure_bbox": [
+        110,
+        352,
+        508,
+        495
+      ],
+      "tags": [
+        "grafica",
+        "ruta_critica"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Ruta crítica y holgura cero",
+        "body": "Las actividades de la ruta crítica tienen holgura cero: cualquier retraso en alguna de ellas atrasa la fecha final de todo el proyecto."
+      }
+    },
+    {
+      "number": 16,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "Un grupo de profesionales y expertos en tecnología proyecta diseñar un nuevo producto que facilite la transferencia de archivos entre dispositivos móviles. Como una parte de su desarrollo, se deberá ejecutar la formulación y evaluación que garantice la viabilidad de su objetivo.",
+      "stimulus_type": "caso",
+      "stem": "En consecuencia, el equipo decidió iniciar con la elaboración de un estudio técnico, para lo cual las principales actividades por desarrollar deben ser:",
+      "options": [
+        {
+          "key": "A",
+          "text": "elaborar los diseños básicos del dispositivo y definir las alternativas en materiales y tipos de tecnologías para su elaboración y optimización de recursos."
+        },
+        {
+          "key": "B",
+          "text": "determinar las tendencias de demanda de las tecnologías, materiales y diseños propuestos para el dispositivo de transferencia de archivos."
+        },
+        {
+          "key": "C",
+          "text": "estimar las inversiones y los costos correspondientes al diseño tecnológico, materiales y elaboración del dispositivo de transferencia."
+        },
+        {
+          "key": "D",
+          "text": "determinar la oferta real y proyectada de las tecnologías, materiales y diseños propuestos en el diseño conceptual del dispositivo."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El estudio técnico parte de la definición de la ingeniería del producto: elaborar los diseños básicos del dispositivo y definir las alternativas de materiales y de tipos de tecnología, de modo que se seleccione la que optimice los recursos.",
+        "B": "Determinar tendencias de demanda es una tarea del estudio de mercado, no del estudio técnico.",
+        "C": "Estimar inversiones y costos corresponde a la evaluación financiera (o económica); el estudio técnico la alimenta con especificaciones y consumos, pero no es su actividad central.",
+        "D": "Determinar la oferta real y proyectada de tecnologías y materiales es también materia del estudio de mercado."
+      },
+      "general_feedback": "Antes de cotizar o de evaluar la rentabilidad hay que definir técnicamente el producto y su proceso: diseños básicos y alternativas de materiales y tecnología. La demanda y la oferta pertenecen al estudio de mercado, y las inversiones y costos, a la evaluación financiera.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "estudio_tecnico"
+      ]
+    },
+    {
+      "number": 17,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "Una empresa realizará la instalación de un gasoducto de 20 km cuyo presupuesto asignado es de $1.000 millones. La empresa determinó que con cuatro cuadrillas cuyo horario normal es 8 horas diarias, puede construir el proyecto en 5 meses, considerando que todas las cuadrillas trabajan con la misma eficiencia. A cada cuadrilla se le paga de acuerdo con la longitud de gasoducto que entregue.\n\nDespués de preparar el plan de trabajo con las condiciones anteriores, la empresa recibió una solicitud indicando que el proyecto se debe construir en 4 meses, lo cual representa una reducción del 20 % en tiempo respecto al plan inicial.",
+      "stimulus_type": "caso",
+      "stem": "La mejor opción que la empresa puede adoptar para cumplir este requerimiento es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Solicitar un incremento del 20 % en el valor del presupuesto para compensar el cambio en tiempo."
+        },
+        {
+          "key": "B",
+          "text": "Asignar una cuadrilla adicional para un total de 5 cuadrillas, con el fin de aumentar el rendimiento diario."
+        },
+        {
+          "key": "C",
+          "text": "Incrementar el horario de trabajo de las 4 cuadrillas en 25 % lo cual aumentara, por cuadrilla, el costo por hora adicional en 40 %."
+        },
+        {
+          "key": "D",
+          "text": "Remplazar las 4 cuadrillas previstas inicialmente por 4 cuadrillas más experimentadas con un rendimiento 20 % mayor y un costo 20 % más alto."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Pedir un aumento del 20 % del presupuesto no aumenta la capacidad de trabajo: con las mismas cuatro cuadrillas el plazo seguiría siendo de 5 meses, y el presupuesto asignado es de $1.000 millones.",
+        "B": "Pasar de 5 a 4 meses exige elevar el ritmo de obra en 5/4 = 1,25, es decir, 25 % más de metros por mes. Con una cuadrilla adicional (5 en total, 25 % más de rendimiento) y la misma eficiencia se alcanza exactamente ese ritmo, y el costo no se altera porque cada cuadrilla se paga según la longitud de gasoducto entregada.",
+        "C": "Aumentar el horario 25 % también daría el rendimiento necesario, pero las horas adicionales cuestan 40 % más por hora: el costo por metro aumenta y el proyecto se saldría del presupuesto. Es una opción más costosa que la B.",
+        "D": "Cuadrillas con 20 % más de rendimiento solo cubren 1,20 del ritmo requerido (1,25) y además cuestan 20 % más: ni se alcanzaría el plazo ni se mantendría el costo."
+      },
+      "general_feedback": "El requerimiento es reducir el plazo de 5 a 4 meses, lo que equivale a producir 25 % más por mes (5/4). La opción que logra ese aumento sin encarecer el costo unitario es añadir una cuadrilla, porque el pago se hace por longitud entregada; las demás no alcanzan el rendimiento o elevan el costo por metro.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "programacion"
+      ]
+    },
+    {
+      "number": 18,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "Una organización regional abre un concurso, en el que se definen varias categorías, con el objetivo de premiar proyectos innovadores que incidan positivamente en la sostenibilidad de país. Un grupo de ingenieros quiere participar y para ello propone la fabricación y comercialización de productos de limpieza biodegradables para la industria.",
+      "stimulus_type": "caso",
+      "stem": "La participación en este concurso exige inscribirse en la categoría de proyectos",
+      "options": [
+        {
+          "key": "A",
+          "text": "de interés social."
+        },
+        {
+          "key": "B",
+          "text": "económicos."
+        },
+        {
+          "key": "C",
+          "text": "productivos."
+        },
+        {
+          "key": "D",
+          "text": "de servicios."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Los proyectos de interés social buscan el bienestar de una comunidad y se evalúan por su impacto social, no por la venta de un producto; aquí hay fabricación y comercialización con fines de mercado.",
+        "B": "La categoría 'económicos' se refiere a proyectos evaluados por su efecto en la economía o en la competitividad del país; la pregunta clasifica el proyecto por la naturaleza del bien o servicio que genera.",
+        "C": "El proyecto transforma insumos en un bien (productos de limpieza biodegradables) que se fabrica y se comercializa: es un proyecto productivo.",
+        "D": "Sería un proyecto de servicios si el entregable fuera un servicio intangible (asesoría, transporte, mantenimiento) y no un producto fabricado."
+      },
+      "general_feedback": "La categoría se establece por la naturaleza del entregable: fabricar y vender un bien corresponde a un proyecto productivo (de servicios si el entregable fuera intangible y de interés social si el objetivo fuera el bienestar de una comunidad, sin ánimo de mercado).",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "clasificacion_de_proyectos"
+      ]
+    },
+    {
+      "number": 19,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "En un proyecto de construcción, una tarea cuya duración se estima en 5 semanas requiere para su realización:\n\n• La compra inicial de equipos por valor de $5 millones.\n• Alquiler de otros equipos a razón de $1 millón por mes. El periodo mínimo de alquiler es un mes.\n• Mano de obra de un equipo de trabajo a razón de $400.000 por día.\n\nSi una semana consta de 5 días hábiles y un mes consta de 4 semanas, el costo de ejecución de esta tarea en 5 semanas es de $17 millones.\n\nAl efectuar un levantamiento detallado de las condiciones del proyecto, se identifica que la tarea no se puede cumplir en 5 semanas y que para completarla realmente se requieren 7 semanas.",
+      "stimulus_type": "caso",
+      "stem": "En estas condiciones, el costo de la actividad será",
+      "options": [
+        {
+          "key": "A",
+          "text": "$22 millones, debido al incremento en los costos de mano de obra y compra de equipos."
+        },
+        {
+          "key": "B",
+          "text": "$21 millones, debido a mayores costos de alquiler de equipos y mano de obra."
+        },
+        {
+          "key": "C",
+          "text": "$21 millones, debido al incremento en los costos de mano de obra."
+        },
+        {
+          "key": "D",
+          "text": "$22 millones, debido al incremento en todos los costos variables."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "$22 millones es incorrecto: la compra de equipos ($5 millones) es un costo fijo que no cambia con la duración de la tarea, así que el mayor costo no proviene de la compra.",
+        "B": "El total coincide, pero la explicación no: el alquiler cuesta $2 millones tanto en el plan de 5 semanas (1,25 meses) como en el de 7 semanas (1,75 meses), porque en ambos casos se pagan dos meses de alquiler y el rubro no aumenta.",
+        "C": "Con 7 semanas: compra de equipos $5 millones + alquiler $2 millones (7 semanas = 1,75 meses, que siguen siendo 2 meses de alquiler) + mano de obra 35 días × $0,4 millones = $14 millones; total $21 millones. El incremento de $4 millones corresponde solo a la mano de obra (de $10 a $14 millones).",
+        "D": "$22 millones no corresponde: la compra de equipos no es un costo variable y el alquiler tampoco cambia con las dos semanas adicionales."
+      },
+      "general_feedback": "Hay que recalcular cada costo con las 7 semanas: la compra de equipos sigue en $5 millones, el alquiler sigue en $2 millones (1,75 meses se pagan como 2) y la mano de obra pasa de 25 a 35 días, es decir, de $10 a $14 millones. El total sube de $17 a $21 millones y el aumento se debe únicamente a la mano de obra.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "costos"
+      ]
+    },
+    {
+      "number": 20,
+      "competency": "Formula y evalúa el proyecto, apoyándose en un marco metodológico pertinente, a partir de las consideraciones del entorno y del análisis de alternativas.",
+      "difficulty": null,
+      "stimulus": "Para un proyecto de remodelación de una vivienda se elabora el siguiente diagrama con sus actividades, interdependencias y duraciones en días, de forma que las actividades que corresponden a la ruta crítica son A, D, E y F.\n\nDiagrama",
+      "stimulus_type": "grafico",
+      "stem": "Los ingenieros que tienen a cargo el proyecto evalúan la posibilidad de modificar la duración de algunas actividades, con el fin de ajustarse a algunas condiciones del proyecto. Ante estas modificaciones, es correcto afirmar que",
+      "options": [
+        {
+          "key": "A",
+          "text": "la duración del proyecto se mantendrá igual y las actividades críticas serán A, D, E y F, si B se hace en 4 días."
+        },
+        {
+          "key": "B",
+          "text": "la duración del proyecto se incrementará en 8 días y las actividades críticas serán A, C y F, si C se hace en 15 días."
+        },
+        {
+          "key": "C",
+          "text": "la duración del proyecto se reducirá en 1 día y las actividades críticas serán B, D, E y F, si A se hace en 1 día."
+        },
+        {
+          "key": "D",
+          "text": "la duración del proyecto se reducirá en 6 días y las actividades críticas serán A, C y F, si D se hace en 2 días."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Si B pasa a 4 días, la ruta Inicio-B-D-E-F suma 4+8+6+9 = 27 días, más que los 26 de la ruta A-D-E-F: la duración aumenta en 1 día y B pasa a ser crítica, así que las dos afirmaciones de la opción son falsas.",
+        "B": "Si C pasa a 15 días, la ruta A-C-F suma 3+15+9 = 27 días y sí se convierte en crítica (la segunda parte es correcta), pero el proyecto solo aumenta 1 día (de 26 a 27): los 8 días son el aumento de la actividad C, no del proyecto.",
+        "C": "Si A se reduce a 1 día, la ruta A-D-E-F queda en 1+8+6+9 = 24 días, mientras que B-D-E-F sigue en 2+8+6+9 = 25 días: la nueva ruta crítica es B, D, E, F y la duración del proyecto baja de 26 a 25 días, es decir, 1 día menos.",
+        "D": "Si D pasa a 2 días, la mayor ruta es A-D-E-F = 3+2+6+9 = 20 días (la reducción de 6 días sí es correcta), pero la ruta crítica sigue siendo A, D, E, F: A-C-F solo llega a 3+7+9 = 19 días."
+      },
+      "general_feedback": "Al modificar la duración de una actividad hay que recalcular todas las rutas, porque la duración del proyecto es la de la ruta más larga. Reduciendo A a 1 día, la ruta B-D-E-F (25) supera a A-D-E-F (24), el proyecto baja 1 día y las actividades críticas pasan a ser B, D, E y F.",
+      "figure": "figures/formulacion_proyectos_q20.png",
+      "figure_page": 13,
+      "figure_bbox": [
+        115,
+        450,
+        508,
+        555
+      ],
+      "tags": [
+        "grafica",
+        "ruta_critica"
+      ]
+    },
+    {
+      "number": 21,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "Un diagnóstico efectuado a una plantación de hortalizas evidenció, altos periódos entre la siembra y cosecha que no permiten atender la demanda del mercado, las altas pérdidas de hortalizas debido a la variación de temperatura y altos consumos de energía.",
+      "stimulus_type": "caso",
+      "stem": "Ante esta situación, se deben mejorar los resultados en la producción e invertir en",
+      "options": [
+        {
+          "key": "A",
+          "text": "la construcción de un invernadero automatizado de hortalizas."
+        },
+        {
+          "key": "B",
+          "text": "un estudio técnico para optimizar la producción de hortalizas."
+        },
+        {
+          "key": "C",
+          "text": "la construcción de una bodega climatizada para el almacenar hortalizas."
+        },
+        {
+          "key": "D",
+          "text": "un estudio financiero para evaluar los costos por consumo de energía."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El invernadero automatizado atendería la variación de temperatura y podría acortar el ciclo, pero el diagnóstico plantea tres problemas (ciclos largos, pérdidas por temperatura y alto consumo de energía) y la inversión debe decidirse después del estudio que valore y dimensione las alternativas.",
+        "B": "El diagnóstico muestra varios problemas técnicos simultáneos, de modo que lo procedente es un estudio técnico que analice y cuantifique las alternativas (variedades y técnicas de cultivo, manejo poscosecha, eficiencia energética) antes de comprometer recursos en obras.",
+        "C": "La bodega climatizada atiende solo las pérdidas por temperatura durante el almacenamiento y deja sin resolver los tiempos entre siembra y cosecha y el consumo de energía; además presupone la solución.",
+        "D": "El estudio financiero del consumo de energía mide un aspecto del problema, pero no mejora la producción: no aborda los ciclos ni las pérdidas."
+      },
+      "general_feedback": "Cuando el diagnóstico identifica varios problemas técnicos a la vez, el paso correcto en la formulación es el estudio técnico que integre y dimensione las alternativas de solución (cultivo, poscosecha y energía) con sus costos, antes de invertir en obras específicas.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "estudio_tecnico"
+      ]
+    },
+    {
+      "number": 22,
+      "competency": "Reconoce e identifica condiciones políticas, legislativas, socioeconómicas, técnicas y ambientales del entorno, relevantes para la caracterización y formulación de proyectos.",
+      "difficulty": null,
+      "stimulus": "Un proyecto de desarrollo local que incrementará la producción de alimentos permitirá, además de mejorar la infraestructura de la región, la electrificación de áreas agrícolas y la introducción de nuevas tecnologías.",
+      "stimulus_type": "caso",
+      "stem": "Teniendo en cuenta el efecto del proyecto en el contexto de las comunidades campesinas de la región, en su formulación será necesario",
+      "options": [
+        {
+          "key": "A",
+          "text": "aislar el proyecto alimentario del contexto actual, dado que se están consdirerando variables que son independientes del proyecto."
+        },
+        {
+          "key": "B",
+          "text": "velar para que el proyecto se ejecute como un proceso autosuficiente y aislado a los variables cambiantes en el que se desarrolla."
+        },
+        {
+          "key": "C",
+          "text": "considerar en el proyecto las variables económicos, sociales, culturales y otras que puedan incidir en el desarrollo del proyecto alimentario."
+        },
+        {
+          "key": "D",
+          "text": "proponer un proyecto abierto y dinámico respecto a las comunidades campesinas y sectores económicos relacionados con el proyecto."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Aislar el proyecto del contexto es un error de formulación: todo proyecto es un sistema abierto que intercambia con su entorno y su viabilidad depende de variables externas.",
+        "B": "Suponer que el proyecto puede ejecutarse como un proceso autosuficiente y aislado de variables cambiantes desconoce el entorno y a los actores que lo afectan; es lo contrario de lo que exige la formulación.",
+        "C": "En la formulación hay que identificar e incorporar las variables económicas, sociales, culturales y de otro tipo del contexto que pueden incidir en el proyecto alimentario (y en las que el proyecto influye), incluyendo a las comunidades campesinas como partes interesadas.",
+        "D": "Declara una actitud (un proyecto 'abierto y dinámico') pero no precisa qué debe hacerse en la formulación: no indica qué variables del entorno ni qué actores deben incorporarse, a diferencia de la opción C."
+      },
+      "general_feedback": "El proyecto se formula en función de su contexto: hay que reconocer las variables económicas, sociales, culturales y ambientales del entorno y a las comunidades campesinas como partes interesadas, e incorporarlas al análisis, en lugar de suponer que el proyecto está aislado.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "caso",
+        "contexto_del_proyecto"
+      ]
+    }
+  ]
+}

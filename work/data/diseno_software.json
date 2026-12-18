@@ -1,0 +1,1040 @@
+{
+  "module_id": "diseno_software",
+  "module_name": "Diseño de software",
+  "source_pdf": "14_02_diseno_software_Cuadernillo_de_preguntas_diseno_de_software_saber_pro_2018.pdf",
+  "year": 2018,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "Uno de los aspectos generales organizacionales es trabajar según el esquema de gestión de calidad organizacional utilizando metodologías y procedimientos estándares para el control de la calidad del software.\n\nTomando en cuenta las consideraciones anteriores, la actividad que permite un mayor control de la calidad del software en el ciclo de vida es",
+      "options": [
+        {
+          "key": "A",
+          "text": "codificación por pares."
+        },
+        {
+          "key": "B",
+          "text": "plan de pruebas."
+        },
+        {
+          "key": "C",
+          "text": "diseño detallado."
+        },
+        {
+          "key": "D",
+          "text": "análisis de pruebas."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La codificación por pares es una técnica de revisión entre desarrolladores que previene defectos durante la fase de codificación; mejora la calidad del código, pero se limita a esa fase y no establece criterios de verificación ni trazabilidad para todo el ciclo de vida.",
+        "B": "El plan de pruebas es el producto del aseguramiento de la calidad que define alcance, niveles y tipos de prueba, recursos, cronograma, criterios de entrada y salida y criterios de aceptación; al planificar la verificación desde las primeras fases permite controlar la calidad de cada producto de trabajo y detectar desviaciones antes de la entrega.",
+        "C": "El diseño detallado es una actividad de la fase de diseño que especifica módulos, interfaces y algoritmos; es un producto que debe verificarse, no el mecanismo que articula el control de calidad del ciclo de vida.",
+        "D": "Analizar los resultados de las pruebas es una actividad reactiva y puntual de la ejecución; sin un plan de pruebas no hay criterios de cobertura, ni priorización por riesgo, ni trazabilidad con los requisitos, por lo que no otorga el mayor control sobre el ciclo de vida."
+      },
+      "general_feedback": "La actividad que da mayor control de calidad en el ciclo de vida es la planificación de las pruebas: el plan define qué se verifica en cada fase, cómo, con qué criterios y con qué trazabilidad hacia los requisitos. Codificar por pares, diseñar en detalle o analizar resultados son actividades parciales y no sustituyen esa planificación.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 2,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "Teniendo en cuenta las necesidades de la empresa, relacionadas con la implementación del sistema de información en un menor tiempo posible, TENSOFT utiliza el mantenimiento evolutivo en una de sus fases del ciclo de vida; de esta manera se evitarán pérdidas de tiempo, atraso en las operaciones y costos tecnológicos altos, entre otros. Esta decisión permite",
+      "options": [
+        {
+          "key": "A",
+          "text": "eliminar problemas surgidos durante la fase de operación del sistema que no se hayan detectado anteriormente."
+        },
+        {
+          "key": "B",
+          "text": "gestionar el proceso y su desarrollo basado en revisiones de los documentos generados en la funcionalidad del sistema."
+        },
+        {
+          "key": "C",
+          "text": "mejorar la funcionalidad del sistema con relación con su ejecución, optimización, uso y tiempos de respuesta."
+        },
+        {
+          "key": "D",
+          "text": "modificar y ampliar o sustituir la funcionalidad del sistema para adaptarla a las nuevas necesidades de las interfaces, del hardware, del software y del usuario."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Describe el mantenimiento correctivo: corrige defectos que aparecen durante la operación y que no fueron detectados antes; no amplía ni sustituye funcionalidad.",
+        "B": "Describe actividades de verificación y gestión documental (revisiones de los documentos generados), propias del aseguramiento de la calidad y de la gestión de la configuración, no un tipo de mantenimiento.",
+        "C": "Describe el mantenimiento perfectivo: optimiza el comportamiento de lo ya construido (ejecución, uso, tiempos de respuesta) sin agregar ni reemplazar funcionalidad; el mantenimiento evolutivo sí modifica el alcance funcional.",
+        "D": "El mantenimiento evolutivo modifica, amplía o sustituye funcionalidad para responder a necesidades nuevas del usuario y del entorno (interfaces, hardware, software); es el que permite que el sistema acompañe el crecimiento de la empresa sin rehacerlo por completo."
+      },
+      "general_feedback": "El criterio es el efecto sobre la funcionalidad: el mantenimiento evolutivo agrega, modifica o reemplaza capacidades para atender necesidades nuevas; el correctivo repara fallas, el perfectivo optimiza lo existente y el adaptativo ajusta el sistema a cambios del entorno.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 3,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "De acuerdo con los aspectos generales de la empresa, la propuesta económica se replanteó para tener en cuenta la incorporación del sistema actual con el nuevo. Por esta razón, el principal elemento para establecer los conceptos de gestión de la configuración del software es",
+      "options": [
+        {
+          "key": "A",
+          "text": "la información de línea base."
+        },
+        {
+          "key": "B",
+          "text": "el control de cambios."
+        },
+        {
+          "key": "C",
+          "text": "la capacidad de desempeño."
+        },
+        {
+          "key": "D",
+          "text": "la factibilidad operacional."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La línea base es el conjunto de ítems de configuración (código, modelos, manuales, scripts de base de datos y sus versiones) revisado y aprobado formalmente, que sirve de referencia única; para incorporar el sistema actual al nuevo hay que identificar y establecer primero esa línea base, pues solo sobre ella se pueden aplicar el control de cambios y las auditorías.",
+        "B": "El control de cambios es un proceso esencial de la gestión de la configuración, pero opera sobre los ítems ya identificados y aprobados: sin línea base no hay referencia que controlar, de modo que es consecuencia de ella y no el elemento que establece los conceptos.",
+        "C": "La capacidad de desempeño es un criterio de factibilidad técnica (rendimiento, tiempos de respuesta) y no un concepto de la gestión de la configuración del software.",
+        "D": "La factibilidad operacional evalúa si la solución se ajusta y es utilizable en la organización; pertenece al estudio de factibilidad, no a la gestión de la configuración."
+      },
+      "general_feedback": "La gestión de la configuración se articula alrededor de la línea base: primero se identifican y aprueban los ítems de configuración (incluido el sistema actual que se va a integrar) y sobre esa referencia se aplican el control de cambios, la contabilidad de estado y las auditorías.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 4,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "Para la construcción del sistema de información, TENSOFT propone trabajar un modelo de ciclo de vida de software que permita evaluar cada una de sus fases y cambios de requerimientos. De acuerdo con lo anterior, la metodología de desarrollo por utilizar y su respectiva secuencia de actividades son:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cascada; análisis de requerimientos, diseño, codificación, pruebas, mantenimiento."
+        },
+        {
+          "key": "B",
+          "text": "Prototipos; plan rápido, modelo diseño rápido, construcción del prototipo, comunicación, desarrollo, entrega y retroalimentación."
+        },
+        {
+          "key": "C",
+          "text": "Espiral; comunicación con el cliente, planificación, análisis de riesgos, ingeniería, evaluación del cliente, construcción y adaptación."
+        },
+        {
+          "key": "D",
+          "text": "Incremental; combinación de elementos repetitivamente, secuencias lineales, construcción de prototipos, entregas incrementales al cliente."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La cascada exige requisitos completos y congelados al inicio y avanza en forma lineal; no admite cambios de requerimientos ni evaluación iterativa de las fases, por lo que no cumple la condición del caso.",
+        "B": "Los prototipos sirven para aclarar requisitos con el usuario, pero la secuencia enunciada está desordenada (la comunicación con el cliente precede al plan rápido) y el modelo no incorpora análisis de riesgos ni evaluación formal de cada fase.",
+        "C": "El modelo espiral repite en cada vuelta comunicación con el cliente, planificación, análisis de riesgos, ingeniería, construcción y adaptación y evaluación del cliente; el análisis de riesgos de cada ciclo permite evaluar las fases y decidir cómo absorber los cambios de requerimientos.",
+        "D": "El incremental aplica secuencias lineales repetidas y entrega incrementos al cliente, pero no incluye análisis de riesgos ni evaluación explícita de cada fase; los cambios se postergan al siguiente incremento en lugar de evaluarse en cada ciclo."
+      },
+      "general_feedback": "El caso exige un modelo que evalúe cada fase y admita cambios de requerimientos: eso corresponde al espiral, cuyo análisis de riesgos en cada iteración permite revisar lo construido y replanificar. La cascada congela requisitos, el prototipo aclara requisitos y el incremental entrega por partes sin gestionar el riesgo en cada ciclo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [],
+      "concept_tip": {
+        "title": "Concepto clave: Ciclo de vida iterativo e incremental vs. cascada",
+        "body": "El modelo en cascada exige requisitos cerrados desde el inicio; cuando hay incertidumbre o entregas tempranas al cliente, convienen modelos iterativos o ágiles."
+      }
+    },
+    {
+      "number": 5,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "Como una parte de la estrategia de aseguramiento de calidad durante el proceso de construcción de sistemas de información, se debe elaborar y aplicar un plan de pruebas que permita verificar detalles procedimentales de estos.\n\nEl método de pruebas más adecuado es el de",
+      "options": [
+        {
+          "key": "A",
+          "text": "caja negra."
+        },
+        {
+          "key": "B",
+          "text": "caja blanca."
+        },
+        {
+          "key": "C",
+          "text": "flujo de datos."
+        },
+        {
+          "key": "D",
+          "text": "flujo de control."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La caja negra verifica el comportamiento externo contra la especificación (entradas y salidas) sin examinar la lógica interna; por eso no sirve para revisar detalles procedimentales.",
+        "B": "La caja blanca o prueba estructural examina la lógica interna del programa (sentencias, decisiones, bucles, caminos y flujo de control y de datos) y permite verificar detalles procedimentales y medir la cobertura alcanzada.",
+        "C": "La prueba de flujo de datos es una técnica de caja blanca que analiza definiciones y usos de las variables; es un criterio de cobertura particular dentro del método estructural, no el método general que se elige en el plan de pruebas.",
+        "D": "La prueba de flujo de control también es una técnica estructural (cobertura de sentencias, decisiones y caminos); igual que la anterior, es una técnica específica de la caja blanca y no el método global del plan."
+      },
+      "general_feedback": "Para verificar detalles procedimentales (la lógica interna) el método indicado es la caja blanca; las pruebas de flujo de datos y de flujo de control son técnicas específicas de ese método, mientras que la caja negra solo comprueba el comportamiento observable frente a la especificación.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 6,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "TENSOFT deberá diseñar la arquitectura del sistema de información de acuerdo con los requerimientos planteado por TPMENS. En este caso, la arquitectura más adecuada es la de",
+      "options": [
+        {
+          "key": "A",
+          "text": "repositorio."
+        },
+        {
+          "key": "B",
+          "text": "eventos."
+        },
+        {
+          "key": "C",
+          "text": "aspectos."
+        },
+        {
+          "key": "D",
+          "text": "multiniveles."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El estilo repositorio (centrado en datos) integra componentes a través de un almacén compartido que actúa como mecanismo de coordinación; favorece la integración por datos, pero por sí solo no garantiza la escalabilidad ni el control transaccional que exige el caso.",
+        "B": "El estilo dirigido por eventos desacopla a los componentes mediante publicación y suscripción de eventos; la comunicación es asíncrona, lo que dificulta la consistencia y la transaccionalidad de la información centralizada.",
+        "C": "La orientación a aspectos es un paradigma para separar intereses transversales (seguridad, auditoría, registro), no un estilo arquitectónico que resuelva la integración con bases de datos centralizadas ni la escalabilidad.",
+        "D": "La arquitectura multinivel (de n capas) separa presentación, lógica de negocio y datos; permite escalar cada nivel de forma independiente (servidores de aplicación, balanceo) y concentrar la transaccionalidad y la integridad en el nivel de datos, lo que satisface la integración con las bases de datos centralizadas y con los sistemas existentes."
+      },
+      "general_feedback": "Los requisitos determinantes son la integración mediante bases de datos centralizadas, la escalabilidad y la transaccionalidad: una arquitectura multinivel distribuye la solución en capas que se pueden escalar y mantiene el control transaccional en el nivel de datos, a diferencia de los estilos de repositorio, eventos o aspectos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 7,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "Para posibilitar la integración de los componentes del nuevo sistema de la empresa, junto a los aplicativos existentes, de manera que no afecte el traspaso de información entre los clientes, se utilizan mecanismos de coordinación para la transferencia de dicha información.\nLa arquitectura que debe utilizarse es",
+      "options": [
+        {
+          "key": "A",
+          "text": "por capas."
+        },
+        {
+          "key": "B",
+          "text": "centrada en datos."
+        },
+        {
+          "key": "C",
+          "text": "orientada por eventos."
+        },
+        {
+          "key": "D",
+          "text": "orientada por objetos."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La arquitectura por capas organiza el sistema en niveles jerárquicos con responsabilidades definidas; mejora la mantenibilidad y la sustitución de componentes, pero no es el mecanismo de coordinación para el traspaso de información entre aplicativos clientes.",
+        "B": "En la arquitectura centrada en datos (repositorio) todos los componentes acceden a un almacén común que actúa como mecanismo de coordinación: los clientes no se comunican directamente entre sí, sino a través de los datos compartidos, lo que permite integrar el nuevo sistema con los aplicativos existentes sin afectar el traspaso de información.",
+        "C": "La arquitectura orientada por eventos coordina mediante la emisión y el consumo de eventos; el intercambio es indirecto y asíncrono y dificulta garantizar la consistencia de la información compartida.",
+        "D": "La arquitectura orientada por objetos organiza el sistema en objetos que encapsulan estado y comportamiento y colaboran por mensajes; los datos quedan encapsulados en cada objeto, lo contrario de un repositorio común de intercambio."
+      },
+      "general_feedback": "Cuando el requisito es integrar aplicativos mediante el intercambio de información y la coordinación se logra por los datos compartidos, el estilo adecuado es la arquitectura centrada en datos (repositorio). Las arquitecturas por capas, por eventos y por objetos coordinan por llamadas, eventos o mensajes, no por un almacén común.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 8,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "TPMENS, una empresa estadounidense con filiales en Europa y Asia, se especializa en la producción y el suministro de partes electrónicas a la industria automotriz, aeronáutica y componentes de sonido. La dirección de la compañía, con miras a tener una mayor cobertura a nivel global y advertidas por el incremento en la demanda de productos y servicios, ve la necesidad de contratar a la empresa TENSOFT para el desarrollo e implementación de una solución informática que permita lograr ese objetivo. Después de un diagnóstico inicial, los analistas de TENSOFT encontraron que:\n\n• Se cuenta con algunas funciones automatizadas relacionadas con las áreas de producción, mercadeo y finanzas de la compañía. Sin embargo, estas funciones no están integradas entre sí, lo que dificulta la consolidación de la información. Esto implica pérdida de tiempo en la toma de decisiones.\n• No hay un sistema integrado que proporcione en línea la información de producción, inventarios y estados financieros.\n• El manejo y la elaboración de informes y reportes financieros son básicos y planos.\n• No existen reportes gráficos unificados ni consolidados.\n• No hay buen manejo en el flujo de información ni control documental.\n• No se cuenta con aplicativos de gestión sobre la relación con los consumidores.\n\nEl nuevo sistema de información deberá contemplar:\n\n• La integración con los sistemas existentes actualmente por medio de bases de datos centralizadas.\n• Escalabilidad y transaccionalidad.\n\nPor otro lado, se debe tener en cuenta que en las fases de diseño e implementación del nuevo sistema de información, se podrán modificar los requerimientos y especificaciones de este. Además, al considerar el tiempo como un recurso primario que debe optimizarse, se deberá hacer uso de metodologías y procedimientos estándares para el análisis, diseño, programación y prueba.",
+      "stimulus_type": "caso",
+      "stem": "El desarrollo del sistema de información implica que la empresa Tensoft realice una serie de etapas establecidas como el ciclo de vida, una de ellas es el estudio de factibilidad que identifica las necesidades por satisfacer con la aplicación computacional. Teniendo en cuenta lo anterior, en el desarrollo de este sistema, el aspecto principal para el desarrollo del proyecto es",
+      "options": [
+        {
+          "key": "A",
+          "text": "técnico."
+        },
+        {
+          "key": "B",
+          "text": "económico."
+        },
+        {
+          "key": "C",
+          "text": "operacional."
+        },
+        {
+          "key": "D",
+          "text": "administrativo."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La factibilidad técnica determina si las necesidades detectadas se pueden satisfacer con la tecnología, la plataforma y el personal disponibles; es el aspecto que orienta el desarrollo del proyecto, pues define cómo se construirá la aplicación que responde a esas necesidades.",
+        "B": "La factibilidad económica evalúa costos, beneficios y retorno de la inversión (análisis costo-beneficio): responde a si conviene económicamente el proyecto, no a las necesidades funcionales que la aplicación debe cubrir.",
+        "C": "La factibilidad operacional evalúa si la solución se ajusta a la operación de la organización y si los usuarios la adoptarán; se apoya en el análisis de necesidades, pero no determina qué se debe construir.",
+        "D": "La factibilidad administrativa se refiere a la estructura organizativa, a la disponibilidad y capacidad del equipo y a los aspectos legales o de gestión; no es el aspecto que traduce las necesidades en una solución computacional."
+      },
+      "general_feedback": "El estudio de factibilidad analiza si el proyecto es viable en lo técnico, económico y operacional; el aspecto principal para el desarrollo es el técnico, porque verifica que las necesidades identificadas puedan satisfacerse con la tecnología y los recursos disponibles. Los demás aspectos condicionan la decisión, pero no definen la solución computacional.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 9,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "En el contexto de la programación orientada a objetos es posible realizar operaciones de una clase sin instanciar objetos de la misma, porque",
+      "options": [
+        {
+          "key": "A",
+          "text": "se pueden invocar métodos heredados de su superclase."
+        },
+        {
+          "key": "B",
+          "text": "se pueden invocar métodos estáticos de la misma clase."
+        },
+        {
+          "key": "C",
+          "text": "los métodos de la clase pueden haber sido redefinidos."
+        },
+        {
+          "key": "D",
+          "text": "los métodos de la clase pueden haber sido sobrecargados."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Los métodos heredados se invocan sobre una instancia: aunque el método esté definido en la superclase, se ejecuta sobre un objeto concreto, así que no evitan la instanciación.",
+        "B": "Un método estático pertenece a la clase y no al objeto: se resuelve en tiempo de compilación y se invoca con el nombre de la clase, sin crear instancias.",
+        "C": "La redefinición (sobreescritura) es la base del polimorfismo y requiere un objeto de la subclase para que el enlace dinámico seleccione la versión redefinida.",
+        "D": "La sobrecarga consiste en declarar varios métodos con el mismo nombre y distinta firma; se resuelve según los argumentos de la llamada, pero el método invocado sigue necesitando una instancia, salvo que además sea estático."
+      },
+      "general_feedback": "La clave está en distinguir miembros de clase de miembros de instancia: solo los métodos estáticos pueden invocarse sin crear objetos. Herencia, redefinición y sobrecarga no eliminan la necesidad de una instancia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 10,
+      "competency": "Aplicar los conocimientos de las matemáticas, las ciencias, la tecnología y las ciencias de la ingeniería, para especificar de forma detallada un producto tecnológico.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "El polimorfismo es una propiedad potente dentro del paradigma de orientación a objetos, el cual se implementa a menudo mediante la técnica de redefinición de métodos. Un método puede ser redefinido en una subclase si es marcado en la superclase como",
+      "options": [
+        {
+          "key": "A",
+          "text": "abreviado."
+        },
+        {
+          "key": "B",
+          "text": "sobrecargado."
+        },
+        {
+          "key": "C",
+          "text": "estático."
+        },
+        {
+          "key": "D",
+          "text": "abstracto."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Abreviado no es un modificador de acceso ni una marca de UML o de Java; la opción es un distractor sin significado técnico.",
+        "B": "La sobrecarga declara varias versiones de un método con el mismo nombre y distinta firma; no habilita la redefinición en una subclase: un método sobrecargado en la subclase es un método distinto.",
+        "C": "Los métodos estáticos no participan del enlace dinámico: se ocultan (method hiding), no se redefinen, y una subclase que declare un método estático con la misma firma no logra polimorfismo.",
+        "D": "Un método abstracto declara la firma sin implementación y obliga a las subclases concretas a redefinirlo; esa obligación, resuelta por enlace dinámico, es la base del polimorfismo."
+      },
+      "general_feedback": "La redefinición polimórfica se apoya en métodos abstractos de la superclase (o en métodos de instancia no finales): la subclase proporciona la implementación y el enlace dinámico selecciona la versión adecuada. Lo estático y lo sobrecargado no producen polimorfismo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 11,
+      "competency": "Aplicar los conocimientos de las matemáticas, las ciencias, la tecnología y las ciencias de la ingeniería, para especificar de forma detallada un producto tecnológico.",
+      "difficulty": null,
+      "stimulus": "Diagrama de la relación entre los módulos del software (ver la imagen adjunta).",
+      "stimulus_type": "grafico",
+      "stem": "Un software que está desarrollándose tiene 4 módulos llamados “Comunicación”, “LeeDatos”, “DatosGeneral” y “DatosClase”. El módulo “DatosClase” es un módulo fundamental en términos de la lógica del programa, pero también tiene la complejidad más alta, al igual que una alta probabilidad de que en él se encuentren errores. La relación entre los módulos puede verse en el siguiente diagrama:\n\nEl encargado del plan de pruebas definió que, después de hacer las pruebas de unidad, se deben realizar pruebas de integración. Considerando la estructura del programa, se debe seleccionar la estrategia de integración",
+      "options": [
+        {
+          "key": "A",
+          "text": "ascendente, para comenzar con los módulos “DatosGeneral” y “DatosClase”."
+        },
+        {
+          "key": "B",
+          "text": "descendente primero en profundidad, para integrar “DatosClase” justo antes del último módulo."
+        },
+        {
+          "key": "C",
+          "text": "descendente primero en anchura, para dejar de último el módulo “DatosClase”."
+        },
+        {
+          "key": "D",
+          "text": "no incremental, para verificar la funcionalidad completa con todos los módulos de una vez."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La integración ascendente comienza por los módulos de menor nivel: se prueba primero DatosClase (el módulo fundamental, más complejo y con mayor probabilidad de error) y luego se integran los módulos que lo invocan, DatosGeneral y finalmente Comunicación; así el componente más riesgoso se estabiliza temprano y los módulos superiores se prueban sobre componentes ya verificados (con módulos conductores o drivers).",
+        "B": "La integración descendente en profundidad recorre una rama completa antes de pasar a la siguiente; dejaría DatosClase para el final, es decir, postergaría el módulo de mayor complejidad y riesgo, lo que contradice la priorización por riesgo que exige el caso.",
+        "C": "La integración descendente en anchura integra nivel por nivel desde Comunicación; también deja DatosClase al final y, cuando aparece un fallo en los niveles superiores, no permite saber si proviene del módulo o de los subordinados aún no probados.",
+        "D": "La integración no incremental (big bang) ensambla todos los módulos de una vez: dificulta aislar la causa de los fallos, no permite verificar las interfaces por pares y desperdicia la estructura jerárquica del programa."
+      },
+      "general_feedback": "Ante un módulo de bajo nivel pero alta complejidad y alta probabilidad de error, la estrategia recomendada es la integración ascendente: se prueba primero el módulo crítico y se asciende integrando los módulos que lo llaman. Las estrategias descendentes postergan el riesgo y la no incremental impide localizar los fallos.",
+      "figure": "figures/diseno_software_q11.png",
+      "figure_page": 8,
+      "figure_bbox": [
+        100,
+        115,
+        520,
+        280
+      ],
+      "tags": [
+        "diagrama",
+        "modulos"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Pruebas de integración ascendentes vs. descendentes",
+        "body": "La integración ascendente (bottom-up) prueba primero los módulos de menor nivel (más críticos o complejos) mediante drivers y luego integra los niveles superiores."
+      }
+    },
+    {
+      "number": 12,
+      "competency": "Analizar alternativas de solución y selecciona la más adecuada, teniendo en cuenta criterios técnicos, económicos, financieros, sociales, éticos y ambientales.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Una cadena de tiendas de venta de productos de consumo alimenticio tiene segmentada la clasificación de estos en cinco grandes grupos: Cereales, Empaquetados, Carnes, Verduras y Frutas. Los datos capturados se almacenan usando la aplicación de ventas, pero no se tiene una interfaz gráfica que le permita al gerente general comparar de manera rápida los totales de ventas para poder tomar decisiones. El diseño de interfaz gráfica más indicado para mostrar los resultados de las ventas al gerente general es\n\nLas opciones A, B, C y D son los diseños de interfaz gráfica que aparecen en la imagen adjunta.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diseño A: Tabla con cifras numéricas por producto (primer semestre 2015)."
+        },
+        {
+          "key": "B",
+          "text": "Diseño B: Lista desplegable para consultar un producto a la vez."
+        },
+        {
+          "key": "C",
+          "text": "Diseño C: Gráfico de barras que compara visualmente las ventas de cada grupo."
+        },
+        {
+          "key": "D",
+          "text": "Diseño D: Gráfico circular de proporciones relativas por producto."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La tabla muestra los valores exactos, pero obliga a leer y comparar cifra por cifra; no ofrece la comparación visual inmediata que el gerente necesita para decidir.",
+        "B": "La lista desplegable oculta la información (hay que interactuar para ver cada producto) y no permite comparar simultáneamente los cinco grupos.",
+        "C": "El gráfico de barras representa la magnitud de cada categoría con la longitud de la barra sobre una escala común, de modo que el gerente compara los cinco grupos de un vistazo; es el diseño indicado para comparar totales entre categorías.",
+        "D": "El gráfico circular muestra la proporción de cada grupo respecto del total (relación parte-todo); con cinco categorías y valores muy dispares las diferencias de magnitud se perciben con dificultad, porque comparar ángulos y áreas es menos preciso que comparar longitudes."
+      },
+      "general_feedback": "El criterio es la tarea perceptual del usuario: para comparar magnitudes entre categorías se usa un gráfico de barras, que apoya la comparación en longitudes sobre una escala común. El circular se reserva para proporciones de un todo y la tabla para consultar el dato exacto.",
+      "figure": "figures/diseno_software_q12.png",
+      "figure_page": 8,
+      "figure_bbox": [
+        100,
+        494,
+        520,
+        692
+      ],
+      "tags": [
+        "interfaz_grafica",
+        "grafica",
+        "tabla"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Visualización de datos para comparar magnitudes",
+        "body": "Los gráficos de barras permiten comparar visualmente cantidades entre categorías discretas sobre una escala común; los circulares sirven para proporciones de un todo y las tablas para consulta exacta."
+      }
+    },
+    {
+      "number": 13,
+      "competency": "Aplicar los conocimientos de las matemáticas, las ciencias, la tecnología y las ciencias de la ingeniería, para especificar de forma detallada un producto tecnológico.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Para recorrer una colección sin depender de su implementación, se puede utilizar un patrón de diseño de tipo",
+      "options": [
+        {
+          "key": "A",
+          "text": "prototipo, porque conviene realizar ensayos de recorridos antes de decidir una implementación definitiva."
+        },
+        {
+          "key": "B",
+          "text": "interfaz, porque de esta manera se establece un comportamiento abstracto que puede implementarse posteriormente."
+        },
+        {
+          "key": "C",
+          "text": "iterador, porque este define operaciones de avance, retroceso y detección de terminación en una colección abstracta."
+        },
+        {
+          "key": "D",
+          "text": "fachada, porque este abstrae la selección de los servicios de un sistema sin importar su implementación."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El patrón prototipo es creacional: crea objetos clonando un ejemplar existente; no tiene relación con el recorrido de colecciones.",
+        "B": "La interfaz es un mecanismo de abstracción del lenguaje (un contrato de operaciones), no un patrón de diseño, y por sí sola no define operaciones de navegación.",
+        "C": "El patrón iterador es de comportamiento y encapsula el recorrido de una colección mediante operaciones de avance, acceso al elemento actual, retroceso y detección del final, sin exponer la estructura interna; así se puede cambiar la implementación de la colección (arreglo, lista, árbol) sin modificar el código cliente.",
+        "D": "La fachada es un patrón estructural que ofrece una interfaz unificada y simplificada a un subsistema; oculta la complejidad de las clases que colaboran, pero no define el recorrido de una colección."
+      },
+      "general_feedback": "Para recorrer una colección sin depender de su implementación se usa el patrón iterador, que separa el algoritmo de recorrido de la estructura de datos y expone operaciones de navegación sobre una colección abstracta. Prototipo, interfaz y fachada resuelven otros problemas de diseño.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 14,
+      "competency": "Aplicar los conocimientos de las matemáticas, las ciencias, la tecnología y las ciencias de la ingeniería, para especificar de forma detallada un producto tecnológico.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Durante el proceso de diseño de un sistema, el ingeniero define un diagrama de clases UML.\n\nA continuación, el ingeniero define el diagrama de secuencias\n\nPara garantizar que el diagrama de secuencia sea consistente con el diagrama de clases, se debe verificar que el objeto de la clase A debe invocar la",
+      "options": [
+        {
+          "key": "A",
+          "text": "operación_X() del objeto de la clase B."
+        },
+        {
+          "key": "B",
+          "text": "operación_Y() del objeto de la clase B."
+        },
+        {
+          "key": "C",
+          "text": "operación_Z() diferente de operación_Y() y de operación_W() del objeto de la clase B."
+        },
+        {
+          "key": "D",
+          "text": "operación_W() del objeto de la clase B."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Operacion_X() es pública, pero pertenece a la clase A, no a la clase B; el mensaje se envía al objeto de B, que no la define, así que el diagrama de secuencia quedaría inconsistente con el de clases.",
+        "B": "Operacion_Y() es la única operación pública (+) de la clase B: es la que el objeto de A puede invocar sin violar la visibilidad, y con ella el mensaje del diagrama de secuencia corresponde a una operación definida en la clase receptora.",
+        "C": "Operacion_Z() no existe en el diagrama de clases; introducir una operación inexistente rompe la trazabilidad entre el modelo de clases y el de interacción.",
+        "D": "Operacion_W() sí existe en B, pero está marcada como privada (-): un objeto de otra clase no puede invocarla, de modo que el mensaje violaría el encapsulamiento y la consistencia entre los dos diagramas."
+      },
+      "general_feedback": "La consistencia entre el diagrama de clases y el de secuencia exige que cada mensaje corresponda a una operación definida en la clase receptora y con visibilidad accesible (pública). En el modelo, la única operación pública de la clase B es operacion_Y().",
+      "figure": "figures/diseno_software_q14.png",
+      "figure_page": 9,
+      "figure_bbox": [
+        100,
+        274,
+        520,
+        428
+      ],
+      "tags": [
+        "uml",
+        "diagrama_de_clases",
+        "diagrama_de_secuencia"
+      ]
+    },
+    {
+      "number": 15,
+      "competency": "Aplicar los conocimientos de las matemáticas, las ciencias, la tecnología y las ciencias de la ingeniería, para especificar de forma detallada un producto tecnológico.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Se creó un software para los puntos de venta de un supermercado, el cual permitirá la automatización del pago en las cajas registradoras, y dar soporte a servicios más rápidos, baratos y mejores. Concretamente, la meta incluye: Pago rápido de los clientes, análisis rápido y exacto de las ventas y control automático del inventario. Una vez el software se comenzó a utilizar en el supermercado se encontró el siguiente defecto “No calcula en forma correcta el total de la venta actual; no incluye el impuesto”. Este error debió ser detectado en las pruebas de",
+      "options": [
+        {
+          "key": "A",
+          "text": "caja blanca."
+        },
+        {
+          "key": "B",
+          "text": "caja negra."
+        },
+        {
+          "key": "C",
+          "text": "usabilidad."
+        },
+        {
+          "key": "D",
+          "text": "rendimiento."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Las pruebas de caja blanca (estructurales) examinan la lógica interna: al recorrer las sentencias y expresiones del cálculo del total se hace visible que falta o está mal formulada la operación que suma el impuesto, de modo que el defecto se ubica en el flujo interno del código.",
+        "B": "Las pruebas de caja negra, derivadas de la especificación, comparan las salidas esperadas con las obtenidas: un caso de prueba del proceso de pago mostraría el total mal calculado, pero verifican el resultado observable y no la lógica interna del cálculo, que es el criterio con el que se clasifica este defecto.",
+        "C": "Las pruebas de usabilidad evalúan facilidad de uso, eficiencia y satisfacción del usuario; no verifican la exactitud de los cálculos.",
+        "D": "Las pruebas de rendimiento evalúan tiempos de respuesta, capacidad y consumo de recursos; tampoco comprueban la exactitud aritmética del total."
+      },
+      "general_feedback": "El caso clasifica el defecto como un error de lógica interna del cálculo (el total no incluye el impuesto) y la clave lo asocia con las pruebas de caja blanca, que examinan la lógica del módulo; usabilidad y rendimiento son atributos no funcionales y no detectan errores de cálculo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [],
+      "editor_note": "Nota editorial: si el defecto se juzga como incumplimiento funcional observable desde la interfaz, la prueba de caja negra también lo revelaría; el criterio de la clave es la revisión estructural de la lógica.",
+      "concept_tip": {
+        "title": "Concepto clave: Caja blanca vs. caja negra",
+        "body": "Las pruebas de caja blanca verifican la estructura y lógica interna del código (cálculos, ramas, condiciones); las de caja negra evalúan entradas y salidas según requisitos externos."
+      }
+    },
+    {
+      "number": 16,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "La siguiente figura ilustra el patrón de diseño orientado a objetos, Observador (ver imagen adjunta).\n\nSe decide utilizar este patrón en el diseño en una aplicación para visualización de notas de un curso. Tres objetos gráficos presentarán la información observada, del mismo conjunto de notas, en diferentes formatos: una tabla que presenta todas las notas de los estudiantes, un gráfico de barras que expone el número de alumnos por rangos de notas y un cuadro de texto con la nota promedio del curso. Llevar a cabo esta implementación utilizando el patrón Observador implica que",
+      "options": [
+        {
+          "key": "A",
+          "text": "las notas deberían ser datos compartidos para todas las clases gráficas y heredarse como atributos de la clase Observador."
+        },
+        {
+          "key": "B",
+          "text": "se implementen tres subclases de la clase Sujeto para representar los tres objetos gráficos observadores y una subclase de la clase Observador para representar el objeto que contiene las notas."
+        },
+        {
+          "key": "C",
+          "text": "las clases gráficas deben suscribirse como observadoras en una clase tipo Sujeto y esta subscripción se daría por terminada una vez se actualicen los datos publicados por las clases gráficas."
+        },
+        {
+          "key": "D",
+          "text": "las clases gráficas deberían heredar de la clase Observador para notificarse de los cambios de notas y desplegar de nuevo la información modificada en el formato correspondiente."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El estado (las notas) pertenece al sujeto concreto, que es quien lo modifica y notifica; heredarlo como atributos de la clase Observador duplicaría el estado en cada vista y rompería la separación entre el modelo y su presentación.",
+        "B": "Invierte los roles del patrón: los tres objetos gráficos son los observadores (vistas) y el objeto que contiene las notas es el sujeto concreto observado, no al contrario.",
+        "C": "La suscripción debe mantenerse mientras el observador exista; si se cancela después de la primera actualización, la tabla, las barras y el promedio dejarían de refrescarse en los cambios posteriores de las notas.",
+        "D": "Las clases gráficas heredan de Observador e implementan modificar(); el sujeto concreto (las notas) mantiene la lista de observadores suscritos y, al cambiar su estado, ejecuta notificar(), que recorre la lista e invoca modificar() en cada observador para que se redibuje en su formato."
+      },
+      "general_feedback": "En el patrón Observador el sujeto concreto conserva el estado y la lista de suscriptores, y las vistas heredan de Observador y se registran en él; cuando el estado cambia, el sujeto notifica y cada observador se actualiza sin que el sujeto conozca los detalles de su representación. Por eso el estado no se hereda en el Observador ni la suscripción es temporal.",
+      "figure": "figures/diseno_software_q16.png",
+      "figure_page": 10,
+      "figure_bbox": [
+        100,
+        98,
+        520,
+        286
+      ],
+      "tags": [
+        "uml",
+        "patron_de_diseno",
+        "observador"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Patrón de diseño Observador (Observer)",
+        "body": "Define una dependencia uno-a-muchos entre un Sujeto y múltiples Observadores: cuando cambia el estado del Sujeto, este notifica automáticamente a todos los suscritos."
+      }
+    },
+    {
+      "number": 17,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "En la arquitectura modelo-vista-controlador (MVC) los objetos del mundo del problema se representan mediante clases de tipo",
+      "options": [
+        {
+          "key": "A",
+          "text": "interfaz."
+        },
+        {
+          "key": "B",
+          "text": "frontera."
+        },
+        {
+          "key": "C",
+          "text": "entidad."
+        },
+        {
+          "key": "D",
+          "text": "control."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La interfaz (vista) presenta la información al usuario y captura sus eventos; no representa los objetos del dominio del problema.",
+        "B": "La clase de frontera (boundary) modela la interacción del sistema con los actores externos (pantallas, dispositivos, servicios); no modela los conceptos del mundo del problema.",
+        "C": "Las clases de entidad (estereotipo entity del análisis orientado a objetos) representan los conceptos y objetos del mundo del problema que el sistema debe recordar y manipular; en MVC corresponden al Modelo.",
+        "D": "La clase de control coordina la lógica de un caso de uso: recibe los eventos de la frontera y opera sobre las entidades; corresponde al Controlador, no a la representación del mundo del problema."
+      },
+      "general_feedback": "En MVC el Modelo agrupa las clases de entidad que representan los objetos y las reglas del mundo del problema; la Vista o frontera se ocupa de la interacción con el usuario y el Controlador de coordinar los casos de uso. Por eso los objetos del dominio se representan con clases de entidad.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 18,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Para el desarrollo de un sistema se han definido un conjunto de clases. Si se tienen las clases C1 y C2, donde la clase C2 posee además de sus propios atributos, los atributos de la clase C1.\n\nLa mejor forma de definir la clase C2 es definiendo la clase",
+      "options": [
+        {
+          "key": "A",
+          "text": "C1 heredada de la clase C2."
+        },
+        {
+          "key": "B",
+          "text": "C2 heredada de la clase C1."
+        },
+        {
+          "key": "C",
+          "text": "C1 con todos sus atributos públicos."
+        },
+        {
+          "key": "D",
+          "text": "C1 con todos sus atributos privados."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Invierte la jerarquía de generalización: si C1 heredara de C2, C1 recibiría atributos que no le corresponden y C2 no obtendría los atributos de C1, que es justamente lo que se necesita.",
+        "B": "Al declarar C2 como subclase de C1, C2 hereda los atributos y métodos de C1 y agrega los propios; la herencia expresa la especialización (C2 es un C1) y evita duplicar la definición de los atributos comunes.",
+        "C": "Declarar los atributos de C1 como públicos rompe el encapsulamiento y no crea ninguna relación de herencia; además obligaría a redeclarar los atributos en C2.",
+        "D": "Los atributos privados solo son accesibles dentro de la clase que los declara: si C1 los tuviera privados, C2 no podría usarlos directamente y tampoco se establecería la relación de generalización."
+      },
+      "general_feedback": "El criterio es la reutilización mediante generalización: cuando C2 es una especialización de C1 (tiene sus atributos más los propios) se declara C2 heredando de C1. Invertir la herencia o exponer y duplicar los atributos no resuelve el problema y deteriora el diseño.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 19,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Una empresa de desarrollo de software centra su negocio en la construcción de soluciones aplicando el desarrollo basado en componentes, lo cual le ha permitido reutilizar componentes de acuerdo con las características de funcionalidad, diseño e implementación de cada proyecto. En el proceso de aseguramiento de calidad de un producto, la gerencia del proyecto determinó disminuir el tiempo y los recursos asignados al inicio del proyecto y a la ejecución de pruebas de unidad, dado que",
+      "options": [
+        {
+          "key": "A",
+          "text": "al reutilizar componentes se espera que estos hayan sido probados suficientemente antes de entregarlos."
+        },
+        {
+          "key": "B",
+          "text": "en el enfoque de componentes el aseguramiento de calidad con pruebas de validación no es importante."
+        },
+        {
+          "key": "C",
+          "text": "las pruebas de aceptación son más importantes que las demás."
+        },
+        {
+          "key": "D",
+          "text": "la prueba sobre la interoperabilidad de componentes garantiza el funcionamiento de cada componente."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "En el desarrollo basado en componentes los componentes se construyen para ser reutilizados y se prueban y certifican antes de incorporarlos al catálogo; al reutilizarlos se puede reducir el esfuerzo inicial y el número de pruebas unitarias propias, porque su calidad ya fue verificada por el proveedor o en proyectos anteriores. Esto no elimina las pruebas de integración, interoperabilidad, sistema y aceptación en el nuevo producto.",
+        "B": "Falso: el aseguramiento de la calidad con pruebas de validación sigue siendo indispensable, precisamente porque el componente se reutiliza en un contexto distinto y puede no satisfacer los requisitos del nuevo producto.",
+        "C": "Los niveles de prueba son complementarios: la aceptación verifica el producto frente a las necesidades del cliente, pero no sustituye las pruebas unitarias ni las de integración de los componentes reutilizados.",
+        "D": "La prueba de interoperabilidad verifica que los componentes colaboren entre sí (interfaces, protocolos, formatos de datos), no que cada componente funcione correctamente por dentro."
+      },
+      "general_feedback": "La reutilización traslada parte de la verificación al proveedor del componente, que ya lo probó y certificó; por eso se puede reducir el esfuerzo inicial y de pruebas unitarias. Las pruebas de integración, interoperabilidad y aceptación en el nuevo producto siguen siendo obligatorias.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 20,
+      "competency": "Aplicar los conocimientos de las matemáticas, las ciencias, la tecnología y las ciencias de la ingeniería, para especificar de forma detallada un producto tecnológico.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Cuando un cliente define un conjunto de objetivos generales para el desarrollo de software, pero no logra identificar los requisitos de entrada, procesamiento o salida detalladamente, el mejor proceso de desarrollo de software para este caso es el modelo de",
+      "options": [
+        {
+          "key": "A",
+          "text": "proceso unificado."
+        },
+        {
+          "key": "B",
+          "text": "prototipos."
+        },
+        {
+          "key": "C",
+          "text": "cascada."
+        },
+        {
+          "key": "D",
+          "text": "desarrollo basado en componentes."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El proceso unificado es iterativo e incremental y tolera requisitos cambiantes, pero supone disciplina de modelado (casos de uso, arquitectura, iteraciones planificadas) y no es la respuesta directa cuando el cliente apenas tiene objetivos generales y hay que descubrir entradas, procesos y salidas.",
+        "B": "Cuando el cliente define objetivos generales pero no puede precisar entradas, procesamiento ni salidas, se construye un prototipo (desechable o evolutivo) para que el usuario lo evalúe y retroalimente; así se descubren y refinan los requisitos antes de comprometer el desarrollo completo.",
+        "C": "La cascada exige requisitos completos, claros y congelados desde el inicio; es el modelo menos adecuado cuando la información es incompleta o imprecisa.",
+        "D": "El desarrollo basado en componentes presupone conocer los servicios y las interfaces que se van a ensamblar, es decir, requisitos y contratos de interfaz ya definidos, que en este caso no existen."
+      },
+      "general_feedback": "El prototipo es el modelo indicado cuando la incertidumbre está en los requisitos: el cliente no puede especificar entradas, procesos y salidas, y el prototipo actúa como instrumento de comunicación y de refinamiento antes de construir el producto definitivo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 21,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Para el desarrollo de un software se requiere un levantamiento de información con el apoyo de herramientas técnicas que permitan comprender el sistema por solucionar junto a los procesos, procedimientos y documentos intervinientes durante el flujo de la información que se presenta en un sistema. La empresa S y S lleva a cabo el intercambio de productos de tecnología móvil y para esto un empleado se encarga del registro y control de los productos en libros, generando informes diarios, semanales y mensuales.\nSegún lo anterior y teniendo en cuenta el proceso de intercambio de productos, las herramientas y su aplicación más precisa en la empresa para identificar los requerimientos para el desarrollo de un software deben ser",
+      "options": [
+        {
+          "key": "A",
+          "text": "una entrevista y un cuestionario cerrado al empleado de registro y control de productos para establecer la periodicidad de los informes que se requieren para llevar a cabo este proceso."
+        },
+        {
+          "key": "B",
+          "text": "un cuestionario cerrado al empleado de registro y control y la observación directa para identificar los problemas y características que se llevan a cabo en este proceso."
+        },
+        {
+          "key": "C",
+          "text": "una entrevista y observación directa al proceso de registro y control, libros e informes periódicos para comprender cómo se lleva a cabo este proceso."
+        },
+        {
+          "key": "D",
+          "text": "un cuestionario abierto y revisar los libros e informes periódicos para identificar la forma de registro habitual de los productos para comprender cómo se lleva a cabo este proceso."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La entrevista es pertinente, pero el cuestionario cerrado limita las respuestas a alternativas previstas y el alcance propuesto (la periodicidad de los informes) es demasiado estrecho para comprender el proceso de registro y control.",
+        "B": "La observación directa es adecuada, pero el cuestionario cerrado impide capturar problemas y detalles no previstos; falta la entrevista, que permite indagar y aclarar el flujo de información con quien ejecuta el proceso.",
+        "C": "La entrevista permite indagar el proceso con el empleado que lo ejecuta y aclarar dudas; la observación directa contrasta lo que se dice con lo que realmente se hace; y los libros e informes periódicos aportan la evidencia documental de los datos y de la periodicidad del proceso. La combinación cubre procesos, procedimientos y documentos.",
+        "D": "El cuestionario abierto y la revisión de libros e informes son útiles, pero no permiten observar la ejecución real del registro y control ni indagar de inmediato las respuestas; sin observación directa no se conoce el flujo de trabajo tal como ocurre."
+      },
+      "general_feedback": "Para levantar requerimientos de un proceso manual conviene combinar técnicas: la entrevista para indagar y aclarar, la observación directa para conocer lo que realmente se hace y la revisión de documentos (libros e informes) para verificar datos y periodicidad. Ninguna técnica aislada cubre procesos, procedimientos y documentos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 22,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "",
+      "stimulus_type": "",
+      "stem": "Un estudiante puede matricular muchos cursos y cada uno de estos puede ser matriculado por muchos estudiantes, lo que implica una relación de muchos a muchos. Después de hacer el modelo entidad relación, aplicando la teoría de la normalización, la mejor forma de resolver este caso es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "creando una entidad estudiante, una entidad curso y una entidad intersección estudiante por curso."
+        },
+        {
+          "key": "B",
+          "text": "creando una entidad estudiante-curso con todos los atributos de las entidades estudiante y curso."
+        },
+        {
+          "key": "C",
+          "text": "creando una entidad estudiante, una entidad curso y una entidad intersección estudiante por curso. Esta última contiene la unión de los esquemas de estudiante y curso."
+        },
+        {
+          "key": "D",
+          "text": "creando una entidad estudiante y una entidad curso, donde la entidad estudiante contiene un atributo que hace parte de su clave primaria y referencia la clave primaria de la entidad curso."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La relación M:N se resuelve con una entidad de intersección (asociativa) Estudiante-Curso que contiene las claves foráneas de Estudiante y de Curso; así la relación se convierte en dos relaciones 1:N, sin redundancia y con el esquema en tercera forma normal.",
+        "B": "Crear una única entidad Estudiante-Curso con todos los atributos de ambas duplica los datos de estudiante y de curso en cada matrícula, genera dependencias parciales y transitivas (viola 2FN y 3FN) y produce anomalías de inserción, modificación y borrado.",
+        "C": "Concatenar los esquemas de Estudiante y Curso en la entidad de intersección es igual de redundante que la opción anterior: repite los atributos de ambas entidades y provoca los mismos problemas de normalización.",
+        "D": "Colocar en Estudiante una clave foránea que referencia la clave primaria de Curso modela una relación 1:N (un estudiante con un solo curso) y no resuelve el muchos a muchos; además impediría representar varias matrículas del mismo estudiante."
+      },
+      "general_feedback": "Una relación muchos a muchos se resuelve con una entidad asociativa (tabla de intersección) que contiene las claves foráneas de las dos entidades; así se eliminan redundancias y dependencias parciales o transitivas, cumpliendo la normalización. Duplicar atributos, concatenar esquemas o trasladar una clave foránea a una de las entidades no resuelve la cardinalidad.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 23,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "WebGallery\n\nLa galería WebGallery requiere una plataforma web para ofrecer sus servicios de intermediación en la compra y venta de obras de arte por Internet. WebGallery maneja dos tipos de usuario: artistas y compradores, y cada uno debe registrarse para tener acceso a la plataforma.\n\nLos artistas pueden publicar sus obras en la colección de la Galería describiendo las características físicas, estilo y valor de cada una. Los compradores acceden a las obras por Internet, para lo cual consultan la colección de obras, seleccionan la obra de arte que le interesa y validan el pago correspondiente. El valor final de compra se determina tomando el valor dado por el artista más la comisión del 2 % que gana WebGallery. Para realizar el pago se ofrecen al comprador dos opciones: usando el botón de pagos seguros en línea (PSE) o con tarjeta de crédito, esto se hace direccionando al comprador a la plataforma OnLinePayments, que se encarga de obtener la autorización de la entidad financiera a la que pertenece la cuenta o tarjeta y transfiere el dinero a una cuenta de WebGallery.",
+      "stimulus_type": "caso",
+      "stem": "En el contexto del caso de estudio WebGallery los compradores realizan el pago usando el botón PSE o una tarjeta de crédito. Sin embargo, este proceso es lento particularmente en horas de gran afluencia de transacciones. De esta manera, la demora en tiempo de una transacción se vuelve inaceptable para el comprador, conduciendo a intentos repetidos del pago (oprimiendo varias veces el botón Pagar), lo que genera doble pago o abandono de la transacción por parte del comprador.\n\nLa forma de resolver esta situación por parte de WebGallery es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Incrementando la capacidad de procesamiento del servidor de pagos para mejorar el tiempo de respuesta."
+        },
+        {
+          "key": "B",
+          "text": "Aumentando el número de servidores que atienden los pagos, balanceando así la cantidad de solicitudes simultaneas."
+        },
+        {
+          "key": "C",
+          "text": "Mostrando un mensaje de terminación de compra y confirmando por correo electrónico más adelante."
+        },
+        {
+          "key": "D",
+          "text": "Aumentando el ancho de banda de la red para reducir el tiempo de conexión con el servidor de autorización de pagos."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Aumentar la capacidad del servidor de pagos mejora el tiempo de respuesta, pero no evita que el comprador, al no recibir confirmación, vuelva a oprimir Pagar; la duplicidad de la transacción y el doble pago continuarían.",
+        "B": "Balancear la carga entre más servidores atiende más solicitudes simultáneas, pero mantiene la espera percibida por el usuario y no da manejo a los reintentos ni a la duplicidad del pago (idempotencia de la transacción).",
+        "C": "Mostrar un mensaje de terminación de la compra da retroalimentación inmediata al comprador (la transacción quedó registrada y la interacción termina), evita los reintentos del botón Pagar y desacopla la confirmación, que depende de la autorización de la entidad financiera, mediante una notificación asíncrona por correo electrónico.",
+        "D": "Aumentar el ancho de banda actúa sobre la red y no sobre el proceso de pago: el cuello de botella está en la autorización de la transacción, y el doble clic o el abandono seguirían presentándose."
+      },
+      "general_feedback": "El problema combina la demora del pago con el comportamiento del usuario que reintenta; la solución de diseño es dar retroalimentación inmediata y confirmar de forma asíncrona. Ampliar la infraestructura (servidor, servidores balanceados o red) no elimina los reintentos ni el doble pago.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": []
+    },
+    {
+      "number": 24,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "WebGallery\n\nLa galería WebGallery requiere una plataforma web para ofrecer sus servicios de intermediación en la compra y venta de obras de arte por Internet. WebGallery maneja dos tipos de usuario: artistas y compradores, y cada uno debe registrarse para tener acceso a la plataforma.\n\nLos artistas pueden publicar sus obras en la colección de la Galería describiendo las características físicas, estilo y valor de cada una. Los compradores acceden a las obras por Internet, para lo cual consultan la colección de obras, seleccionan la obra de arte que le interesa y validan el pago correspondiente. El valor final de compra se determina tomando el valor dado por el artista más la comisión del 2 % que gana WebGallery. Para realizar el pago se ofrecen al comprador dos opciones: usando el botón de pagos seguros en línea (PSE) o con tarjeta de crédito, esto se hace direccionando al comprador a la plataforma OnLinePayments, que se encarga de obtener la autorización de la entidad financiera a la que pertenece la cuenta o tarjeta y transfiere el dinero a una cuenta de WebGallery.",
+      "stimulus_type": "caso",
+      "stem": "En el contexto del caso se menciona que un artista es un usuario que publica obras de arte. De los siguientes diagramas de dominio el que mejor representa esta afirmación es (ver los diagramas A, B, C y D en la imagen adjunta; convenciones: Generalización y Composición):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ver diagrama A en la imagen adjunta"
+        },
+        {
+          "key": "B",
+          "text": "Ver diagrama B en la imagen adjunta"
+        },
+        {
+          "key": "C",
+          "text": "Ver diagrama C en la imagen adjunta"
+        },
+        {
+          "key": "D",
+          "text": "Ver diagrama D en la imagen adjunta"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "En el diagrama A el rombo relleno está del lado de Usuario, de modo que modela que un usuario está compuesto por obras de arte; aunque incluye la generalización Artista-Usuario, la composición se establece con la superclase y no representa que el artista publica sus obras.",
+        "B": "El diagrama B combina las dos relaciones necesarias: Artista hereda de Usuario (generalización, triángulo hueco orientado a la superclase), con lo que un artista es un usuario; y el rombo relleno del lado de Artista indica la composición Artista-Obra_de_Arte, es decir, las obras forman parte del artista que las publica.",
+        "C": "En el diagrama C la relación entre Artista y Obra_de_Arte está invertida: la flecha con triángulo hueco es una generalización, y ahí apunta en el sentido equivocado, como si las obras de arte fueran un tipo de artista, cuando lo que dice el caso es que un artista es un usuario que publica obras. Tampoco es una composición, porque no hay rombo relleno del lado del todo, y la relación Usuario-Artista aparece como composición en lugar de generalización.",
+        "D": "En el diagrama D la composición entre Artista y Obra_de_Arte es correcta, pero Usuario-Artista se modela como composición en lugar de generalización: un artista quedaría como parte de un usuario y no como un tipo de usuario."
+      },
+      "general_feedback": "El enunciado exige dos relaciones: que el artista sea un usuario (generalización con triángulo hueco hacia Usuario) y que publique sus obras (composición con rombo relleno del lado de Artista). Solo el diagrama B presenta ambas con la dirección y la semántica correctas.",
+      "figure": "figures/diseno_software_q24.png",
+      "figure_page": 13,
+      "figure_bbox": [
+        100,
+        114,
+        520,
+        516
+      ],
+      "tags": [
+        "uml",
+        "diagrama_de_dominio",
+        "diagrama_de_clases"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: UML — Generalización vs. Composición",
+        "body": "La generalización (triángulo hueco) apunta del hijo al padre («es un tipo de»). La composición (rombo relleno) se ubica del lado del todo que contiene o posee las partes."
+      }
+    },
+    {
+      "number": 25,
+      "competency": "Identificar y formular un problema de diseño a partir del análisis de una situación contextualizada, basado en información que puede ser incompleta, sobrante o incierta.",
+      "difficulty": null,
+      "stimulus": "WebGallery\n\nLa galería WebGallery requiere una plataforma web para ofrecer sus servicios de intermediación en la compra y venta de obras de arte por Internet. WebGallery maneja dos tipos de usuario: artistas y compradores, y cada uno debe registrarse para tener acceso a la plataforma.\n\nLos artistas pueden publicar sus obras en la colección de la Galería describiendo las características físicas, estilo y valor de cada una. Los compradores acceden a las obras por Internet, para lo cual consultan la colección de obras, seleccionan la obra de arte que le interesa y validan el pago correspondiente. El valor final de compra se determina tomando el valor dado por el artista más la comisión del 2 % que gana WebGallery. Para realizar el pago se ofrecen al comprador dos opciones: usando el botón de pagos seguros en línea (PSE) o con tarjeta de crédito, esto se hace direccionando al comprador a la plataforma OnLinePayments, que se encarga de obtener la autorización de la entidad financiera a la que pertenece la cuenta o tarjeta y transfiere el dinero a una cuenta de WebGallery.",
+      "stimulus_type": "caso",
+      "stem": "En el caso WebGallery se describe la forma en que un comprador adquiere las obras de arte. Además, se debe tener en cuenta que el comprador, al realizar el pago, puede opcionalmente dar un aporte voluntario con destino a un fondo mutuo de ayuda a los artistas con dificultades económicas.\nEl modelo de casos de uso de WebGallery que mejor representa la interacción entre un comprador y la plataforma web es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Modelo A: «extend» en consulta y pago; generalización en donación al fondo."
+        },
+        {
+          "key": "B",
+          "text": "Modelo B: «include» en consulta y pago; «extend» en PSE/tarjeta y generalización en donación."
+        },
+        {
+          "key": "C",
+          "text": "Modelo C: «include» en consulta y pago; generalización en PSE/tarjeta; «extend» en donación."
+        },
+        {
+          "key": "D",
+          "text": "Modelo D: asociación hacia consulta, generalización hacia pago y «include» hacia donación."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "En el diagrama A Consultar colección y Validar pago se modelan como <<extend>> (comportamientos opcionales), Donar al fondo de artistas aparece como generalización de Validar pago y, además, Validar pago incluiría a la vez Pagar con PSE y Pagar con tarjeta de crédito, es decir, obligaría a ejecutar dos alternativas excluyentes.",
+        "B": "En el diagrama B las inclusiones de Consultar colección y Validar pago son correctas, pero los dos medios de pago se modelan como <<extend>> de Validar pago (comportamientos opcionales que se insertan) en lugar de especializaciones, y la donación queda como generalización cuando es el comportamiento opcional.",
+        "C": "Comprar obra de arte incluye (<<include>>) Consultar colección y Validar pago, que son pasos obligatorios del caso de uso; Pagar con PSE y Pagar con tarjeta de crédito son generalizaciones (triángulo hueco) de Validar pago, es decir, formas alternativas de realizarlo; y Donar al fondo de artistas extiende (<<extend>>) Validar pago, porque el aporte es opcional.",
+        "D": "En el diagrama D las relaciones de Comprar obra de arte con Consultar colección y Validar pago se modelan como generalizaciones (como si consultar la colección o validar el pago fueran formas de comprar), los medios de pago quedan como <<extend>> y la donación aparece como <<include>> obligatorio, aunque es opcional."
+      },
+      "general_feedback": "En UML los pasos obligatorios se modelan con <<include>> (comprar incluye consultar la colección y validar el pago), las variantes alternativas de un caso de uso con generalización (PSE y tarjeta respecto de validar pago) y los comportamientos opcionales con <<extend>> (donar al fondo). El diagrama C es el único que respeta las tres semánticas y la dirección de las flechas.",
+      "figure": "figures/diseno_software_q25.png",
+      "figure_page": 14,
+      "figure_bbox": [
+        100,
+        115,
+        520,
+        572
+      ],
+      "tags": [
+        "uml",
+        "casos_de_uso"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: UML Casos de uso — «include» vs. «extend»",
+        "body": "«include» modela pasos obligatorios (flecha del caso base al incluido). «extend» modela extensiones opcionales (flecha de la extensión hacia el caso base). La generalización (triángulo hueco) modela variantes."
+      }
+    }
+  ]
+}

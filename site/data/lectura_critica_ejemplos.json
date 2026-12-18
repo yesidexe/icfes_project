@@ -1,0 +1,144 @@
+{
+  "module_id": "lectura_critica",
+  "module_name": "Lectura crítica",
+  "source_pdf": "Ejemplos_de_preguntas_explicadas_lectura_critica_saber_pro_2019.pdf",
+  "year": 2019,
+  "kind": "ejemplos_explicados",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto: entender las palabras y los conectores que conforman las oraciones de un texto. En esta pregunta se indaga por la capacidad de los estudiantes de entender una expresión empleada en el texto; específicamente, se pide que den cuenta de la función de un conector oracional, “sin embargo”, dentro del contexto de lectura.",
+      "difficulty": "baja",
+      "stimulus": "Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "¿Qué función cumple la expresión “sin embargo” en el texto anterior?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aclarar la idea de que la ayuda mutua aumenta las comodidades con la idea de que el dominio de los demás es una mejor forma de aumentarlas."
+        },
+        {
+          "key": "B",
+          "text": "Desmentir la idea de que la ayuda mutua aumenta las comodidades y afirmar que es por medio del dominio de los demás se logra."
+        },
+        {
+          "key": "C",
+          "text": "Contrastar la idea de que la ayuda mutua aumenta las comodidades, con la idea de que es más efectivo dominar a los demás para aumentarlas."
+        },
+        {
+          "key": "D",
+          "text": "Cuestionar la idea de que la ayuda mutua aumenta las comodidades al afirmar que en realidad el dominio puede aumentarlas."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La opción no es válida porque “sin embargo” no aclara ni suma una idea a otra, sino que opone dos ideas acerca de cómo aumentar las comodidades. Aclarar supondría explicar o desarrollar la misma idea de la ayuda mutua, y el conector, por el contrario, introduce una idea distinta: que esas comodidades se consiguen dominando a los demás mejor que asociándose con ellos.",
+        "B": "La opción no es válida porque el texto no desmiente ni niega que la ayuda mutua aumente las comodidades: el autor admite expresamente que “las comodidades de esta vida pueden aumentarse con la ayuda mutua”. Lo que hace la expresión “sin embargo” es contraponer a esa primera idea otra manera de conseguirlas (el dominio), no refutar la primera.",
+        "C": "Es la opción correcta, ya que, en el fragmento en cuestión, el autor busca comparar dos ideas acerca de cómo aumentar las comodidades con el fin de oponerlas o contrastarlas: asociarse con los demás y dominarlos son dos maneras diferentes de aumentar las comodidades. Dominar, en todo caso, es mejor para ese fin. La expresión “sin embargo” es la que marca ese contraste entre las dos ideas.",
+        "D": "La opción no es válida porque el autor no cuestiona ni pone en duda que la ayuda mutua aumente las comodidades; acepta que puede hacerlo y solo sostiene que es más eficaz dominar a los demás. “Cuestionar” implicaría negar o poner en duda esa primera idea, lo que no ocurre en el fragmento."
+      },
+      "general_feedback": "La opción correcta es C, ya que, en el fragmento en cuestión, el autor busca comparar dos ideas acerca de cómo aumentar las comodidades con el fin de oponerlas o contrastarlas: asociarse con los demás y dominarlos son dos maneras diferentes de aumentar las comodidades. Dominar, en todo caso, es mejor para ese fin.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "conectores",
+        "contenidos locales",
+        "decodificación"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Conectores adversativos",
+        "body": "Expresiones como «sin embargo», «no obstante» o «pero» introducen una objeción, contraste o restricción frente al enunciado inmediatamente anterior."
+      }
+    },
+    {
+      "number": 2,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global: identificar la función que cumple un enunciado dentro del texto. En esta pregunta se pide al evaluado caracterizar las ideas presentes en el texto identificando la antítesis de este; para ello debe primero detectar cuál es la tesis, esto es, la idea central defendida en el texto y, luego, reconocer cuál de las opciones presenta la idea opuesta.",
+      "difficulty": "media",
+      "stimulus": "En contra (y a favor) de las corridas\n\nEstoy en contra de las corridas de toros, pero también en contra de su prohibición. Si uno acepta que una mayoría puede prohibir los toros por compasión animal, tendrá que aceptar que un día otra mayoría prohíba a todos los ciudadanos matar animales para comer carne. La tolerancia consiste en no prohibir lo que no nos gusta. Tolero las peleas de boxeo o la prostitución: no me gustan, pero tampoco las prohibiría. El argumento más fuerte de los antitaurinos es que en las corridas se tortura a muerte a un animal. No pongo en duda que el animal sufre horriblemente. Pongo en duda la consciencia plena de ese dolor, porque no sabemos cómo funciona la mente animal. Es una hipocresía discurrir contra las corridas de toros por la mañana y al mediodía comerse un sanguinolento filete de res. Me dirán: ese lomito no se lo obtuvo con tortura. ¿Cómo saben? Los criamos para montarlos o para comerlos. Olvidar esto es hipocresía. No voy a corridas. Me parecen un espectáculo primitivo. Quizás en eso consiste su encanto y su horror. Pero soy carnívoro. No veo que haya acuerdo entre las personas sensatas y morales sobre si las corridas deban prohibirse o no.\n\nTomado de: Faciolince, H. En contra (y a favor) de las corridas. Elespectador.com",
+      "stimulus_type": "texto",
+      "stem": "De las siguientes ideas, la que se opone a la idea central defendida por el autor es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Las corridas de toros deben prohibirse."
+        },
+        {
+          "key": "B",
+          "text": "Las fiestas taurinas son un ritual de tortura."
+        },
+        {
+          "key": "C",
+          "text": "La crianza de animales es una acción hipócrita."
+        },
+        {
+          "key": "D",
+          "text": "La tolerancia es el medio para superar el desacuerdo."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El autor afirma explícitamente que las corridas de toros no deben prohibirse, lo cual es la idea central del texto, es decir, la tesis. La idea opuesta se obtiene quitando la negación: las corridas de toros deben prohibirse.",
+        "B": "La opción es incorrecta. En el texto el autor concede que en las corridas se tortura a muerte a un animal y que el animal sufre horriblemente —incluso considera la lidia un acto cruel—, de modo que esta idea, más que oponerse a la tesis, es una de las razones que suelen esgrimir los antitaurinos. El PDF señala que estas ideas, si bien aparecen en el texto, no son la idea central: son secundarias y se usan para justificar la afirmación central, que es que las corridas no deben prohibirse.",
+        "C": "La opción es incorrecta. El autor afirma que prohibir las corridas mientras se come carne es algo hipócrita: la hipocresía se predica de quien prohíbe y a la vez es carnívoro, no de la crianza de animales en sí misma (los criamos para montarlos o para comerlos). Además, según el PDF, esta es una idea secundaria que se usa para justificar la afirmación central, no la idea que se opone a ella.",
+        "D": "La opción es incorrecta. La tolerancia es una idea que el propio autor defiende (“La tolerancia consiste en no prohibir lo que no nos gusta”) y que usa para justificar su tesis de que las corridas no deben prohibirse; por eso no puede ser la idea que se opone a la idea central. El PDF advierte que esta idea, aunque aparece en el texto, es secundaria: se emplea para justificar la afirmación central."
+      },
+      "general_feedback": "El autor afirma explícitamente que las corridas de toros no deben prohibirse, lo cual es la idea central del texto, es decir, la tesis. La idea opuesta se obtiene quitando la negación: las corridas de toros deben prohibirse. La dificultad de esta pregunta radica en que la antítesis no es enunciada de manera directa en el texto: es la idea contra la cual argumenta el autor a lo largo de todo su escrito. Así, pues, a pesar de que él está en desacuerdo con esta práctica, considerando que la lidia es un acto cruel, no cree que deba prohibirse. También afirma que este desacuerdo surge de la tolerancia, y que prohibir las corridas mientras se come carne es algo hipócrita. Estas tres ideas, si bien aparecen en el texto, no son la idea central: son secundarias, se usan para justificar la afirmación central. Por ello las opciones B, C y D son incorrectas.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "tesis",
+        "antítesis",
+        "idea central",
+        "sentido global"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Identificar la antítesis",
+        "body": "Si la tesis central del autor contiene una negación («no deben prohibirse»), su antítesis se obtiene eliminando esa negación («deben prohibirse»)."
+      }
+    },
+    {
+      "number": 3,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido. En esta pregunta se busca que el estudiante pueda identificar una consecuencia o implicación de lo dicho explícitamente por el autor: las opciones no expresan enunciados que se encuentren literalmente en el texto y, por ello, la pregunta exige reflexionar sobre su contenido y hallar la opción que no solo sea compatible con lo dicho por el autor, sino que se desprenda de lo dicho por él.",
+      "difficulty": "alta",
+      "stimulus": "La Justicia es en primer lugar una cualidad posible, pero no necesaria, de un orden social que regula las relaciones mutuas entre los hombres. Sólo secundariamente es una virtud humana, ya que un hombre es justo sólo si su conducta se adecúa a las normas de un orden social supuestamente justo. Pero ¿qué significa decir que un orden social es justo? Significa que este orden social regula la conducta de los hombres de un modo satisfactorio para todos, es decir, que todos los hombres encuentran en él la felicidad. La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana.\n\nEs una finalidad que el hombre no puede encontrar por sí mismo y por ello la busca en la sociedad. La Justicia es la felicidad social, garantizada por un orden social. Platón, identificando la Justicia con la felicidad, sostiene que un hombre justo es feliz y un hombre injusto es infeliz.\n\nEvidentemente, la afirmación según la cual la Justicia es la felicidad no es una respuesta definitiva, sino una forma de eludir el problema. Pues inmediatamente se plantea la cuestión: ‘¿Qué es la felicidad?’.\n\nTomado de: Kelsen, H. (1992). ¿Qué es justicia?. Planeta-De Agostini.",
+      "stimulus_type": "texto",
+      "stem": "Considere el siguiente enunciado:\n“La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana”.\n¿Cuál de las siguientes opciones se puede concluir del enunciado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quien busca la justicia no encuentra la felicidad."
+        },
+        {
+          "key": "B",
+          "text": "Quien busca la justicia también busca la felicidad."
+        },
+        {
+          "key": "C",
+          "text": "El que busca la justicia nunca encuentra la felicidad."
+        },
+        {
+          "key": "D",
+          "text": "El que busca la justicia siempre encuentra la felicidad."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La opción es incorrecta y, como señala el PDF, puede descartarse por consideraciones similares a las de la opción D: no se desprende del enunciado ni de lo dicho por el autor. El texto identifica la búsqueda de la Justicia con la búsqueda de la felicidad humana —“La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana”— y sostiene que la Justicia es la felicidad social garantizada por un orden social, de modo que afirmar que quien la busca no encuentra la felicidad contradice lo dicho por el autor.",
+        "B": "En el enunciado y a lo largo del texto, el autor da a entender que no se puede buscar la justicia sin, al mismo tiempo, buscar la felicidad.",
+        "C": "La opción es incorrecta y, como señala el PDF, puede descartarse por consideraciones similares a las de la opción D: además de que el enunciado no dice nada sobre no encontrar la felicidad, esta opción agrega una generalización temporal (“nunca”) que el texto no respalda. El autor sostiene, con Platón, que “un hombre justo es feliz y un hombre injusto es infeliz”, lo que contradice que quien busca la justicia nunca encuentre la felicidad.",
+        "D": "La opción D expresa que buscar la justicia equivale o conduce inevitablemente a encontrar la felicidad. Aunque esta idea emplea términos usados por el autor no incorpora una de sus ideas ni una implicación de ellas: el autor no afirma que buscar la justicia sea ya encontrar la felicidad. Solo sugiere que al buscar la primera se busca la segunda. Las opciones A y C pueden ser descartadas por similares consideraciones."
+      },
+      "general_feedback": "La única opción correcta es la B, pues en el enunciado y a lo largo del texto, el autor da a entender que no se puede buscar la justicia sin, al mismo tiempo, buscar la felicidad. Las demás opciones expresan tergiversaciones de esta idea o malas interpretaciones de lo dicho por el autor que, aunque plausibles, no se desprenden de lo dicho por el autor.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "inferencia",
+        "evaluación del contenido",
+        "implicación"
+      ]
+    }
+  ]
+}

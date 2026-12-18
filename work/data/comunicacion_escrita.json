@@ -1,0 +1,136 @@
+{
+  "module_id": "comunicacion_escrita",
+  "module_name": "Comunicación escrita",
+  "source_pdf": "04_02_Cuadernillo_de_preguntas_comunicacion_escrita_Saber_Pro_2018.pdf",
+  "source_explained_pdf": "978-958-11-0988-3_Preguntas_Explicadas_Comunicacion_Escrita_Saber_Pro_2019.pdf",
+  "year": 2018,
+  "kind": "produccion_textual",
+  "time": {
+    "planeacion_min": 10,
+    "redaccion_min": 30,
+    "palabras_min": null
+  },
+  "rubric": [
+    {
+      "criterion": "Forma de expresión",
+      "description": "Tiene que ver con aquellos aspectos que hacen legible el texto. La ortografía y la gramática del escrito deben permitir comprender, sin ambigüedades, la idea expuesta. Es importante tener en cuenta que en el texto se evalúa lo que el estudiante escribe, no lo que posiblemente habría querido escribir. Corresponde a lo que el cuadernillo llama \"la redacción del texto\" y \"la claridad de su escritura\".",
+      "levels": [
+        {
+          "level": "Legible y sin ambigüedades",
+          "description": "La ortografía y la gramática del escrito permiten comprender, sin ambigüedades, la idea expuesta; no hay errores (falta de tilde, omisión de letras o de auxiliares) que cambien el significado de la expresión ni la vuelvan inconexa con otras ideas del texto."
+        },
+        {
+          "level": "Ambiguo o ilegible",
+          "description": "Errores como la falta de tilde, la omisión del auxiliar \"he\" o la falta de la \"h\" cambian totalmente el significado de la expresión, que puede resultar inconexa con otras ideas expresadas en el texto (ejemplo del documento: \"como medico, echo cosas buenas\" en lugar de \"como médico, he hecho cosas buenas\"). El escrito tampoco se califica si la caligrafía lo hace ilegible."
+        }
+      ]
+    },
+    {
+      "criterion": "Planteamiento definido",
+      "description": "Se relaciona con la defensa de una postura clara sobre el problema propuesto: se está de acuerdo, no se está de acuerdo o hay una posición media. No se evalúa el manejo del tema general, sino la tesis que se sostenga sobre la pregunta planteada: se espera que el planteamiento del texto sea una respuesta directa. Es el criterio de pertinencia de la respuesta.",
+      "levels": [
+        {
+          "level": "Pertinente",
+          "description": "Responde directamente la pregunta formulada afirmando una postura (por ejemplo: \"No estoy de acuerdo con que los menores de 14 años de edad puedan hacerse cirugías plásticas\") y da al menos una razón —no importa si es verdadera o falsa— para justificar su posición."
+        },
+        {
+          "level": "Impertinente",
+          "description": "No responde la pregunta formulada, responde una pregunta diferente o la evade (por ejemplo, responder \"hay cosas que me gustan de ti y otras que no\" a la cuestión \"¿me amas?\"); no queda claro qué posición sostiene o se desvía del tema planteado con el fin de \"escribir mucho\" sobre otro tema que domina, con lo cual no tendrá un desempeño adecuado."
+        }
+      ]
+    },
+    {
+      "criterion": "Organización del texto",
+      "description": "El texto debe estar organizado de una manera natural, esto es, que permita identificar claramente el planteamiento y su justificación. Se espera que tenga una introducción del tema y la respuesta a la pregunta, un desarrollo donde se justifique la postura, y un cierre donde se concluya, se retomen las ideas o se deje abierta la posibilidad de analizar posteriormente el problema.",
+      "levels": [
+        {
+          "level": "Con estructura",
+          "description": "El texto presenta la estructura pedida (introducción, desarrollo y conclusión): el primer párrafo presenta el tema con ideas generales, el segundo relaciona esas ideas con un aspecto de la pregunta planteada y justifica la postura, y el tercer párrafo concluye con la tesis específica que se defiende."
+        },
+        {
+          "level": "Sin estructura",
+          "description": "El escrito es una lluvia de ideas inconexas: inicia con una reflexión, luego introduce temas ajenos y cambios abruptos, y solo al final aborda la pregunta; ninguna de las informaciones previas es necesaria para la postura defendida y están desconectadas entre sí."
+        }
+      ]
+    },
+    {
+      "criterion": "Argumentación (desarrollo de los argumentos)",
+      "description": "El estudiante debe escribir un texto argumentativo. Un argumento es un conjunto de enunciados: las premisas y la conclusión; las premisas justifican, prueban, demuestran o dan cuenta de la conclusión. La conclusión debe ser la opinión del estudiante, la respuesta al problema planteado (no debe confundirse con la conclusión general de un texto). Argumentar no es solo opinar, ni solo exponer o explicar: es intentar justificar estas ideas con razones.",
+      "levels": [
+        {
+          "level": "Con argumento",
+          "description": "Hay una afirmación (la postura frente a la pregunta) y se da una razón para que dicha afirmación se considere aceptable o cierta; por ejemplo: \"Estoy de acuerdo con que los menores de 14 años de edad puedan practicarse cirugías plásticas, puesto que cada quien es libre de decidir sobre su cuerpo y una persona de 14 años —incluso desde los 10 años de edad— ya es racional, capaz de entender las consecuencias de sus actos\"."
+        },
+        {
+          "level": "Sin argumento",
+          "description": "El texto no es argumentativo: solo expone una serie de ideas o definiciones sobre el tema (por ejemplo, qué es la cirugía plástica y en qué casos se realiza) sin dar razones que justifiquen la opinión sostenida."
+        }
+      ]
+    }
+  ],
+  "grading_conditions": [
+    "Su escrito no se calificará si no responde la pregunta formulada, si responde una pregunta diferente o si su caligrafía lo hace ilegible.",
+    "En la Hoja de Respuesta usted encontrará el espacio correspondiente para que desarrolle su escrito.",
+    "El Módulo de comunicación escrita no asume que exista una respuesta correcta a la pregunta que debes responder, solo evalúa la forma en que expones tu opinión sobre un tema y cómo expones las razones que tienes para sostener dicha opinión."
+  ],
+  "notes": [
+    "El ICFES no define en estos documentos niveles de desempeño con nombre propio (insuficiente / mínimo / satisfactorio / avanzado) para el módulo de comunicación escrita. El documento de preguntas explicadas afirma que la calificación de los escritos tiene en cuenta tres aspectos: la forma de expresión, el planteamiento definido y la organización del texto, y los ilustra con pares contrastivos (pertinente/impertinente, con estructura/sin estructura, con argumento/sin argumento); los 'levels' de esta rúbrica corresponden a esos pares y no a una escala oficial nominada.",
+    "El cuadernillo (2018) anuncia que se evaluará \"la redacción del texto, el desarrollo de los argumentos y la claridad de su escritura\"; esos elementos se corresponden con los criterios de esta rúbrica: forma de expresión (redacción y claridad), argumentación (desarrollo de los argumentos) y planteamiento definido (pertinencia de la respuesta frente a la pregunta).",
+    "Ninguno de los dos PDF menciona una extensión mínima en palabras ni un número de párrafos obligatorio, por lo que 'time.palabras_min' queda en null. Los únicos tiempos oficiales son 10 minutos para organizar las ideas y 30 minutos para redactar, en ambos temas del cuadernillo.",
+    "Los dos temas del cuadernillo comparten exactamente las mismas instrucciones, las mismas condiciones de calificación y la misma rúbrica; solo cambian la situación problemática y la pregunta.",
+    "La versión del tema 1 que reproduce el documento de preguntas explicadas (2019) dice \"a los menores de 14 años de edad realizarse procedimientos estéticos\", mientras que el cuadernillo (2018) dice \"a los menores de 14 años realizarse procedimientos estéticos\". Aquí se transcribe la formulación del cuadernillo, que es el 'source_pdf'."
+  ],
+  "prompts": [
+    {
+      "id": "ce_2018_1",
+      "number": 1,
+      "topic": "Procedimientos estéticos en menores de 14 años",
+      "situation": "Actualmente es permitido que los menores de 14 años de edad puedan realizarse procedimientos estéticos. Esta decisión ha generado controversia. Por un lado, aquellos que están a favor aducen que no permitirlo iría en contra de derechos fundamentales como el libre desarrollo de la personalidad. Por otro lado, sus detractores opinan que a los 14 años los menores aún no han completado su desarrollo emocional y que, por tanto, no tienen la capacidad para tomar este tipo de decisiones.",
+      "question": "¿Está de acuerdo con que en Colombia se permita a los menores de 14 años realizarse procedimientos estéticos?",
+      "instructions": "A continuación se presenta una situación problemática y una pregunta. Para responder esta pregunta, escriba un texto argumentativo con introducción, desarrollo y conclusión en el que justifique su posición respecto a la problemática presentada. Se evaluará la redacción del texto, el desarrollo de los argumentos y la claridad de su escritura. Recuerde que cuenta con 10 minutos para organizar sus ideas y 30 minutos para redactar su texto.\n\nSu escrito no se calificará si no responde la pregunta formulada, si responde una pregunta diferente o si su caligrafía lo hace ilegible.\n\nEn la Hoja de Respuesta usted encontrará el espacio correspondiente para que desarrolle su escrito.",
+      "tags": [
+        "procedimientos estéticos",
+        "menores de 14 años",
+        "libre desarrollo de la personalidad",
+        "texto argumentativo",
+        "posición a favor o en contra"
+      ],
+      "pro_outline": "Postura a favor: Autonomía progresiva y libre desarrollo de la personalidad bajo consentimiento informado y acompañamiento médico/familiar.",
+      "con_outline": "Postura en contra: Principio del interés superior del menor, madurez psicoemocional aún en formación y riesgos médicos irreversibles en etapa de desarrollo."
+    },
+    {
+      "id": "ce_2018_2",
+      "number": 2,
+      "topic": "Eliminación de impuestos de circulación para vehículos eléctricos",
+      "situation": "Con el propósito de disminuir las emisiones de gases contaminantes, varios gobiernos de Centroamérica han aprobado una ley que promueve el uso de vehículos eléctricos mediante la eliminación de los impuestos de circulación para este tipo de vehículos.",
+      "question": "¿Está de acuerdo con que en Colombia se eliminen los impuestos de circulación para los vehículos eléctricos?",
+      "instructions": "A continuación se presenta una situación problemática y una pregunta. Para responder esta pregunta, escriba un texto argumentativo con introducción, desarrollo y conclusión en el que justifique su posición respecto a la problemática presentada. Se evaluará la redacción del texto, el desarrollo de los argumentos y la claridad de su escritura. Recuerde que cuenta con 10 minutos para organizar sus ideas y 30 minutos para redactar su texto.\n\nSu escrito no se calificará si no responde la pregunta formulada, si responde una pregunta diferente o si su caligrafía lo hace ilegible.\n\nEn la Hoja de Respuesta usted encontrará el espacio correspondiente para que desarrolle su escrito.",
+      "tags": [
+        "vehículos eléctricos",
+        "impuestos de circulación",
+        "emisiones de gases contaminantes",
+        "política ambiental",
+        "texto argumentativo"
+      ],
+      "pro_outline": "Postura a favor: Urgencia de transición energética, reducción de emisiones urbanas y estímulo económico para acelerar la adopción de tecnologías limpias.",
+      "con_outline": "Postura en contra: Impacto regresivo en el recaudo fiscal para infraestructura vial y posible beneficio desproporcionado a sectores de mayores ingresos."
+    }
+  ],
+  "exemplar_evaluations": [
+    {
+      "level": "Nivel Superior (Desempeño Alto)",
+      "summary": "Presenta una tesis clara y directa desde el primer párrafo, desarrolla argumentos sólidos y variados (éticos, sociales, legales o económicos), contempla contraargumentos y cierra con una conclusión coherente en registro formal.",
+      "feedback": "Excelente articulación mediante conectores lógicos, párrafo temático definido y ortografía cuidada."
+    },
+    {
+      "level": "Nivel Intermedio (Desempeño Medio)",
+      "summary": "Adopta una postura comprensible frente a la pregunta, pero sus argumentos pueden ser repetitivos o poco desarrollados. La organización es reconocible aunque con saltos o errores menores de puntuación.",
+      "feedback": "Conviene profundizar en el 'por qué' de cada razón, añadir ejemplos concretos y separar claramente introducción, desarrollo y cierre."
+    },
+    {
+      "level": "Nivel Inicial (Desempeño Bajo)",
+      "summary": "No responde directamente la pregunta o evade fijar una posición; expone ideas sueltas sin justificación argumentativa o presenta fallas gramaticales que generan ambigüedad.",
+      "feedback": "Asegúrate de responder explícitamente si estás de acuerdo o no, respaldar tu postura con al menos dos razones claras y revisar tildes y puntuación."
+    }
+  ]
+}

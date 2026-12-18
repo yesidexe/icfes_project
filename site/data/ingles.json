@@ -1,0 +1,1059 @@
+{
+  "module_id": "ingles",
+  "module_name": "Inglés",
+  "source_pdf": "27-septiembre-ingles-saber-pro-2024.pdf",
+  "year": 2024,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Vocabulario: relacionar descripciones de sentimientos con la palabra correspondiente del banco de opciones.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 1 A 5 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nLea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - G) concuerda con cada descripción?\n\nLa opción H se usa para el ejemplo. Sobran dos palabras más.\n\nEn las preguntas 1 - 5, marque la letra correcta A - G en su hoja de respuestas.\n\nFeelings\n\nEjemplo:\n==0. A person feels like this when they need to sleep.==\n==Respuesta del ejemplo: 0. A==\n\nBanco de palabras (columna de la derecha):\nA. afraid\nB. angry\nC. cold\nD. happy\nE. hungry\nF. sad\nG. thirsty\nH. tired\n\nDescripciones (columna de la izquierda):\n1. People often cry when they feel like this.\n2. If we feel like this, we want to eat something.\n3. When we hate something, we sometimes feel like this.\n4. Some people usually feel like this when they need to drink something.\n5. Some people feel this way when they are scared of spiders.",
+      "stimulus_type": "caso",
+      "stem": "People often cry when they feel like this.",
+      "options": [
+        {
+          "key": "A",
+          "text": "afraid"
+        },
+        {
+          "key": "B",
+          "text": "angry"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        },
+        {
+          "key": "E",
+          "text": "hungry"
+        },
+        {
+          "key": "F",
+          "text": "sad"
+        },
+        {
+          "key": "G",
+          "text": "thirsty"
+        },
+        {
+          "key": "H",
+          "text": "tired"
+        }
+      ],
+      "correct": "F",
+      "option_feedback": {
+        "A": "'Afraid' significa asustado o con miedo, emoción ligada al temor; la descripción habla de llorar, conducta que se asocia a la tristeza y no al miedo.",
+        "B": "'Angry' significa enojado; la rabia puede acompañarse de llanto, pero la descripción 'people often cry' apunta directamente a la tristeza.",
+        "C": "'Cold' significa con frío y se refiere a la temperatura del cuerpo, no a una emoción que produzca llanto.",
+        "D": "'Happy' significa feliz, es decir, lo contrario del estado de ánimo que suele provocar el llanto.",
+        "E": "'Hungry' significa con hambre: es una necesidad física de comer, no un sentimiento asociado al llanto.",
+        "F": "'Sad' significa triste: la tristeza es el sentimiento que la descripción asocia con llorar ('people often cry').",
+        "G": "'Thirsty' significa con sed y se relaciona con beber, no con llorar.",
+        "H": "'Tired' significa cansado y corresponde al ejemplo 0 ('a person feels like this when they need to sleep'), por lo que ya está usado."
+      },
+      "general_feedback": "Se relaciona la manifestación descrita con el sentimiento: llorar ('cry') corresponde a 'sad'. El banco combina emociones y necesidades básicas, y 'tired' (H) ya se usó en el ejemplo. NOTA: el cuadernillo oficial ofrece 8 palabras (A-H) y a la vez pide «marcar la letra correcta A - G», porque la opción H se usa en el ejemplo y no es respuesta de ninguna de las cinco descripciones. Se conservan las 8 opciones tal como están impresas; H nunca es la respuesta correcta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_2",
+        "relacionar",
+        "vocabulario"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Vocabulario: relacionar descripciones de sentimientos con la palabra correspondiente del banco de opciones.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 1 A 5 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nLea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - G) concuerda con cada descripción?\n\nLa opción H se usa para el ejemplo. Sobran dos palabras más.\n\nEn las preguntas 1 - 5, marque la letra correcta A - G en su hoja de respuestas.\n\nFeelings\n\nEjemplo:\n==0. A person feels like this when they need to sleep.==\n==Respuesta del ejemplo: 0. A==\n\nBanco de palabras (columna de la derecha):\nA. afraid\nB. angry\nC. cold\nD. happy\nE. hungry\nF. sad\nG. thirsty\nH. tired\n\nDescripciones (columna de la izquierda):\n1. People often cry when they feel like this.\n2. If we feel like this, we want to eat something.\n3. When we hate something, we sometimes feel like this.\n4. Some people usually feel like this when they need to drink something.\n5. Some people feel this way when they are scared of spiders.",
+      "stimulus_type": "caso",
+      "stem": "If we feel like this, we want to eat something.",
+      "options": [
+        {
+          "key": "A",
+          "text": "afraid"
+        },
+        {
+          "key": "B",
+          "text": "angry"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        },
+        {
+          "key": "E",
+          "text": "hungry"
+        },
+        {
+          "key": "F",
+          "text": "sad"
+        },
+        {
+          "key": "G",
+          "text": "thirsty"
+        },
+        {
+          "key": "H",
+          "text": "tired"
+        }
+      ],
+      "correct": "E",
+      "option_feedback": {
+        "A": "'Afraid' (asustado) describe miedo; el miedo no produce el deseo de comer algo.",
+        "B": "'Angry' (enojado) se refiere al enfado y no implica querer comer.",
+        "C": "'Cold' (con frío) se compensa con abrigo o calor, no con comida.",
+        "D": "'Happy' (feliz) es un estado de ánimo que no se relaciona con comer.",
+        "E": "'Hungry' significa con hambre, y la descripción dice que la persona quiere comer algo ('we want to eat something').",
+        "F": "'Sad' (triste) se relaciona con el llanto, no con la necesidad de comer.",
+        "G": "'Thirsty' (con sed) es el distractor más cercano: la sed produce ganas de beber, no de comer.",
+        "H": "'Tired' (cansado) se asocia con dormir y corresponde al ejemplo."
+      },
+      "general_feedback": "El verbo 'eat' identifica la necesidad: 'hungry'. El distractor clave es 'thirsty', que se asocia con 'drink' (beber), y 'tired' ya está usado en el ejemplo. NOTA: el cuadernillo oficial ofrece 8 palabras (A-H) y a la vez pide «marcar la letra correcta A - G», porque la opción H se usa en el ejemplo y no es respuesta de ninguna de las cinco descripciones. Se conservan las 8 opciones tal como están impresas; H nunca es la respuesta correcta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_2",
+        "relacionar",
+        "vocabulario"
+      ]
+    },
+    {
+      "number": 3,
+      "competency": "Vocabulario: relacionar descripciones de sentimientos con la palabra correspondiente del banco de opciones.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 1 A 5 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nLea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - G) concuerda con cada descripción?\n\nLa opción H se usa para el ejemplo. Sobran dos palabras más.\n\nEn las preguntas 1 - 5, marque la letra correcta A - G en su hoja de respuestas.\n\nFeelings\n\nEjemplo:\n==0. A person feels like this when they need to sleep.==\n==Respuesta del ejemplo: 0. A==\n\nBanco de palabras (columna de la derecha):\nA. afraid\nB. angry\nC. cold\nD. happy\nE. hungry\nF. sad\nG. thirsty\nH. tired\n\nDescripciones (columna de la izquierda):\n1. People often cry when they feel like this.\n2. If we feel like this, we want to eat something.\n3. When we hate something, we sometimes feel like this.\n4. Some people usually feel like this when they need to drink something.\n5. Some people feel this way when they are scared of spiders.",
+      "stimulus_type": "caso",
+      "stem": "When we hate something, we sometimes feel like this.",
+      "options": [
+        {
+          "key": "A",
+          "text": "afraid"
+        },
+        {
+          "key": "B",
+          "text": "angry"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        },
+        {
+          "key": "E",
+          "text": "hungry"
+        },
+        {
+          "key": "F",
+          "text": "sad"
+        },
+        {
+          "key": "G",
+          "text": "thirsty"
+        },
+        {
+          "key": "H",
+          "text": "tired"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "'Afraid' (asustado) se usa cuando hay peligro o temor, no cuando se odia algo.",
+        "B": "'Angry' significa enojado: la descripción dice que cuando odiamos algo ('when we hate something') solemos sentir ese rechazo como enojo o rabia.",
+        "C": "'Cold' (con frío) alude solo a la temperatura corporal.",
+        "D": "'Happy' (feliz) es contrario al rechazo que expresa el verbo 'hate'.",
+        "E": "'Hungry' (con hambre) es una necesidad física ajena al odio.",
+        "F": "'Sad' (triste) se acerca al malestar, pero el estímulo usa 'hate', que implica rechazo activo y enojo, no solo pena.",
+        "G": "'Thirsty' (con sed) no guarda relación con odiar algo.",
+        "H": "'Tired' (cansado) pertenece al ejemplo y se asocia con dormir."
+      },
+      "general_feedback": "'Hate' expresa un rechazo intenso que en inglés se describe con 'angry'; 'sad' correspondería a una pérdida o pena y 'afraid' al temor, que la descripción no menciona. NOTA: el cuadernillo oficial ofrece 8 palabras (A-H) y a la vez pide «marcar la letra correcta A - G», porque la opción H se usa en el ejemplo y no es respuesta de ninguna de las cinco descripciones. Se conservan las 8 opciones tal como están impresas; H nunca es la respuesta correcta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_2",
+        "relacionar",
+        "vocabulario"
+      ]
+    },
+    {
+      "number": 4,
+      "competency": "Vocabulario: relacionar descripciones de sentimientos con la palabra correspondiente del banco de opciones.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 1 A 5 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nLea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - G) concuerda con cada descripción?\n\nLa opción H se usa para el ejemplo. Sobran dos palabras más.\n\nEn las preguntas 1 - 5, marque la letra correcta A - G en su hoja de respuestas.\n\nFeelings\n\nEjemplo:\n==0. A person feels like this when they need to sleep.==\n==Respuesta del ejemplo: 0. A==\n\nBanco de palabras (columna de la derecha):\nA. afraid\nB. angry\nC. cold\nD. happy\nE. hungry\nF. sad\nG. thirsty\nH. tired\n\nDescripciones (columna de la izquierda):\n1. People often cry when they feel like this.\n2. If we feel like this, we want to eat something.\n3. When we hate something, we sometimes feel like this.\n4. Some people usually feel like this when they need to drink something.\n5. Some people feel this way when they are scared of spiders.",
+      "stimulus_type": "caso",
+      "stem": "Some people usually feel like this when they need to drink something.",
+      "options": [
+        {
+          "key": "A",
+          "text": "afraid"
+        },
+        {
+          "key": "B",
+          "text": "angry"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        },
+        {
+          "key": "E",
+          "text": "hungry"
+        },
+        {
+          "key": "F",
+          "text": "sad"
+        },
+        {
+          "key": "G",
+          "text": "thirsty"
+        },
+        {
+          "key": "H",
+          "text": "tired"
+        }
+      ],
+      "correct": "G",
+      "option_feedback": {
+        "A": "'Afraid' (asustado) describe temor y no la necesidad de beber.",
+        "B": "'Angry' (enojado) expresa enfado, sin relación con beber.",
+        "C": "'Cold' (con frío) puede llevar a querer una bebida caliente, pero la descripción señala la necesidad de beber algo, que es la sed.",
+        "D": "'Happy' (feliz) no implica beber.",
+        "E": "'Hungry' (con hambre) se asocia con comer, no con beber.",
+        "F": "'Sad' (triste) no se relaciona con la necesidad de líquidos.",
+        "G": "'Thirsty' significa con sed: la descripción indica que la persona necesita beber algo ('they need to drink something').",
+        "H": "'Tired' (cansado) corresponde al ejemplo y se asocia con dormir, no con beber."
+      },
+      "general_feedback": "La palabra clave de la descripción es 'drink' (beber): la necesidad de beber corresponde a 'thirsty'. Así se contrasta con la pregunta 2, donde 'eat' correspondía a 'hungry'. NOTA: el cuadernillo oficial ofrece 8 palabras (A-H) y a la vez pide «marcar la letra correcta A - G», porque la opción H se usa en el ejemplo y no es respuesta de ninguna de las cinco descripciones. Se conservan las 8 opciones tal como están impresas; H nunca es la respuesta correcta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_2",
+        "relacionar",
+        "vocabulario"
+      ]
+    },
+    {
+      "number": 5,
+      "competency": "Vocabulario: relacionar descripciones de sentimientos con la palabra correspondiente del banco de opciones.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 1 A 5 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nLea las descripciones de la columna de la izquierda (1 - 5). ¿Cuál palabra de la columna de la derecha (A - G) concuerda con cada descripción?\n\nLa opción H se usa para el ejemplo. Sobran dos palabras más.\n\nEn las preguntas 1 - 5, marque la letra correcta A - G en su hoja de respuestas.\n\nFeelings\n\nEjemplo:\n==0. A person feels like this when they need to sleep.==\n==Respuesta del ejemplo: 0. A==\n\nBanco de palabras (columna de la derecha):\nA. afraid\nB. angry\nC. cold\nD. happy\nE. hungry\nF. sad\nG. thirsty\nH. tired\n\nDescripciones (columna de la izquierda):\n1. People often cry when they feel like this.\n2. If we feel like this, we want to eat something.\n3. When we hate something, we sometimes feel like this.\n4. Some people usually feel like this when they need to drink something.\n5. Some people feel this way when they are scared of spiders.",
+      "stimulus_type": "caso",
+      "stem": "Some people feel this way when they are scared of spiders.",
+      "options": [
+        {
+          "key": "A",
+          "text": "afraid"
+        },
+        {
+          "key": "B",
+          "text": "angry"
+        },
+        {
+          "key": "C",
+          "text": "cold"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        },
+        {
+          "key": "E",
+          "text": "hungry"
+        },
+        {
+          "key": "F",
+          "text": "sad"
+        },
+        {
+          "key": "G",
+          "text": "thirsty"
+        },
+        {
+          "key": "H",
+          "text": "tired"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "'Afraid' significa asustado o con miedo, y la descripción dice que la persona siente temor de las arañas ('they are scared of spiders').",
+        "B": "'Angry' (enojado) expresa rabia, no temor a las arañas.",
+        "C": "'Cold' (con frío) alude a la temperatura.",
+        "D": "'Happy' (feliz) es contrario al miedo.",
+        "E": "'Hungry' (con hambre) es una necesidad física.",
+        "F": "'Sad' (triste) no corresponde a 'scared'.",
+        "G": "'Thirsty' (con sed) no se relaciona con el miedo.",
+        "H": "'Tired' (cansado) es la palabra del ejemplo."
+      },
+      "general_feedback": "Aquí se pide reconocer un sinónimo: 'scared' equivale a 'afraid'. Con las cinco descripciones se usan F, E, B, G y A, de modo que sobran 'cold' y 'happy' (además de 'tired', reservada para el ejemplo). NOTA: el cuadernillo oficial ofrece 8 palabras (A-H) y a la vez pide «marcar la letra correcta A - G», porque la opción H se usa en el ejemplo y no es respuesta de ninguna de las cinco descripciones. Se conservan las 8 opciones tal como están impresas; H nunca es la respuesta correcta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_2",
+        "relacionar",
+        "vocabulario"
+      ]
+    },
+    {
+      "number": 6,
+      "competency": "Uso de la lengua: completar una conversación breve seleccionando la respuesta adecuada al enunciado.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 6 A 10 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nComplete las cinco conversaciones.\n\nEn las preguntas 6 - 10, marque A, B o C en su hoja de respuestas.\n\nEjemplo:\nWhat time does the train arrive at the station?\nA. In two hours.\nB. The second one.\nC. Right there.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "conversacion",
+      "stem": "Do you prefer cats or dogs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both are nice."
+        },
+        {
+          "key": "B",
+          "text": "It's not OK."
+        },
+        {
+          "key": "C",
+          "text": "All right."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La pregunta ofrece dos alternativas ('cats or dogs') y esta respuesta elige las dos mediante 'both', lo que contesta directamente la preferencia.",
+        "B": "'It's not OK' expresa desaprobación y no responde a una pregunta sobre preferencias.",
+        "C": "'All right' se usa para aceptar una propuesta o mostrar acuerdo, no para elegir entre dos opciones."
+      },
+      "general_feedback": "Ante una pregunta de alternativa con 'or' la respuesta puede elegir una opción, las dos o ninguna; 'Both are nice' es la única que contesta la pregunta de preferencia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_3",
+        "completar_conversacion"
+      ]
+    },
+    {
+      "number": 7,
+      "competency": "Uso de la lengua: completar una conversación breve seleccionando la respuesta adecuada al enunciado.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 6 A 10 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nComplete las cinco conversaciones.\n\nEn las preguntas 6 - 10, marque A, B o C en su hoja de respuestas.\n\nEjemplo:\nWhat time does the train arrive at the station?\nA. In two hours.\nB. The second one.\nC. Right there.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "conversacion",
+      "stem": "I forgot to turn the lights off.",
+      "options": [
+        {
+          "key": "A",
+          "text": "How about this?"
+        },
+        {
+          "key": "B",
+          "text": "Are you sure?"
+        },
+        {
+          "key": "C",
+          "text": "Do it this way."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "'How about this?' sirve para proponer algo y no responde a la afirmación de que se olvidó apagar las luces.",
+        "B": "'Are you sure?' es una reacción pertinente ante esa afirmación, pues pide confirmar si realmente ocurrió el olvido.",
+        "C": "'Do it this way' da una instrucción sobre cómo hacer algo, lo que no corresponde a la frase anterior."
+      },
+      "general_feedback": "La respuesta debe ser pertinente al acto de habla del enunciado: ante una afirmación sobre un olvido lo coherente es verificar o comentar ('Are you sure?'), no dar instrucciones ni proponer alternativas.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_3",
+        "completar_conversacion"
+      ]
+    },
+    {
+      "number": 8,
+      "competency": "Uso de la lengua: completar una conversación breve seleccionando la respuesta adecuada al enunciado.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 6 A 10 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nComplete las cinco conversaciones.\n\nEn las preguntas 6 - 10, marque A, B o C en su hoja de respuestas.\n\nEjemplo:\nWhat time does the train arrive at the station?\nA. In two hours.\nB. The second one.\nC. Right there.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "conversacion",
+      "stem": "I am afraid my sister is sick.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oh, I'm sorry."
+        },
+        {
+          "key": "B",
+          "text": "Too late."
+        },
+        {
+          "key": "C",
+          "text": "Can I go now?"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "'Oh, I'm sorry' expresa solidaridad ante la preocupación por la enfermedad de la hermana, que es lo que el hablante comparte.",
+        "B": "'Too late' indica que algo ocurrió demasiado tarde y no atiende la preocupación expresada.",
+        "C": "'Can I go now?' cambia de tema y pide permiso para irse, sin responder a lo que se acaba de decir."
+      },
+      "general_feedback": "Cuando el interlocutor comparte una preocupación ('I am afraid my sister is sick'), la réplica adecuada es de empatía; solo 'Oh, I'm sorry' cumple esa función.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_3",
+        "completar_conversacion"
+      ]
+    },
+    {
+      "number": 9,
+      "competency": "Uso de la lengua: completar una conversación breve seleccionando la respuesta adecuada al enunciado.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 6 A 10 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nComplete las cinco conversaciones.\n\nEn las preguntas 6 - 10, marque A, B o C en su hoja de respuestas.\n\nEjemplo:\nWhat time does the train arrive at the station?\nA. In two hours.\nB. The second one.\nC. Right there.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "conversacion",
+      "stem": "Let's go to the park next weekend.",
+      "options": [
+        {
+          "key": "A",
+          "text": "So do I."
+        },
+        {
+          "key": "B",
+          "text": "Hope it is."
+        },
+        {
+          "key": "C",
+          "text": "Great idea."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "'So do I' expresa coincidencia con una afirmación en presente, no acepta una sugerencia introducida por 'Let's'.",
+        "B": "'Hope it is' responde a una expectativa sobre un hecho, no a una invitación.",
+        "C": "'Great idea' acepta la sugerencia de ir al parque el próximo fin de semana."
+      },
+      "general_feedback": "'Let's + verbo' formula una sugerencia, y la réplica debe aceptarla o rechazarla: 'Great idea' es la única que lo hace.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_3",
+        "completar_conversacion"
+      ]
+    },
+    {
+      "number": 10,
+      "competency": "Uso de la lengua: completar una conversación breve seleccionando la respuesta adecuada al enunciado.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 6 A 10 DE ACUERDO CON EL SIGUIENTE EJEMPLO\n\nComplete las cinco conversaciones.\n\nEn las preguntas 6 - 10, marque A, B o C en su hoja de respuestas.\n\nEjemplo:\nWhat time does the train arrive at the station?\nA. In two hours.\nB. The second one.\nC. Right there.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "conversacion",
+      "stem": "Can I talk to you for a minute?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Be careful."
+        },
+        {
+          "key": "B",
+          "text": "Of course."
+        },
+        {
+          "key": "C",
+          "text": "Take one."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "'Be careful' es una advertencia y no responde a la petición de hablar un momento.",
+        "B": "'Of course' concede el permiso que se solicita con 'Can I talk to you for a minute?'.",
+        "C": "'Take one' ofrece un objeto y no tiene sentido como respuesta a una petición de conversación."
+      },
+      "general_feedback": "Ante una petición de permiso ('Can I ...?') la respuesta adecuada lo concede o lo niega; 'Of course' es la única que cumple esa función comunicativa.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_3",
+        "completar_conversacion"
+      ]
+    },
+    {
+      "number": 11,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "Sadly, many people today (11) ________ know the differences between Greeks and Romans.",
+      "options": [
+        {
+          "key": "A",
+          "text": "doesn't"
+        },
+        {
+          "key": "B",
+          "text": "don't"
+        },
+        {
+          "key": "C",
+          "text": "didn't"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "'Doesn't' es la forma de tercera persona del singular y el sujeto es plural ('many people'), así que no hay concordancia.",
+        "B": "'Don't' concuerda con el sujeto plural 'many people' y con el presente que marca 'today'.",
+        "C": "'Didn't' está en pasado, pero el texto habla de la situación actual ('today') y el verbo principal 'know' está en presente."
+      },
+      "general_feedback": "Concordancia sujeto-verbo en presente simple: 'many people' (plural) exige 'don't', y el adverbio 'today' descarta el pasado 'didn't'.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ],
+      "concept_tip": {
+        "title": "Grammar tip: Present simple negative (doesn't vs. don't)",
+        "body": "Use «don't» with plural subjects (they, many people, Greeks and Romans) and «doesn't» only with third-person singular subjects (he, she, it)."
+      }
+    },
+    {
+      "number": 12,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "In fact, the two are very different (12) ________ one another, and show opposite life values.",
+      "options": [
+        {
+          "key": "A",
+          "text": "among"
+        },
+        {
+          "key": "B",
+          "text": "against"
+        },
+        {
+          "key": "C",
+          "text": "from"
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "'Among' se usa para relaciones dentro de un grupo ('among the students') y no forma la expresión correcta con 'different'.",
+        "B": "'Against' indica oposición ('fight against') y no acompaña al adjetivo 'different'.",
+        "C": "La colocación correcta es 'different from': 'the two are very different from one another'."
+      },
+      "general_feedback": "Colocación preposicional: en inglés se dice 'different from' (no 'different among' ni 'different against'), y aquí el complemento 'one another' exige esa preposición.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ],
+      "concept_tip": {
+        "title": "Grammar tip: Preposition collocation with «different»",
+        "body": "In standard English, the adjective «different» collocates with «from» («different from one another»), not «with» or «against»."
+      }
+    },
+    {
+      "number": 13,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "(13) ________ Greeks and Romans were great architects.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Either"
+        },
+        {
+          "key": "B",
+          "text": "Both"
+        },
+        {
+          "key": "C",
+          "text": "Each"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "'Either' se refiere a uno u otro de dos elementos y pide verbo en singular ('either of them was'), por lo que no concuerda con 'were'.",
+        "B": "'Both' significa ambos y concuerda con el verbo plural: 'Both Greeks and Romans were great architects'.",
+        "C": "'Each' significa cada uno y también exige verbo en singular ('each was'), no 'were'."
+      },
+      "general_feedback": "Cuantificadores y concordancia: solo 'both' (los dos) concuerda con el verbo plural 'were' cuando se habla conjuntamente de griegos y romanos.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ]
+    },
+    {
+      "number": 14,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "Greeks used to (14) ________ more about shape than function.",
+      "options": [
+        {
+          "key": "A",
+          "text": "worry"
+        },
+        {
+          "key": "B",
+          "text": "worries"
+        },
+        {
+          "key": "C",
+          "text": "worrying"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Después de 'used to' se usa el infinitivo sin 'to' ('Greeks used to worry'), construcción que expresa un hábito del pasado.",
+        "B": "'Worries' es la forma de tercera persona del singular del presente y no puede seguir a 'used to'.",
+        "C": "'Worrying' es gerundio, y 'used to' no se construye con gerundio cuando expresa hábitos pasados."
+      },
+      "general_feedback": "La estructura 'used to + verbo en forma base' sirve para hábitos o estados del pasado: 'Greeks used to worry more about shape than function'.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ],
+      "concept_tip": {
+        "title": "Grammar tip: «Used to» + base verb (infinitive)",
+        "body": "After «used to» expressing a past habit, always use the bare infinitive form of the verb (e.g., «used to worry»), without -s or -ing."
+      }
+    },
+    {
+      "number": 15,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "They (15) ________ the most important thing was making beautiful buildings.",
+      "options": [
+        {
+          "key": "A",
+          "text": "believed"
+        },
+        {
+          "key": "B",
+          "text": "believes"
+        },
+        {
+          "key": "C",
+          "text": "believe"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "'Believed' es pasado simple, concuerda con el sujeto 'they' y mantiene la secuencia temporal del párrafo ('used to', 'were').",
+        "B": "'Believes' es tercera persona del singular del presente y no concuerda con 'they'.",
+        "C": "'Believe' es presente plural y rompe la narración en pasado que el texto mantiene."
+      },
+      "general_feedback": "Coherencia temporal: el párrafo relata hechos pasados ('used to', 'were'), de modo que corresponde el pasado 'believed' con el sujeto 'they'.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ]
+    },
+    {
+      "number": 16,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "(16) ________, Romans were perfect engineers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Almost"
+        },
+        {
+          "key": "B",
+          "text": "However"
+        },
+        {
+          "key": "C",
+          "text": "Because"
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "'Almost' es un adverbio de grado ('casi') y no marca la relación entre las dos oraciones.",
+        "B": "'However' introduce el contraste entre los griegos, preocupados por la forma, y los romanos, ingenieros prácticos; va seguido de coma.",
+        "C": "'Because' introduce causa, y aquí no se explica la causa de lo anterior, sino que se contrapone un caso nuevo."
+      },
+      "general_feedback": "Conectores: el párrafo contrapone a griegos y romanos, así que corresponde un conector de contraste ('However') y no uno de causa ('Because') ni de grado ('Almost').",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ]
+    },
+    {
+      "number": 17,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "For (17) ________, street planning and use had the greatest importance.",
+      "options": [
+        {
+          "key": "A",
+          "text": "you"
+        },
+        {
+          "key": "B",
+          "text": "her"
+        },
+        {
+          "key": "C",
+          "text": "them"
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "'You' no tiene antecedente en el texto y cambiaría el sentido, pues no se habla del lector.",
+        "B": "'Her' es singular femenino y tampoco tiene antecedente en el texto.",
+        "C": "'Them' es el pronombre objeto plural que remite a 'Romans', mencionados en la oración anterior: 'For them, street planning and use had the greatest importance'."
+      },
+      "general_feedback": "Referencia pronominal: el pronombre debe concordar con su antecedente; 'for them' remite a 'Romans' (plural), mientras 'you' y 'her' no aparecen en el texto.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ]
+    },
+    {
+      "number": 18,
+      "competency": "Gramática y vocabulario en contexto: completar un texto con la forma o la palabra correcta según el uso de la lengua.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 11 A 18 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el texto de la parte inferior y seleccione la palabra correcta para cada espacio.\n\nEn las preguntas 11 - 18, marque A, B o C en su hoja de respuestas.\n\nGREEK AND ROMAN CULTURES\n\nThe Greek culture, together with the Roman one, ==(0) have== fascinated humans for centuries. Sadly, many people today (11) ________ know the differences between Greeks and Romans.\n\nSome people think Romans are an extension of Greeks; others assume that the two are similar. In fact, the two are very different (12) ________ one another, and show opposite life values.\n\n(13) ________ Greeks and Romans were great architects. Greeks used to (14) ________ more about shape than function. They (15) ________ the most important thing was making beautiful buildings. (16) ________, Romans were perfect engineers. For (17) ________, street planning and use had the greatest importance.\n\nGreeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.\n\nEjemplo:\n==0. A. have   B. having   C. had==\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "texto",
+      "stem": "Greeks admired poets and philosophers, (18) ________ Romans admired their soldiers who were extremely brave and successful.",
+      "options": [
+        {
+          "key": "A",
+          "text": "but"
+        },
+        {
+          "key": "B",
+          "text": "or"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "'But' marca el contraste entre lo que admiraban los griegos (poetas y filósofos) y lo que admiraban los romanos (soldados valientes y exitosos).",
+        "B": "'Or' presenta alternativas y no refleja la oposición entre las dos culturas.",
+        "C": "'So' indica consecuencia, y el texto no dice que los romanos admiraran soldados como resultado de lo anterior."
+      },
+      "general_feedback": "Conjunciones coordinantes: la relación entre las dos oraciones es de contraste, por lo que corresponde 'but'; 'or' daría alternativa y 'so' consecuencia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_4",
+        "completar_texto",
+        "gramatica"
+      ]
+    },
+    {
+      "number": 19,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "John Humphrey Noyes travelled to New York State",
+      "options": [
+        {
+          "key": "A",
+          "text": "to visit his family."
+        },
+        {
+          "key": "B",
+          "text": "to change his way of life."
+        },
+        {
+          "key": "C",
+          "text": "to know more about his country."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El texto no menciona familiares de Noyes; la 'family' que aparece son los 300 miembros que vivían en la comunidad.",
+        "B": "Noyes y un pequeño grupo se mudaron allí en 1848 porque querían 'a place where they could live according to their particular beliefs', es decir, cambiar su forma de vida para crear una sociedad más igualitaria.",
+        "C": "El texto no menciona ningún interés de Noyes por conocer mejor su país."
+      },
+      "general_feedback": "La respuesta se sostiene en el segundo párrafo: el traslado a Nueva York se explica por el deseo de vivir conforme a sus creencias y construir una sociedad más igualitaria ('to change his way of life').",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    },
+    {
+      "number": 20,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "Nowadays Oneida is",
+      "options": [
+        {
+          "key": "A",
+          "text": "a hotel."
+        },
+        {
+          "key": "B",
+          "text": "a bath."
+        },
+        {
+          "key": "C",
+          "text": "a school."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Hoy el lugar funciona como hotel: el texto describe 'eight guest rooms in the hotel area' y el pago de 100 dólares por habitación, desayuno y recorrido.",
+        "B": "'A bath' confunde la parte con el todo: los 'private baths' son una característica de las habitaciones, no lo que el lugar es actualmente.",
+        "C": "'A school' corresponde al pasado: la biblioteca se usaba para estudiar latín, griego, álgebra y astronomía en el siglo XIX, no ahora."
+      },
+      "general_feedback": "La pregunta pide el presente ('nowadays'): el texto indica que el edificio alberga hoy un área de hotel para visitantes, y no una escuela ni un baño.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    },
+    {
+      "number": 21,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "The writer visited the place because he",
+      "options": [
+        {
+          "key": "A",
+          "text": "had particular social beliefs."
+        },
+        {
+          "key": "B",
+          "text": "had family who had lived there."
+        },
+        {
+          "key": "C",
+          "text": "had interest in historical buildings."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Las creencias sociales particulares son las de Noyes y su grupo en el siglo XIX ('their particular beliefs'), no las del autor.",
+        "B": "El autor dice que muchos visitantes llegan 'because they had relatives among those 19th century dreamers', y se incluye a sí mismo con 'like me'.",
+        "C": "El texto atribuye a otros el interés por ver el edificio ('Others just want to see for themselves...'), distinguiéndolo del motivo propio del autor."
+      },
+      "general_feedback": "Hay que distinguir la razón del autor de la de otros visitantes: él fue porque tenía parientes entre los miembros de la comunidad del siglo XIX.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    },
+    {
+      "number": 22,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "If you want to see the building,",
+      "options": [
+        {
+          "key": "A",
+          "text": "you need to pay to have a guided visit."
+        },
+        {
+          "key": "B",
+          "text": "you can join a small group of people."
+        },
+        {
+          "key": "C",
+          "text": "you will have your own map included."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Cada huésped paga 100 dólares por una habitación, un desayuno sencillo y un 'private tour around the ... building', es decir, el recorrido guiado está incluido en el pago.",
+        "B": "El 'small group of people' del texto son los fundadores que llegaron en 1848, no una modalidad para unirse a una visita.",
+        "C": "El texto no menciona mapas ni planos incluidos."
+      },
+      "general_feedback": "La información de precios y servicios ('each guest pays $100 for a big bedroom, a simple breakfast and a private tour') sostiene que para recorrer el edificio hay que pagar y que la visita es guiada.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    },
+    {
+      "number": 23,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "All visitors to the Oneida historical site",
+      "options": [
+        {
+          "key": "A",
+          "text": "have access to most parts of the house."
+        },
+        {
+          "key": "B",
+          "text": "must go to the 19th century library."
+        },
+        {
+          "key": "C",
+          "text": "are not allowed to see the 35 apartments."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El texto dice que 'the library and the building's grounds are also open to guests, as well as several of the public rooms', de modo que los visitantes acceden a buena parte de la casa.",
+        "B": "Confunde lo permitido con lo obligatorio: la biblioteca está abierta a los huéspedes, pero el texto no dice que visitarla sea obligatorio.",
+        "C": "El texto menciona que el edificio 'also contains 35 apartments', pero no prohíbe verlos; afirmar esa prohibición es agregar información que no aparece."
+      },
+      "general_feedback": "El texto presenta accesos abiertos ('open to guests'), no obligaciones ni prohibiciones: hay que distinguir lo permitido de lo obligatorio y no añadir restricciones que el artículo no menciona.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    },
+    {
+      "number": 24,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "The old library",
+      "options": [
+        {
+          "key": "A",
+          "text": "has changed a little."
+        },
+        {
+          "key": "B",
+          "text": "has remained the same."
+        },
+        {
+          "key": "C",
+          "text": "has been damaged."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Afirmar que cambió un poco contradice la expresión 'unchanged from the original construction'.",
+        "B": "La biblioteca sigue 'unchanged from the original construction' ('sin cambios'), es decir, se ha mantenido igual desde su construcción.",
+        "C": "El texto no menciona daños: '170-year-old' solo indica su antigüedad."
+      },
+      "general_feedback": "Vocabulario clave: 'unchanged' significa 'sin cambios', por lo que la biblioteca ha permanecido igual ('has remained the same') desde que fue construida.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    },
+    {
+      "number": 25,
+      "competency": "Comprensión de lectura literal e inferencial de un artículo en inglés: identificar información explícita y deducir detalles del texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDE LAS PREGUNTAS 19 A 25 DE ACUERDO CON EL SIGUIENTE TEXTO\n\nLea el artículo y luego responda las preguntas.\n\nEn las preguntas 19 - 25, marque A, B o C en su hoja de respuestas.\n\nA SOCIAL EXPERIMENT IN ONEIDA, NEW YORK\n\nIn the nineteenth century there was a village called Oneida in New York State where a \"family\" of 300 members lived together in a large beautiful house where they shared everything.\n\nA man named John Humphrey Noyes, and a small group of people moved there in 1848. They wanted a place where they could live according to their particular beliefs in their efforts to create a more equal society.\n\nToday, this place is touristic and, like me, many visitors come because they had relatives among those 19th century dreamers. Others just want to see for themselves the building where this successful social group in American history lived. “I don’t know of anywhere else where you can live in a historical place,” said the director of the Oneida site. “It’s very unusual.”\n\nThe present owners share the building with guests who stay in large comfortably furnished bedrooms with private baths. There are eight guest rooms in the hotel area, and each guest pays $100 for a big bedroom, a simple breakfast and a private tour around the 10,300-square-meter building, which also contains 35 apartments.\n\nThe library and the building’s grounds are also open to guests, as well as several of the public rooms. The 170-year-old library, unchanged from the original construction, holds a rich collection of 19th century books and magazines, which learners used to study Latin, Greek, algebra and astronomy.\n\nThis place is open for everybody and it’s worth a visit.\n\nEjemplo:\n==0. Something unusual about the Oneida village place is that==\nA. everybody slept under the same roof.\nB. people were very independent.\nC. everyone had their own room.\n==Respuesta del ejemplo: 0. A==",
+      "stimulus_type": "articulo",
+      "stem": "People at Oneida studied",
+      "options": [
+        {
+          "key": "A",
+          "text": "languages."
+        },
+        {
+          "key": "B",
+          "text": "politics."
+        },
+        {
+          "key": "C",
+          "text": "anatomy."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "En la biblioteca los estudiantes 'used to study Latin, Greek, algebra and astronomy'; el latín y el griego son lenguas, de modo que 'languages' recoge parte de lo que allí se estudiaba.",
+        "B": "La política ('politics') no aparece entre las materias mencionadas.",
+        "C": "'Anatomy' no se menciona: el texto dice 'astronomy' (astronomía), palabra de forma parecida que puede confundir."
+      },
+      "general_feedback": "La respuesta se apoya en la lista de materias de la biblioteca ('Latin, Greek, algebra and astronomy'): 'languages' corresponde a Latin y Greek, mientras 'anatomy' no aparece en el texto (solo 'astronomy').",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "parte_5",
+        "comprension_lectura"
+      ]
+    }
+  ]
+}

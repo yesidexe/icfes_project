@@ -1,0 +1,1096 @@
+{
+  "module_id": "lectura_critica",
+  "module_name": "Lectura crítica",
+  "source_pdf": "01_02_Cuadernillo_de_preguntas_Lectura_Critica-_Saber-Pro.pdf",
+  "year": 2018,
+  "kind": "cuadernillo",
+  "questions": [
+    {
+      "number": 1,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 1 Y 2 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLa medicina popular colombiana conserva una amplia serie de conocimientos empíricos sobre gran diversidad de recursos botánicos, que han sido esenciales para el cuidado de la salud. Pero, con la oficialización de la medicina a finales del siglo XIX, la creación de las primeras escuelas de medicina y de farmacia y la creación de una legislación que buscaba regular estas disciplinas, muchos de estos conocimientos fueron rechazados al igual que sus prácticas médicas. Paradójicamente, mientras la medicina oficial negaba los conocimientos populares, se servía de ellos para desarrollar muchos de los avances farmacéuticos de los que se vale la medicina oficial para sus tratamientos. Por otro lado, según la Organización Mundial de la Salud, la atención primaria en salud por parte de la medicina oficial cubre apenas a un 20 % de la población en los países en vías de desarrollo, mientras que el 80 % tiene que recurrir a otras prácticas médicas populares y lo hace en gran parte por la poca garantía de acceso y de aseguramiento de la población pobre. Lo anterior sigue generando inconformidad en quienes practican la medicina oficial pues consideran que la medicina popular no representa un conocimiento válido porque no se fundamenta en pruebas científicas y no está regulada. Sin embargo, ambas medicinas pueden llegar a ser complementarias si se estudian de manera juiciosa y se determinan cuáles de las prácticas y de los recursos botánicos usados por la medicina popular son perjudiciales y cuáles brindan alternativas de salud a las poblaciones necesitadas. De esta manera, también se promueve la inclusión, el reconocimiento y el respeto por la diversidad cultural y por los conocimientos populares.\n\nTomado y adaptado de: Prieto Gaona, Oriana. (2011). Proyecto de investigación sobre medicina popular.",
+      "stimulus_type": "texto",
+      "stem": "Según el texto, para que la atención primaria en salud, por parte de la medicina oficial, pueda atender a más del 20 % de la población, sería necesario principalmente",
+      "options": [
+        {
+          "key": "A",
+          "text": "promover sistemas de financiación adecuados y equitativos que canalicen los recursos necesarios para lograr una atención de mejor calidad y con mayor cobertura."
+        },
+        {
+          "key": "B",
+          "text": "prever el envejecimiento demográfico de la población, las estructuras familiares cambiantes, y el de los mercados de trabajo informales."
+        },
+        {
+          "key": "C",
+          "text": "respetar el derecho a los servicios de salud, el respeto a las diferencias culturales y a los principios de igualdad y de no discriminación."
+        },
+        {
+          "key": "D",
+          "text": "crear un sistema de información, con un enfoque de Derechos Humanos, que permita evaluar los avances en salud."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "El texto explica que el 80 % recurre a la medicina popular en gran parte por “la poca garantía de acceso y de aseguramiento de la población pobre”, de modo que ampliar la cobertura oficial exige financiación suficiente y equitativa.",
+        "B": "El envejecimiento demográfico, los cambios en las estructuras familiares y los mercados de trabajo informales no aparecen en el texto: son factores ajenos al problema de acceso y aseguramiento que allí se plantea.",
+        "C": "El respeto a las diferencias culturales y la no discriminación son, para la autora, consecuencias de reconocer la medicina popular, no la condición principal para que la atención oficial llegue a más población.",
+        "D": "El texto no menciona sistemas de información ni enfoques de derechos humanos para evaluar avances en salud; su propuesta es estudiar las prácticas populares y atender la falta de acceso."
+      },
+      "general_feedback": "Es una pregunta de información local: la causa que el texto atribuye al 80 % que no accede a la atención oficial es la falta de acceso y de aseguramiento de la población pobre, y de esa causa se deriva la necesidad de financiación adecuada.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_expositivo"
+      ]
+    },
+    {
+      "number": 2,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 1 Y 2 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLa medicina popular colombiana conserva una amplia serie de conocimientos empíricos sobre gran diversidad de recursos botánicos, que han sido esenciales para el cuidado de la salud. Pero, con la oficialización de la medicina a finales del siglo XIX, la creación de las primeras escuelas de medicina y de farmacia y la creación de una legislación que buscaba regular estas disciplinas, muchos de estos conocimientos fueron rechazados al igual que sus prácticas médicas. Paradójicamente, mientras la medicina oficial negaba los conocimientos populares, se servía de ellos para desarrollar muchos de los avances farmacéuticos de los que se vale la medicina oficial para sus tratamientos. Por otro lado, según la Organización Mundial de la Salud, la atención primaria en salud por parte de la medicina oficial cubre apenas a un 20 % de la población en los países en vías de desarrollo, mientras que el 80 % tiene que recurrir a otras prácticas médicas populares y lo hace en gran parte por la poca garantía de acceso y de aseguramiento de la población pobre. Lo anterior sigue generando inconformidad en quienes practican la medicina oficial pues consideran que la medicina popular no representa un conocimiento válido porque no se fundamenta en pruebas científicas y no está regulada. Sin embargo, ambas medicinas pueden llegar a ser complementarias si se estudian de manera juiciosa y se determinan cuáles de las prácticas y de los recursos botánicos usados por la medicina popular son perjudiciales y cuáles brindan alternativas de salud a las poblaciones necesitadas. De esta manera, también se promueve la inclusión, el reconocimiento y el respeto por la diversidad cultural y por los conocimientos populares.\n\nTomado y adaptado de: Prieto Gaona, Oriana. (2011). Proyecto de investigación sobre medicina popular.",
+      "stimulus_type": "texto",
+      "stem": "La promoción de estudios académicos para determinar cuáles de las prácticas usadas por la medicina popular son perjudiciales y cuáles brindan alternativas de salud implica que",
+      "options": [
+        {
+          "key": "A",
+          "text": "se prolongue la inconformidad de quienes practican la medicina oficial."
+        },
+        {
+          "key": "B",
+          "text": "se inicien procesos de regulación oficiales sobre este tipo de prácticas."
+        },
+        {
+          "key": "C",
+          "text": "se derogue la ley de que la medicina científica es la única oficial."
+        },
+        {
+          "key": "D",
+          "text": "se extienda la brecha entre la medicina química y la medicina botánica."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La inconformidad de los médicos oficiales se mantiene mientras la medicina popular siga sin pruebas científicas ni regulación; el estudio juicioso de esas prácticas apunta a resolver ese reparo, no a prolongarlo.",
+        "B": "La objeción de la medicina oficial es que la popular “no se fundamenta en pruebas científicas y no está regulada”: un estudio académico riguroso produciría esa evidencia y permitiría separar las prácticas perjudiciales de las benéficas, paso previo a regularlas.",
+        "C": "El texto menciona una legislación que buscaba regular las disciplinas médicas, pero nunca afirma que exista una ley que consagre la medicina científica como la única oficial, así que no hay nada que derogar.",
+        "D": "Es lo contrario de la postura crítica de la autora: ella sostiene que ambas medicinas “pueden llegar a ser complementarias” y que estudiarlas promueve la inclusión y el respeto por los conocimientos populares."
+      },
+      "general_feedback": "La clave está en la postura crítica de la autora: propone estudiar con rigor la medicina popular para saber qué es perjudicial y qué brinda alternativas; ese estudio responde al reparo de falta de evidencia y de regulación, de modo que implica abrir procesos oficiales de regulación.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_expositivo"
+      ]
+    },
+    {
+      "number": 3,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 3 Y 4 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nDEFENSA DE LA FIESTA BRAVA\nJorge Nacif\n\nLa fiesta de los toros es uno de los espectáculos más antiguos de la humanidad, sus primeros antecedentes datan de la antigua Grecia. Desde entonces, este juego tuvo muchos detractores. Los que están en contra de la fiesta, argumentan que se “tortura” al toro con las banderillas, y claro, que la res es muerta en el ruedo.\n\nSin embargo, creo que los opositores no entienden en lo más mínimo lo que es el toreo. La tauromaquia es, ante todo, un arte pues posee dos características fundamentales: la estética y la técnica, aunque el arte es un concepto subjetivo, casi siempre cumple con estos dos elementos. Pero el arte del toreo tiene algo más: el peligro. Decía David Silveti que el don más generoso de un artista es poner en juego la vida misma.\n\nPara los que no sepan, los puyazos que dan los picadores tienen un objetivo claro. La carne del toro se come y como esta se contamina por la adrenalina, el puyazo sirve para descongestionar al toro, mientras sangra, se va purificando. Por otra parte, la muerte del toro debe ser entendida como algo natural, toda vida termina en la muerte, la única certeza que tenemos siempre.\n\nFinalmente se habla de los derechos de los animales, bueno, esto se oye bien pero es una falacia, el término de derecho es un concepto meramente humano. Lo importante en una sociedad es garantizar los derechos de los hombres.\n\nOlé...\n\nAdaptado de: Nacif, Jorge. “Defensa de la fiesta brava”. Disponible en: http://de10.com.mx/detalle416.html",
+      "stimulus_type": "texto",
+      "stem": "En el segundo párrafo, se desvirtúa a los opositores de la tauromaquia",
+      "options": [
+        {
+          "key": "A",
+          "text": "citando la opinión de una fuente reconocida como David Silveti."
+        },
+        {
+          "key": "B",
+          "text": "denunciando su falta de comprensión del arte del toreo."
+        },
+        {
+          "key": "C",
+          "text": "alabando la forma en que se tortura al animal en el ruedo."
+        },
+        {
+          "key": "D",
+          "text": "señalando el carácter natural de la muerte del toro."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La cita de David Silveti se usa para reforzar la idea de que el arte del toreo implica peligro, no para refutar a los opositores; el autor la trae como apoyo de su propia tesis.",
+        "B": "El párrafo abre afirmando que “los opositores no entienden en lo más mínimo lo que es el toreo”: la descalificación se apoya en esa falta de comprensión de la tauromaquia como arte.",
+        "C": "El autor no alaba la tortura: explica la función que atribuye a los puyazos dentro de su defensa de la fiesta, sin celebrar el sufrimiento del animal.",
+        "D": "El argumento de que la muerte del toro es natural aparece en el tercer párrafo y sirve para justificar la muerte en el ruedo, no para desvirtuar a los opositores en el segundo."
+      },
+      "general_feedback": "Pregunta de comprensión local dentro de un texto argumentativo: se identifica con qué recurso se ataca a los opositores en el segundo párrafo, y ese recurso es señalar que no comprenden el toreo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_argumentativo"
+      ]
+    },
+    {
+      "number": 4,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 3 Y 4 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nDEFENSA DE LA FIESTA BRAVA\nJorge Nacif\n\nLa fiesta de los toros es uno de los espectáculos más antiguos de la humanidad, sus primeros antecedentes datan de la antigua Grecia. Desde entonces, este juego tuvo muchos detractores. Los que están en contra de la fiesta, argumentan que se “tortura” al toro con las banderillas, y claro, que la res es muerta en el ruedo.\n\nSin embargo, creo que los opositores no entienden en lo más mínimo lo que es el toreo. La tauromaquia es, ante todo, un arte pues posee dos características fundamentales: la estética y la técnica, aunque el arte es un concepto subjetivo, casi siempre cumple con estos dos elementos. Pero el arte del toreo tiene algo más: el peligro. Decía David Silveti que el don más generoso de un artista es poner en juego la vida misma.\n\nPara los que no sepan, los puyazos que dan los picadores tienen un objetivo claro. La carne del toro se come y como esta se contamina por la adrenalina, el puyazo sirve para descongestionar al toro, mientras sangra, se va purificando. Por otra parte, la muerte del toro debe ser entendida como algo natural, toda vida termina en la muerte, la única certeza que tenemos siempre.\n\nFinalmente se habla de los derechos de los animales, bueno, esto se oye bien pero es una falacia, el término de derecho es un concepto meramente humano. Lo importante en una sociedad es garantizar los derechos de los hombres.\n\nOlé...\n\nAdaptado de: Nacif, Jorge. “Defensa de la fiesta brava”. Disponible en: http://de10.com.mx/detalle416.html",
+      "stimulus_type": "texto",
+      "stem": "Entre las razones dadas por Jorge Nacif para sustentar su tesis, resulta una falacia",
+      "options": [
+        {
+          "key": "A",
+          "text": "decir que es un arte, pues para otras personas la tauromaquia puede no tener absolutamente nada de artístico."
+        },
+        {
+          "key": "B",
+          "text": "citar a David Silveti, pues él es un reconocido torero que evidentemente tendrá la misma opinión del autor respecto a la tauromaquia."
+        },
+        {
+          "key": "C",
+          "text": "recurrir a un referente histórico para expresar que, aunque desde los inicios de la tauromaquia ha habido detractores, nunca han logrado impedirla."
+        },
+        {
+          "key": "D",
+          "text": "indicar que el toro, como todos los seres, debe morir, porque establece una analogía entre un hecho natural y la muerte provocada."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Que otras personas no vean arte en la tauromaquia no invalida el argumento: el propio autor admite que el arte es un concepto subjetivo, así que la discrepancia de gustos no constituye una falacia.",
+        "B": "Silveti se cita como ilustración del valor que el autor atribuye al peligro, no como prueba concluyente; suponer que un torero opinará igual es una conjetura sobre intenciones, no un error lógico del argumento.",
+        "C": "El texto no dice que los detractores nunca hayan logrado impedir la fiesta: solo afirma que ha tenido opositores desde la antigua Grecia, así que la opción le atribuye algo que no sostiene.",
+        "D": "El autor pasa de un hecho natural (toda vida termina en la muerte) a justificar una muerte provocada por el ser humano en un espectáculo: esa equivalencia entre lo que ocurre por naturaleza y lo que se causa deliberadamente es la falacia."
+      },
+      "general_feedback": "Para evaluar el contenido hay que separar los argumentos discutibles pero válidos (estética, técnica, peligro) del salto lógico que convierte una verdad biológica en justificación de una muerte intencional.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_argumentativo"
+      ]
+    },
+    {
+      "number": 5,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 5 Y 6 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLA DOCTRINA TRUMAN\n\nEn su discurso de posesión como presidente de Estados Unidos el 20 de enero de 1949, Harry Truman anunció al mundo entero su concepto de “trato justo”. Un componente esencial del concepto era su llamado a Estados Unidos y al mundo para resolver los problemas de las “áreas subdesarrolladas” del globo:\n\nMás de la mitad de la población del mundo vive en condiciones cercanas a la miseria. Su alimentación es inadecuada, es víctima de la enfermedad. Su vida económica es primitiva y está estancada. Su pobreza constituye un obstáculo y una amenaza tanto para ellos como para las áreas más prósperas. Por primera vez en la historia, la humanidad posee el conocimiento y la capacidad para aliviar el sufrimiento de estas gentes… Creo que deberíamos poner a disposición de los amantes de la paz los beneficios de nuestro acervo de conocimiento técnico para ayudarlos a lograr sus aspiraciones de una vida mejor… Lo que tenemos en mente es un programa de desarrollo basado en los conceptos del trato justo y democrático… Producir más es la clave para la paz y la prosperidad. Y la clave para producir más es una aplicación mayor y más vigorosa del conocimiento técnico y científico moderno (Truman, 1964).\n\nLa doctrina Truman inició una nueva era en la comprensión y el manejo de los asuntos mundiales, en particular de aquellos que se referían a los países económicamente menos avanzados. El propósito era bastante ambicioso: crear las condiciones necesarias para reproducir en todo el mundo los rasgos característicos de las sociedades avanzadas de la época: altos niveles de industrialización y urbanización, tecnificación de la agricultura, rápido crecimiento de la producción material y los niveles de vida, y adopción generalizada de la educación y los valores culturales modernos. En concepto de Truman, el capital, la ciencia y la tecnología eran los principales componentes que harían posible tal revolución masiva. Solo así el sueño americano de paz y abundancia podría extenderse a todos los pueblos del planeta.\n\nLa invención del Tercer Mundo. Construcción y deconstrucción del desarrollo (Introducción). Arturo Escobar",
+      "stimulus_type": "texto",
+      "stem": "De acuerdo con Arturo Escobar, el propósito de la doctrina Truman era",
+      "options": [
+        {
+          "key": "A",
+          "text": "crear condiciones para reproducir en todo el mundo los rasgos característicos de las sociedades avanzadas."
+        },
+        {
+          "key": "B",
+          "text": "adoptar, en el primer mundo, el sueño americano de paz y abundancia, la educación y los valores culturales modernos."
+        },
+        {
+          "key": "C",
+          "text": "iniciar una nueva era en la comprensión y manejo de los asuntos de los países económicamente más avanzados."
+        },
+        {
+          "key": "D",
+          "text": "generar altos niveles de industrialización y urbanización, tecnificando la agricultura de los países desarrollados."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Escobar escribe que el propósito era “crear las condiciones necesarias para reproducir en todo el mundo los rasgos característicos de las sociedades avanzadas de la época”, y la opción recoge esa formulación.",
+        "B": "El texto dice que el sueño americano de paz y abundancia “podría extenderse a todos los pueblos del planeta”, no que el primer mundo adoptara la educación y los valores culturales modernos.",
+        "C": "La nueva era se refiere a los asuntos de los países “económicamente menos avanzados”; la opción cambia el destinatario y habla de los más avanzados.",
+        "D": "La industrialización, la urbanización y la tecnificación agrícola son rasgos que se querían reproducir en las áreas subdesarrolladas, no logros que la doctrina buscara para los países desarrollados."
+      },
+      "general_feedback": "Pregunta de información local: basta ubicar la oración en la que Escobar enuncia el propósito y verificar a quién van dirigidas las transformaciones (al mundo entero y, en particular, a los países menos avanzados).",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_expositivo"
+      ]
+    },
+    {
+      "number": 6,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 5 Y 6 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLA DOCTRINA TRUMAN\n\nEn su discurso de posesión como presidente de Estados Unidos el 20 de enero de 1949, Harry Truman anunció al mundo entero su concepto de “trato justo”. Un componente esencial del concepto era su llamado a Estados Unidos y al mundo para resolver los problemas de las “áreas subdesarrolladas” del globo:\n\nMás de la mitad de la población del mundo vive en condiciones cercanas a la miseria. Su alimentación es inadecuada, es víctima de la enfermedad. Su vida económica es primitiva y está estancada. Su pobreza constituye un obstáculo y una amenaza tanto para ellos como para las áreas más prósperas. Por primera vez en la historia, la humanidad posee el conocimiento y la capacidad para aliviar el sufrimiento de estas gentes… Creo que deberíamos poner a disposición de los amantes de la paz los beneficios de nuestro acervo de conocimiento técnico para ayudarlos a lograr sus aspiraciones de una vida mejor… Lo que tenemos en mente es un programa de desarrollo basado en los conceptos del trato justo y democrático… Producir más es la clave para la paz y la prosperidad. Y la clave para producir más es una aplicación mayor y más vigorosa del conocimiento técnico y científico moderno (Truman, 1964).\n\nLa doctrina Truman inició una nueva era en la comprensión y el manejo de los asuntos mundiales, en particular de aquellos que se referían a los países económicamente menos avanzados. El propósito era bastante ambicioso: crear las condiciones necesarias para reproducir en todo el mundo los rasgos característicos de las sociedades avanzadas de la época: altos niveles de industrialización y urbanización, tecnificación de la agricultura, rápido crecimiento de la producción material y los niveles de vida, y adopción generalizada de la educación y los valores culturales modernos. En concepto de Truman, el capital, la ciencia y la tecnología eran los principales componentes que harían posible tal revolución masiva. Solo así el sueño americano de paz y abundancia podría extenderse a todos los pueblos del planeta.\n\nLa invención del Tercer Mundo. Construcción y deconstrucción del desarrollo (Introducción). Arturo Escobar",
+      "stimulus_type": "texto",
+      "stem": "Para alcanzar los propósitos de la doctrina, Harry Truman proponía como estrategia",
+      "options": [
+        {
+          "key": "A",
+          "text": "elevar los niveles de industrialización y urbanización."
+        },
+        {
+          "key": "B",
+          "text": "tratar equitativamente a todas las naciones y a todos los pueblos del planeta."
+        },
+        {
+          "key": "C",
+          "text": "producir más fortaleciendo la alianza entre capital, ciencia y tecnología."
+        },
+        {
+          "key": "D",
+          "text": "mitigar las condiciones de pobreza, hambre y miseria en todas las áreas del globo."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "Elevar la industrialización y la urbanización son resultados que la doctrina esperaba alcanzar, no la estrategia que Truman propone para lograrlos.",
+        "B": "El “trato justo” da nombre al programa, pero el texto no plantea como estrategia un trato equitativo entre naciones y pueblos: su propuesta es técnica y económica.",
+        "C": "En el discurso, “producir más es la clave para la paz y la prosperidad” y la clave para producir más es aplicar el conocimiento técnico y científico; Escobar añade que el capital, la ciencia y la tecnología eran los componentes de esa revolución.",
+        "D": "Mitigar la pobreza, el hambre y la miseria es el diagnóstico que Truman describe, no el medio que propone para resolverlo."
+      },
+      "general_feedback": "Conviene separar tres planos del texto: el problema (miseria y estancamiento), la meta (reproducir los rasgos de las sociedades avanzadas) y los medios (capital, ciencia y tecnología aplicados a producir más).",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_expositivo"
+      ]
+    },
+    {
+      "number": 7,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LA PREGUNTA 7 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nRecientemente, Isabel se convirtió en madrastra de Felipe. Ella acaba de estrellar accidentalmente la bicicleta de Felipe porque él la dejó a la entrada del garaje. Felipe entra en la cocina con la llanta trasera de su bicicleta doblada.\n\nFelipe: Te anotaste un punto. ¡Gracias por dejarme sin bicicleta!\nIsabel: ¿Y cómo querías que la viera?\nFelipe: ¡Pues usando el espejo retrovisor, así se hace!\nIsabel: Perdón, pero escuché a tu padre decirte que dejaras tu bicicleta lejos.\nFelipe: Ah.\nSe desploma en una silla y se sienta con la cabeza inclinada.\nIsabel: Bueno, y ¿cómo te fue en el colegio hoy?\nElla le pasa una gaseosa.\nFelipe hace ruido de desprecio.\nIsabel: ¿Hiciste educación física hoy?\nFelipe: No.\nIsabel: Entonces, apuesto a que tuviste matemáticas.\nFelipe: Sí. ¿Y qué?\nIsabel: ¿Y qué hiciste…?\nEn este momento entra el padre de Felipe.\nFelipe: (Sosteniendo su llanta doblada en las manos). ¡Mira lo que ella hizo!\nPadre: En primer lugar, por favor, no le digas a Isabel “ella”. Eso es muy grosero. En segundo lugar, te he dicho que no dejes tu bicicleta a la entrada del garaje. No me sorprende que eso haya pasado.\nFelipe: ¿Por qué siempre me echan la culpa? ¿Por qué no le dices a ella que tenga más cuidado? ¡Ella… Isabel me tiene que comprar una nueva!\nPadre: ¡Por nada del mundo! Puedes empezar a ahorrar para comprar una y a lo mejor la cuidarás más cuando la compres con tu propio dinero.\nFelipe: Te advierto, me voy a ir de la casa apenas tenga la edad para hacerlo. ¡Eres la persona más tacaña que haya conocido!\nSe va dando un portazo.",
+      "stimulus_type": "caso",
+      "stem": "La bicicleta averiada le da a Felipe una oportunidad de",
+      "options": [
+        {
+          "key": "A",
+          "text": "insultar a su padre."
+        },
+        {
+          "key": "B",
+          "text": "buscar el apoyo de su padre."
+        },
+        {
+          "key": "C",
+          "text": "mostrar su resentimiento contra Isabel."
+        },
+        {
+          "key": "D",
+          "text": "demostrarle a Isabel que él es casi un adulto."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El insulto a su padre (“la persona más tacaña”) aparece al final y es una reacción a que este se niega a comprar la bicicleta; no es lo que el accidente le permite hacer.",
+        "B": "Felipe se queja ante su padre y le pide que reprenda a Isabel, pero no obtiene apoyo: el padre le reprocha el trato hacia ella y le niega el dinero, de modo que la escena no se resuelve en una alianza con él.",
+        "C": "El resentimiento hacia la madrastra ya estaba desde el saludo (“Te anotaste un punto”), y la llanta doblada le sirve para exhibirlo ante el padre con el gesto acusatorio “¡Mira lo que ella hizo!”.",
+        "D": "La amenaza de irse de la casa cuando tenga edad es un reproche al padre y no demuestra madurez; la bicicleta no se usa para mostrarse casi adulto."
+      },
+      "general_feedback": "En un texto dialogado hay que leer la intención que se esconde tras el objeto: la bicicleta averiada funciona como excusa para que Felipe exprese su rechazo hacia Isabel.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "dialogo",
+        "caso"
+      ]
+    },
+    {
+      "number": 8,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 8 Y 9 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nEl siguiente pasaje es tomado de una novela ambientada en la década de 1930. David y su esposa, Helena, han estado viviendo en una urbanización nueva, La Arboleda. David es el que habla en el pasaje.\n\nCuando regresé a La Arboleda descargué el pequeño árbol a la entrada cerca de la puerta principal y me dirigí a la cocina, y Helena dijo: “David, ¿dónde diablos has estado? No me dijiste que ibas a salir. Pensé que aún estabas trabajando en el techo cuando te llamé para que tomaras una taza de té”.\n\n- “Me fui y compré un árbol”, le dije.\n- “¿Un árbol?”\n“Un árbol para el jardín. Fui a los viveros de La Siembra Verde. Solamente costó seis chelines”, agregué orgullosamente.\n“‘¡Maravilloso, David!” exclamó ella. “¿Dónde está?”\n- “Afuera, a la entrada. Ven a verlo”.\nSu expresión cambió cuando lo vio, y tengo que admitir que se veía más bien sucio, débil y gris con sus raíces apretadas como un nudo de estopa mojada sin forma.\n- “Sí, pero ¿qué es?” preguntó ella. “Parece un árbol de caucho”.\n- “Es un árbol de caucho. Caucho de azúcar”.\n- “¡Oh!”, dijo ella, y por unos cuantos segundos se quedó en blanco, y luego dijo: “¿Dónde vas a ponerlo?, es decir, ¿dónde quieres que crezca?”\n- “Allá”. Le señalé. “¡Justo allá, en toda la mitad del jardín!”\n- “iOh!”\n- “¿Por qué solo dices: ‘iOh!’?”\n- “Por nada… Es decir, si va a quedar allá, justo en la mitad de todo, yo hubiera pensado en algo más pequeño, o incluso… “\n- “¿Qué tiene de malo el árbol de caucho?”\n- “Bueno, si quieres saberlo, querido, personalmente creo que son más bien ordinarios. Son tan monótonos, David. Honestamente prefiero algo decorativo, especialmente para allá, justo en el frente de la casa, algo como arbustos con buena floración, o camelias, o celindas. Lo que se vería hermoso, sería uno de esos arces japoneses enanos.”\n- “¡Ni se te ocurra, querida! ¡No quiero nada enano! Yo quiero un árbol. ¡Un árbol de verdad! ¿Te das cuenta?”, le dije, “no hay ni un solo árbol en toda esta maldita calle, quizás ni siquiera en la ciudad”.",
+      "stimulus_type": "texto",
+      "stem": "Cuando Helena está discutiendo con David, ella",
+      "options": [
+        {
+          "key": "A",
+          "text": "enfatiza sus puntos de vista."
+        },
+        {
+          "key": "B",
+          "text": "indaga por los intereses del otro."
+        },
+        {
+          "key": "C",
+          "text": "se concentra en la búsqueda de un acuerdo."
+        },
+        {
+          "key": "D",
+          "text": "convierte la discusión en un ataque personal."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "Helena no negocia: expone su gusto con énfasis y en primera persona (“personalmente creo que son más bien ordinarios”, “Honestamente prefiero algo decorativo”) y defiende su propuesta para el jardín.",
+        "B": "Sí pregunta dónde quiere plantarlo, pero la pregunta sirve de entrada a su propia propuesta (“yo hubiera pensado en algo más pequeño”): no indaga por los intereses de David.",
+        "C": "Ofrece alternativas decorativas, pero mantiene su criterio como el válido y no cede; el intercambio termina con el rechazo de David a los arces enanos.",
+        "D": "Critica al árbol (ordinario, monótono), no a David: en sus intervenciones no hay descalificación personal."
+      },
+      "general_feedback": "La pregunta apunta al sentido global del fragmento: hay que caracterizar la intervención de Helena por cómo formula sus opiniones, no por un enunciado aislado.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_narrativo"
+      ]
+    },
+    {
+      "number": 9,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 8 Y 9 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nEl siguiente pasaje es tomado de una novela ambientada en la década de 1930. David y su esposa, Helena, han estado viviendo en una urbanización nueva, La Arboleda. David es el que habla en el pasaje.\n\nCuando regresé a La Arboleda descargué el pequeño árbol a la entrada cerca de la puerta principal y me dirigí a la cocina, y Helena dijo: “David, ¿dónde diablos has estado? No me dijiste que ibas a salir. Pensé que aún estabas trabajando en el techo cuando te llamé para que tomaras una taza de té”.\n\n- “Me fui y compré un árbol”, le dije.\n- “¿Un árbol?”\n“Un árbol para el jardín. Fui a los viveros de La Siembra Verde. Solamente costó seis chelines”, agregué orgullosamente.\n“‘¡Maravilloso, David!” exclamó ella. “¿Dónde está?”\n- “Afuera, a la entrada. Ven a verlo”.\nSu expresión cambió cuando lo vio, y tengo que admitir que se veía más bien sucio, débil y gris con sus raíces apretadas como un nudo de estopa mojada sin forma.\n- “Sí, pero ¿qué es?” preguntó ella. “Parece un árbol de caucho”.\n- “Es un árbol de caucho. Caucho de azúcar”.\n- “¡Oh!”, dijo ella, y por unos cuantos segundos se quedó en blanco, y luego dijo: “¿Dónde vas a ponerlo?, es decir, ¿dónde quieres que crezca?”\n- “Allá”. Le señalé. “¡Justo allá, en toda la mitad del jardín!”\n- “iOh!”\n- “¿Por qué solo dices: ‘iOh!’?”\n- “Por nada… Es decir, si va a quedar allá, justo en la mitad de todo, yo hubiera pensado en algo más pequeño, o incluso… “\n- “¿Qué tiene de malo el árbol de caucho?”\n- “Bueno, si quieres saberlo, querido, personalmente creo que son más bien ordinarios. Son tan monótonos, David. Honestamente prefiero algo decorativo, especialmente para allá, justo en el frente de la casa, algo como arbustos con buena floración, o camelias, o celindas. Lo que se vería hermoso, sería uno de esos arces japoneses enanos.”\n- “¡Ni se te ocurra, querida! ¡No quiero nada enano! Yo quiero un árbol. ¡Un árbol de verdad! ¿Te das cuenta?”, le dije, “no hay ni un solo árbol en toda esta maldita calle, quizás ni siquiera en la ciudad”.",
+      "stimulus_type": "texto",
+      "stem": "Helena cambió su expresión porque",
+      "options": [
+        {
+          "key": "A",
+          "text": "David compró un árbol."
+        },
+        {
+          "key": "B",
+          "text": "el árbol le pareció costoso."
+        },
+        {
+          "key": "C",
+          "text": "el árbol no tenía la mejor apariencia."
+        },
+        {
+          "key": "D",
+          "text": "David quería sembrar el árbol en el jardín."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "La noticia de la compra provoca una reacción positiva (“¡Maravilloso, David!”); el cambio de expresión ocurre después, cuando ve el árbol.",
+        "B": "El árbol costó seis chelines y David lo dice con orgullo; ningún personaje lo considera costoso.",
+        "C": "El narrador cuenta que la expresión de Helena cambió cuando lo vio y admite que el árbol se veía “más bien sucio, débil y gris”, con las raíces apretadas como un nudo de estopa.",
+        "D": "El lugar donde plantarlo se discute más adelante, cuando Helena pregunta dónde quiere que crezca; el gesto de desagrado es anterior y responde al aspecto del árbol."
+      },
+      "general_feedback": "Es una pregunta de información local: hay que ubicar el momento exacto del cambio de expresión y la causa que el propio narrador señala justo después.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_narrativo"
+      ]
+    },
+    {
+      "number": 10,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 10 Y 11 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nCon los envases de Tetra Pak te llevas a casa lo más natural.\nLos envases de Tetra Pak están fabricados con una materia prima natural renovable y reciclable -papel- y no dejan pasar NI LA LUZ NI EL AIRE. Por eso los alimentos se conservan en óptimas condiciones y mantienen todo su sabor, vitaminas y propiedades intactas hasta el momento de su consumo.\n\nTomado de: http://www.marketingnews.es/gran-consumo/noticia/1039285028005/tetra-pak-anuncia-primera-vez-propios-envases.1.html",
+      "stimulus_type": "afiche",
+      "stem": "El mensaje que el publicista quiso enviar al poner una vaca y referirse al envase de Tetra Pak se podría enunciar así:",
+      "options": [
+        {
+          "key": "A",
+          "text": "“Proteja el planeta utilizando envases reciclables y renovables”."
+        },
+        {
+          "key": "B",
+          "text": "“Lleve la leche con la frescura que tiene en su envase natural”."
+        },
+        {
+          "key": "C",
+          "text": "“Mantenga por más tiempo sus alimentos en óptimas condiciones”."
+        },
+        {
+          "key": "D",
+          "text": "“Protéjase de la luz y del aire utilizando materias primas recicladas”."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El aviso menciona que el papel es renovable y reciclable, pero la vaca no comunica protección del planeta: comunica naturalidad y frescura del producto.",
+        "B": "La vaca dentro del carrito, junto al eslogan “te llevas a casa lo más natural”, asocia el envase con el recipiente natural de la leche: el producto llega con la frescura de su envase original.",
+        "C": "La conservación en óptimas condiciones es el argumento del texto, pero no es lo que aporta la vaca: esa figura apunta a lo natural, no a la duración.",
+        "D": "Mezcla dos ideas y las altera: el envase protege al alimento, no a la persona, y la condición de reciclable no tiene relación con que la luz y el aire no pasen."
+      },
+      "general_feedback": "En publicidad el mensaje surge de la combinación de imagen y texto: la vaca refuerza el eslogan de lo natural y sugiere que la leche conserva la frescura de su envase de origen.",
+      "figure": "figures/lectura_critica_q10.png",
+      "figure_page": 10,
+      "figure_bbox": [
+        183.7,
+        106.9,
+        459.2,
+        457.8
+      ],
+      "tags": [
+        "afiche",
+        "publicidad"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Texto discontinuo y lenguaje publicitario",
+        "body": "En un anuncio publicitario (texto discontinuo), la imagen y el eslogan construyen un significado conjunto: la metáfora visual refuerza la promesa central del producto."
+      }
+    },
+    {
+      "number": 11,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 10 Y 11 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nCon los envases de Tetra Pak te llevas a casa lo más natural.\nLos envases de Tetra Pak están fabricados con una materia prima natural renovable y reciclable -papel- y no dejan pasar NI LA LUZ NI EL AIRE. Por eso los alimentos se conservan en óptimas condiciones y mantienen todo su sabor, vitaminas y propiedades intactas hasta el momento de su consumo.\n\nTomado de: http://www.marketingnews.es/gran-consumo/noticia/1039285028005/tetra-pak-anuncia-primera-vez-propios-envases.1.html",
+      "stimulus_type": "afiche",
+      "stem": "Considere el siguiente enunciado: “Los envases de Tetra Pak están fabricados con una materia prima natural renovable y reciclable ‒papel‒ y no dejan pasar NI LA LUZ NI EL AIRE. Por eso los alimentos se conservan en óptimas condiciones y mantienen todo su sabor, vitaminas y propiedades intactas hasta el momento de su consumo” Este texto induce al lector a pensar que erróneamente",
+      "options": [
+        {
+          "key": "A",
+          "text": "los alimentos no se conservarán frescos, si no se utilizan envases Tetra Pak."
+        },
+        {
+          "key": "B",
+          "text": "como el Tetra Pak está hecho con materiales reciclables, no deja pasar la luz ni el aire."
+        },
+        {
+          "key": "C",
+          "text": "ya que los productos son envasados en Tetra Pak, tienen una duración ilimitada."
+        },
+        {
+          "key": "D",
+          "text": "los envases que conservan los alimentos y el ambiente son los Tetra Pak."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El texto afirma que con este envase los alimentos se conservan bien, pero no sostiene que sin él se dañen; atribuirle esa amenaza va más allá de lo escrito.",
+        "B": "La oración junta dos propiedades independientes —estar hecha de papel reciclable y no dejar pasar la luz ni el aire— y sugiere que la segunda se debe a la primera; el texto no demuestra esa relación causal.",
+        "C": "No se habla de duración ilimitada: se dice que las propiedades se mantienen intactas “hasta el momento de su consumo”, sin prometer un plazo indefinido.",
+        "D": "El texto solo dice que el material es renovable y reciclable; no afirma que estos envases protejan el ambiente, así que esa confusión no proviene de la frase citada."
+      },
+      "general_feedback": "El error que induce el aviso está en la causalidad: presentar en una misma oración el material reciclable y la barrera contra la luz y el aire hace pensar que lo uno explica lo otro.",
+      "figure": "figures/lectura_critica_q10.png",
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "afiche",
+        "publicidad"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Falsa causalidad en textos argumentativos o publicitarios",
+        "body": "Yuxtaponer dos hechos verdaderos con conectores causales («por eso») puede inducir al lector a creer que uno es causa del otro aunque sean propiedades independientes."
+      }
+    },
+    {
+      "number": 12,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LA PREGUNTA 12 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nHistorieta (tira cómica) de seis viñetas: ver la figura adjunta.",
+      "stimulus_type": "historieta",
+      "stem": "Mafalda le da a la tortuga el nombre “Burocracia” con el propósito de destacar que la burocracia es",
+      "options": [
+        {
+          "key": "A",
+          "text": "silenciosa y tranquila en su comportamiento."
+        },
+        {
+          "key": "B",
+          "text": "tímida para relacionarse con personas desconocidas."
+        },
+        {
+          "key": "C",
+          "text": "organizada para administrar su tiempo y el de los demás."
+        },
+        {
+          "key": "D",
+          "text": "caprichosa en la organización de los horarios."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "La tortuga es silenciosa, pero el nombre no se explica por su tranquilidad: en la tira Mafalda se queja de los horarios, no del silencio del animal.",
+        "B": "La timidez no es el rasgo que se destaca; lo que provoca el comentario es que hoy no se puede ver, que será mañana y que no hay hora definida.",
+        "C": "Es lo contrario de lo que muestra la historieta: la cita se aplaza y la protagonista admite que no sabría informar un horario, es decir, no hay una organización clara del tiempo.",
+        "D": "La visita se posterga sin explicación y sin hora (“tendrá que ser mañana”, “muy bien no sabría informarte”), de modo que el nombre alude a una burocracia que maneja los tiempos de manera arbitraria."
+      },
+      "general_feedback": "En la historieta el nombre es una crítica: la tortuga se comporta como una oficina que decide cuándo atiende y nunca informa con precisión, y eso es lo que Mafalda quiere destacar con “Burocracia”.",
+      "figure": "figures/lectura_critica_q12.png",
+      "figure_page": 11,
+      "figure_bbox": [
+        189.7,
+        111.4,
+        417.9,
+        380.9
+      ],
+      "tags": [
+        "historieta"
+      ]
+    },
+    {
+      "number": 13,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LA PREGUNTA 13 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nEN CONTRA (Y A FAVOR) DE LAS CORRIDAS\nPor: Héctor Abad Faciolince\n\nEstoy en contra de las corridas de toros, pero también en contra de su prohibición. Si uno acepta que una mayoría puede prohibir los toros por compasión animal, tendrá que aceptar que un día otra mayoría prohíba a todos los ciudadanos matar animales para comer carne.\n\nLa tolerancia consiste en no prohibir lo que no nos gusta. Tolero las peleas de boxeo o la prostitución: no me gustan, pero tampoco las prohibiría. El argumento más fuerte de los antitaurinos es que en las corridas se tortura a muerte a un animal. No pongo en duda que el animal sufre horriblemente. Pongo en duda la consciencia plena de ese dolor, porque no sabemos cómo funciona la mente animal. Es una hipocresía discurrir contra las corridas de toros por la mañana y al mediodía comerse un sanguinolento filete de res. Me dirán: ese lomito no se lo obtuvo con tortura. ¿Cómo saben? Los criamos para montarlos o para comerlos. Olvidar esto es hipocresía. No voy a corridas. Me parecen un espectáculo primitivo. Quizás en eso consiste su encanto y su horror. Pero soy carnívoro. No veo que haya acuerdo entre las personas sensatas y morales sobre si las corridas deban prohibirse o no.\n\nTomado y adaptado de: Elespectador.com",
+      "stimulus_type": "texto",
+      "stem": "De las siguientes ideas, la que se opone a la idea central defendida por el autor es:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Las corridas de toros deben prohibirse."
+        },
+        {
+          "key": "B",
+          "text": "Las fiestas taurinas son rituales de tortura."
+        },
+        {
+          "key": "C",
+          "text": "La crianza de animales es una acción hipócrita."
+        },
+        {
+          "key": "D",
+          "text": "La tolerancia es el medio para superar el desacuerdo."
+        }
+      ],
+      "correct": "A",
+      "option_feedback": {
+        "A": "La tesis del autor es la tolerancia: está en contra de las corridas, pero también en contra de prohibirlas; por eso la idea de que deben prohibirse es la que se opone a su posición central.",
+        "B": "Que en las corridas se torture al animal es el argumento de los antitaurinos que el autor reconoce en parte (“No pongo en duda que el animal sufre horriblemente”), y no contradice su tesis sobre la prohibición.",
+        "C": "La hipocresía que el autor denuncia es la de quienes se escandalizan por las corridas y comen carne; no afirma que criar animales sea en sí mismo hipócrita.",
+        "D": "La tolerancia como forma de convivir con lo que no gusta es justamente la idea que el autor defiende, no una idea que se le oponga."
+      },
+      "general_feedback": "Para identificar la idea contraria hay que fijar primero la tesis del autor (no prohibir lo que no gusta) y buscar después el enunciado que la niega de manera directa.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_argumentativo"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: ¿Qué es la antítesis de una tesis?",
+        "body": "La antítesis es la proposición que niega directamente la tesis central defendida por el autor. No es una idea parecida ni un ejemplo secundario: si la tesis afirma A, la antítesis sostiene no-A."
+      }
+    },
+    {
+      "number": 14,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LA PREGUNTA 14 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nEL CONSUMIDOR DEL “AJUSTE”\n\nLuis Enrique Alonso, autor español reconocido por sus estudios sociológicos sobre el nuevo consumidor, afirma que los consumidores del cambio del milenio superaron la llamada cultura light posmoderna y que hoy estamos frente al consumidor del ajuste; uno con fuerte tendencia a la personalización de las referencias y la individualización de los argumentos en las presentaciones de la identidad en la vida cotidiana. Dice, además, que la cultura de masas se ha vuelto más selectiva y el consumo se convierte en testigo de la afirmación de la personalidad, siguiendo pautas no tanto de adhesión a macrogrupos abstractos e indiferenciados, como a círculos, relatos y símbolos fuertemente particularistas.\n\nEse nuevo consumidor socializado exige y escoge con mayor libertad e inteligencia, es una mezcla de convicción, impulso de compra y reflexión; su compra está determinada por las percepciones, las representaciones y los valores que conforman su estilo de vida, su ámbito privado y este en razón de su pertenencia a un grupo que legitima su actuar.\n\nBien decía Mattelart que “la era de la mencionada sociedad de la información es también la de la producción de estados mentales”. Y es que este consumidor, compra y consume de acuerdo con su estado mental. Por eso, cada día con más fuerza, es necesario alcanzar a este consumidor en su cotidianidad y sorprenderlo no solo con la fuerza del mensaje sino con la novedad del medio: altas dosis de sorpresa y sentido de oportunidad. Lo ingenioso son los nuevos canales, las formas de entrometerse en su cotidianidad, generando percepciones favorables, amigables, positivas. Hoy la producción de “estados mentales” es garantía de posicionamiento, de recordación, de percepciones acordes al producto y la marca; porque en definitiva las personas no actúan por lo que oyen, sino por lo que “ven” en su imaginación cuando oyen, como lo dice Santiago Rodríguez, “la palabra mar no ahoga a nadie. El concepto que lleva dentro, sí”.\n\nAdaptado de www.revistapym.com.co/Nohra Ramírez Herrera. Publicado el 3 de agosto del 2011.",
+      "stimulus_type": "texto",
+      "stem": "La afirmación “La era de la mencionada sociedad de la información es también la de la producción de estados mentales” es",
+      "options": [
+        {
+          "key": "A",
+          "text": "una conclusión a la que llega la autora del texto después de reconocer que hay un nuevo tipo de consumidor."
+        },
+        {
+          "key": "B",
+          "text": "una idea que se supone verdadera así no se planteen evidencias para comprobarla."
+        },
+        {
+          "key": "C",
+          "text": "una inferencia que resulta de relacionar las ideas del texto con la imagen del consumidor de la cultura light."
+        },
+        {
+          "key": "D",
+          "text": "un argumento sustentado desde el concepto de sociedad de la información asumido en el texto."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La frase no es una conclusión de la autora: se presenta como cita de Mattelart (“Bien decía Mattelart que…”) y sirve de apoyo a lo que sigue.",
+        "B": "La afirmación se introduce como sentencia de autoridad y opera como punto de partida del argumento: no se aportan datos ni pruebas que la respalden, se asume verdadera.",
+        "C": "El consumidor de la cultura light es, según el texto, el que fue superado; la cita se refiere a la sociedad de la información y a los estados mentales, no se infiere de esa imagen previa.",
+        "D": "El texto no desarrolla ni define el concepto de sociedad de la información: solo lo menciona dentro de la cita, así que no puede ser un argumento sustentado en ese concepto."
+      },
+      "general_feedback": "La pregunta evalúa el contenido del texto: hay que distinguir una idea asumida como premisa (la cita de autoridad) de una conclusión o de un argumento construido con evidencia.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_expositivo"
+      ]
+    },
+    {
+      "number": 15,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LA PREGUNTA 15 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nWendy, Valérie y todas las demás\n\nA finales de 2000, Wendy, una adolescente hondureña, fue violada en grupo por pandilleros de la Mara Salvatrucha. Tras el ritual conocido como “el trencito”, los mareros decidieron hacer negocio y corrieron la voz de que cobraban cincuenta lempiras a quien quisiera tener relaciones con la muchacha.\n\nEl pasado diciembre la policía detuvo en Málaga a una rumana que había firmado un contrato para vender sus dos hijas a unos proxenetas. Por 5.000 euros aceptó que fueran llevadas a España a prostituirse.\n\nLuisa, universitaria bogotana, empezó en un videochat. Le pagaban por desnudarse ante la cámara. De allí pasó a concertar citas vía celular y ya con clientes se enroló en un lujoso burdel: “Si estoy con un man que me gusta porque sí, ¿por qué no voy a estar con otro por plata?”. (…)\n\nLa Valeska vive en función de la plata. Ejerce la prostitución desde los 17 años, cuando aburrida del maltrato de su padre dejó la comodidad del barrio Laureles para ofrecerse en Bogotá. (…)\n\nPoca gente pasa el umbral, pero son varias las vías para llegar al sexo pago. A pesar de esta verdad de a puño, muchos se resisten a la evidencia disponible y enfatizan una doctrina cada vez más terca e improcedente para la prevención: la prostitución siempre es forzada. Sin embargo, ¿cuántas personas venden su cuerpo empujadas por la miseria, cuántas obligadas por proxenetas, cuántas seducidas y abandonadas, cuántas huyendo del abuso, cuántas por morbo o curiosidad, cuántas por arribistas, cuántas por la adrenalina, cuántas por hipersexuales? ¿Cuántas Wendys por cada Valeska o cada Luisa? Nadie sabe, las respuestas no son obvias e incluso la disponibilidad de testimonios puede estar sesgada. Además de los antecedentes familiares o las experiencias individuales, el entorno y la época influyen.\n\nEn Colombia, aunque tenemos indicios de que el negocio de las prepagos está en franca expansión, no conocemos el tamaño de la actividad ni su composición. Nadie comprende bien por qué se inician, por qué se mantienen o por qué dejan la actividad, y cada vez es mayor la influencia de quienes no están interesados en que se sepa.\n\nLa industria del rescate es ya una poderosa alianza multinacional de burócratas, periodistas y oenegés (ONG) que logró simplificar hasta el absurdo el diagnóstico, demostrando de paso que no solo tiene más prejuicios que la Iglesia, los viejos criminólogos o los médicos higienistas sino que carece de cualquier vocación para entender lo que ocurre, lo que piensan o lo que quieren las víctimas. Esa alianza pretende intervenir un mercado sobre el que se sabe no solo poco, sino cada vez menos. (…)\n\n“No me arrepiento absolutamente de nada”, dice una prostituta. Los momentos en el burdel “fueron unos de los mejores de mi vida, por el simple hecho de haber conocido a Giovanni y haber encontrado esa mujer nueva que soy ahora… Utilizar el sexo como medio para encontrar lo que todo el mundo busca: reconocimiento, placer, autoestima y, en definitiva, amor y cariño... ¿Qué hay de patológico en eso?”.\n\nRubio, M. (2012, junio). Wendy, Valérie y todas las demás. El malpensante, vol. 131.\nTomado y adaptado de: http://www.elmalpensante.com/index.php?doc=display_contenido&id=2573",
+      "stimulus_type": "texto",
+      "stem": "La afirmación de Luisa, “Si estoy con un man que me gusta porque sí, ¿por qué no voy a estar con otro por plata?”, implica que ella",
+      "options": [
+        {
+          "key": "A",
+          "text": "toma decisiones dentro de las normas de una comunidad."
+        },
+        {
+          "key": "B",
+          "text": "no le da más importancia a los sentimientos que al dinero."
+        },
+        {
+          "key": "C",
+          "text": "gusta de los hombres que tienen dinero."
+        },
+        {
+          "key": "D",
+          "text": "la opinión de los demás es importante a la hora de tomar decisiones."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La frase no invoca normas ni la aprobación de una comunidad: compara dos situaciones desde su propio criterio. La pertenencia a un grupo legitimador es una tesis del autor sobre el consumidor, no lo que dice Luisa.",
+        "B": "Luisa pone en el mismo plano estar con alguien que le gusta “porque sí” y estar con otro “por plata”: el dinero funciona como un motivo equiparable al gusto, sin dar más peso a los sentimientos.",
+        "C": "La afirmación no dice que le atraigan los hombres con dinero, sino que el dinero puede ser razón suficiente para estar con alguien, con independencia del atractivo.",
+        "D": "La opinión de los demás no aparece en la frase: la decisión se presenta como una elección personal entre dos motivos."
+      },
+      "general_feedback": "Se trata de una inferencia sobre una voz del texto: hay que reconstruir la comparación que hace Luisa y ver qué concluye sobre el peso del dinero frente al gusto.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_argumentativo"
+      ]
+    },
+    {
+      "number": 16,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 16 A 19 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLa Justicia es en primer lugar una cualidad posible, pero no necesaria, de un orden social que regula las relaciones mutuas entre los hombres. Sólo secundariamente es una virtud humana, ya que un hombre es justo sólo si su conducta se adecúa a las normas de un orden social supuestamente justo. Pero ¿qué significa decir que un orden social es justo? Significa que este orden social regula la conducta de los hombres de un modo satisfactorio para todos, es decir, que todos los hombres encuentran en él la felicidad. La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana.\n\nEs una finalidad que el hombre no puede encontrar por sí mismo y por ello la busca en la sociedad. La Justicia es la felicidad social, garantizada por un orden social. Platón, identificando la Justicia con la felicidad, sostiene que un hombre justo es feliz y un hombre injusto es infeliz.\n\nEvidentemente, la afirmación según la cual la Justicia es la felicidad no es una respuesta definitiva, sino una forma de eludir el problema. Pues inmediatamente se plantea la cuestión:\n‘¿Qué es la felicidad?’.\n\nTomado de: Kelsen, H. (1992). ¿Qué es justicia?. Planeta-De Agostini.",
+      "stimulus_type": "texto",
+      "stem": "De los siguientes enunciados, ¿cuál NO se puede deducir correctamente de la afirmación “un hombre es justo solo si su conducta se adecúa a las normas de un orden social supuestamente justo”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Un hombre que se comporta justamente sigue las normas de un orden social."
+        },
+        {
+          "key": "B",
+          "text": "Todo hombre que no se adecúe a las normas de un orden social justo es injusto."
+        },
+        {
+          "key": "C",
+          "text": "Hay hombres que se adecúan a un orden social supuestamente justo y sin embargo son injustos."
+        },
+        {
+          "key": "D",
+          "text": "No hay hombres que se adecúen a un orden social supuestamente justo y sin embargo sean injustos."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "No es la respuesta: sí se deduce. Si ser justo exige que la conducta se adecúe a las normas de un orden social justo, entonces quien se comporta justamente sigue esas normas.",
+        "B": "No es la respuesta: también se deduce, porque es la formulación contraria de la misma condición; quien no se adecúa a esas normas no puede ser justo.",
+        "C": "Correcta (es la que no se deduce). La afirmación define al hombre justo por su adecuación a las normas del orden social supuestamente justo, de modo que no autoriza a sostener que existan hombres que cumplan esa condición y a la vez sean injustos.",
+        "D": "No es la respuesta: es la misma idea de la opción anterior expresada en negativo, y se sigue de la condición que señala el texto."
+      },
+      "general_feedback": "El enunciado usa “solo si” para fijar la condición que hace justo al hombre: la adecuación a las normas del orden social. De ahí se siguen las opciones A, B y D; la opción C afirma justamente el caso que esa condición descarta.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ]
+    },
+    {
+      "number": 17,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 16 A 19 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLa Justicia es en primer lugar una cualidad posible, pero no necesaria, de un orden social que regula las relaciones mutuas entre los hombres. Sólo secundariamente es una virtud humana, ya que un hombre es justo sólo si su conducta se adecúa a las normas de un orden social supuestamente justo. Pero ¿qué significa decir que un orden social es justo? Significa que este orden social regula la conducta de los hombres de un modo satisfactorio para todos, es decir, que todos los hombres encuentran en él la felicidad. La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana.\n\nEs una finalidad que el hombre no puede encontrar por sí mismo y por ello la busca en la sociedad. La Justicia es la felicidad social, garantizada por un orden social. Platón, identificando la Justicia con la felicidad, sostiene que un hombre justo es feliz y un hombre injusto es infeliz.\n\nEvidentemente, la afirmación según la cual la Justicia es la felicidad no es una respuesta definitiva, sino una forma de eludir el problema. Pues inmediatamente se plantea la cuestión:\n‘¿Qué es la felicidad?’.\n\nTomado de: Kelsen, H. (1992). ¿Qué es justicia?. Planeta-De Agostini.",
+      "stimulus_type": "texto",
+      "stem": "Considere el siguiente fragmento: “La Justicia es en primer lugar una cualidad posible, [[u:pero]] no necesaria, de un orden social que regula las relaciones mutuas entre los hombres. Sólo secundariamente es una virtud humana, [[u:ya que]] un hombre es justo sólo si su conducta se adecúa a las normas de un orden social supuestamente justo”. Las palabras subrayadas indican respectivamente",
+      "options": [
+        {
+          "key": "A",
+          "text": "una oposición y una salvedad."
+        },
+        {
+          "key": "B",
+          "text": "una aclaración y una razón."
+        },
+        {
+          "key": "C",
+          "text": "una aclaración y una oposición."
+        },
+        {
+          "key": "D",
+          "text": "una oposición y una conclusión."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "“Ya que” no introduce una salvedad sino la razón de lo afirmado, de modo que la segunda mitad del par no corresponde.",
+        "B": "“Ya que” introduce la razón por la que la justicia es solo secundariamente una virtud humana (el hombre es justo si su conducta se adecúa a las normas), y “pero” precisa el alcance de “posible” añadiendo que no es una cualidad necesaria.",
+        "C": "El segundo conector aporta una causa, no una oposición; solo el primero podría leerse como aclaración.",
+        "D": "“Ya que” no cierra una conclusión: explica el motivo de lo dicho, y esa función es la que ninguna otra opción le atribuye."
+      },
+      "general_feedback": "La pregunta se resuelve por la función de los conectores: el decisivo es “ya que”, que introduce la causa y que solo la opción correcta identifica como razón.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Conectores lógicos de oposición y causalidad",
+        "body": "«Pero» introduce una oposición o restricción frente a lo dicho antes; «ya que» (equivalente a «porque» o «puesto que») introduce la razón o causa que justifica la afirmación previa."
+      }
+    },
+    {
+      "number": 18,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 16 A 19 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLa Justicia es en primer lugar una cualidad posible, pero no necesaria, de un orden social que regula las relaciones mutuas entre los hombres. Sólo secundariamente es una virtud humana, ya que un hombre es justo sólo si su conducta se adecúa a las normas de un orden social supuestamente justo. Pero ¿qué significa decir que un orden social es justo? Significa que este orden social regula la conducta de los hombres de un modo satisfactorio para todos, es decir, que todos los hombres encuentran en él la felicidad. La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana.\n\nEs una finalidad que el hombre no puede encontrar por sí mismo y por ello la busca en la sociedad. La Justicia es la felicidad social, garantizada por un orden social. Platón, identificando la Justicia con la felicidad, sostiene que un hombre justo es feliz y un hombre injusto es infeliz.\n\nEvidentemente, la afirmación según la cual la Justicia es la felicidad no es una respuesta definitiva, sino una forma de eludir el problema. Pues inmediatamente se plantea la cuestión:\n‘¿Qué es la felicidad?’.\n\nTomado de: Kelsen, H. (1992). ¿Qué es justicia?. Planeta-De Agostini.",
+      "stimulus_type": "texto",
+      "stem": "Considere el siguiente enunciado: “La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana”.\n¿Cuál de las siguientes opciones se puede concluir del enunciado?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quien busca la justicia no encuentrta la felicidad."
+        },
+        {
+          "key": "B",
+          "text": "Quien busca la justicia también busca la felicidad."
+        },
+        {
+          "key": "C",
+          "text": "El que busca la justicia nunca encuentra la felicidad."
+        },
+        {
+          "key": "D",
+          "text": "El que busca la justicia siempre encuentra la felicidad."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "El texto no dice que la búsqueda fracase; además, al identificar justicia y felicidad, presentar la búsqueda de una como búsqueda de la otra no autoriza a concluir que no se encuentre.",
+        "B": "Si la búsqueda de la justicia es la eterna búsqueda de la felicidad humana, ambas búsquedas son la misma: quien busca la justicia busca también la felicidad.",
+        "C": "“Nunca” es una afirmación absoluta que el fragmento no respalda: el texto habla de una búsqueda permanente, no de un resultado imposible.",
+        "D": "El autor advierte que identificar la justicia con la felicidad “no es una respuesta definitiva” y deja abierta la pregunta “¿Qué es la felicidad?”, así que no garantiza que se encuentre."
+      },
+      "general_feedback": "Hay que quedarse con lo que el enunciado afirma exactamente, la identidad entre buscar justicia y buscar felicidad, sin agregar resultados que el texto no menciona.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ]
+    },
+    {
+      "number": 19,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 16 A 19 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\nLa Justicia es en primer lugar una cualidad posible, pero no necesaria, de un orden social que regula las relaciones mutuas entre los hombres. Sólo secundariamente es una virtud humana, ya que un hombre es justo sólo si su conducta se adecúa a las normas de un orden social supuestamente justo. Pero ¿qué significa decir que un orden social es justo? Significa que este orden social regula la conducta de los hombres de un modo satisfactorio para todos, es decir, que todos los hombres encuentran en él la felicidad. La búsqueda de la Justicia es la eterna búsqueda de la felicidad humana.\n\nEs una finalidad que el hombre no puede encontrar por sí mismo y por ello la busca en la sociedad. La Justicia es la felicidad social, garantizada por un orden social. Platón, identificando la Justicia con la felicidad, sostiene que un hombre justo es feliz y un hombre injusto es infeliz.\n\nEvidentemente, la afirmación según la cual la Justicia es la felicidad no es una respuesta definitiva, sino una forma de eludir el problema. Pues inmediatamente se plantea la cuestión:\n‘¿Qué es la felicidad?’.\n\nTomado de: Kelsen, H. (1992). ¿Qué es justicia?. Planeta-De Agostini.",
+      "stimulus_type": "texto",
+      "stem": "Considere el siguiente fragmento: “¿Qué significa decir que un orden social es justo? Significa que este orden social regula la conducta de los hombres de un modo satisfactorio para todos, es decir, que todos los hombres encuentran en él la felicidad”.\n¿Cuál de las siguientes opciones es una antítesis de las ideas presentadas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El orden social justo beneficia a todos los miembros de la comunidad donde tal orden rige."
+        },
+        {
+          "key": "B",
+          "text": "Un orden social no puede ser justo y no regular de modo satisfactorio el comportamiento de todos los miembros de la comunidad donde tal orden rige."
+        },
+        {
+          "key": "C",
+          "text": "Los órdenes sociales justos proveen felicidad para todos los miembros de la comunidad donde tales órdenes rigen."
+        },
+        {
+          "key": "D",
+          "text": "Un orden social puede ser justo y aun así no regular de modo satisfactorio el comportamiento de todos los miembros de la comunidad donde tal orden rige."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "Repite la idea del texto (el orden justo beneficia a todos), de modo que es la tesis, no su antítesis.",
+        "B": "Es otra forma de enunciar lo mismo que el fragmento (si es justo, regula satisfactoriamente), así que tampoco lo contradice.",
+        "C": "Vuelve a afirmar que los órdenes justos proveen felicidad para todos, es decir, la misma idea presentada como equivalencia.",
+        "D": "Es la negación de la identificación que hace el texto: sostiene que un orden puede ser justo y, aun así, no regular de modo satisfactorio el comportamiento de todos."
+      },
+      "general_feedback": "Una antítesis debe contradecir, no parafrasear: si el texto define el orden justo como el que satisface a todos, la antítesis niega esa implicación.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: ¿Qué es una antítesis?",
+        "body": "Una antítesis contradice lógicamente la afirmación del texto. Cuando el texto establece una condición necesaria («si A entonces B»), la antítesis afirma que puede darse A sin B."
+      }
+    },
+    {
+      "number": 20,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 20 A 25 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\n“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "Según el enunciado anterior, ¿cuál de las siguientes palabras sería el antónimo más adecuado para la expresión “mutua benevolencia”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mutua discrepancia."
+        },
+        {
+          "key": "B",
+          "text": "Mutua negligencia."
+        },
+        {
+          "key": "C",
+          "text": "Mutuo desagrado."
+        },
+        {
+          "key": "D",
+          "text": "Mutua hostilidad."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "La discrepancia es una diferencia de opiniones o criterios, no la voluntad contraria al bien del otro que se opone a la benevolencia.",
+        "B": "La negligencia es falta de cuidado o de diligencia, un descuido, y no implica enemistad hacia alguien.",
+        "C": "El desagrado es una reacción de disgusto, más débil y pasajera: no expresa la enemistad ni la disposición a hacer daño.",
+        "D": "La benevolencia es la disposición a querer el bien del otro; su antónimo es la hostilidad, la disposición contraria, enemiga, hacia los demás."
+      },
+      "general_feedback": "Basta sustituir la expresión por su significado (querer el bien mutuo) y buscar el término que exprese lo contrario en el contexto del texto, donde la benevolencia se opone al miedo mutuo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ]
+    },
+    {
+      "number": 21,
+      "competency": "Identifica y entiende los contenidos locales que conforman un texto.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 20 A 25 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\n“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "¿Qué función cumple el conector “sin embargo” en el texto anterior?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aclarar la idea de que la ayuda mutua aumenta las comodidades con la idea de que el dominio de los demás es una mejor forma de aumentarlas."
+        },
+        {
+          "key": "B",
+          "text": "Desmentir la idea de que la ayuda mutua aumenta las comodidades y afirmar que es por medio del dominio de los demás que se logra."
+        },
+        {
+          "key": "C",
+          "text": "Contrastar la idea de que la ayuda mutua aumenta las comodidades, con la idea de que es más efectivo dominar a los demás para aumentarlas."
+        },
+        {
+          "key": "D",
+          "text": "Cuestionar la idea de que la ayuda mutua aumenta las comodidades al afirmar que en realidad el dominio puede aumentarlas."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El conector no aclara sumando dos ideas: enfrenta dos afirmaciones que apuntan en direcciones distintas.",
+        "B": "El autor no desmiente que la ayuda mutua aumente las comodidades: lo concede al comienzo (“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua”), y lo contrasta con que dominar resulta más efectivo.",
+        "C": "“Sin embargo” marca el contraste entre reconocer que la ayuda mutua aumenta las comodidades y sostener que es más efectivo dominar a los demás para conseguirlas.",
+        "D": "El texto no cuestiona que la ayuda mutua aumente las comodidades; lo que cuestiona es la idea de que los hombres se asocien por benevolencia."
+      },
+      "general_feedback": "La estructura es concesiva: se admite la primera idea y se contrasta con la segunda, que es la que le sirve al autor para concluir que las sociedades nacen del miedo.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Función del conector «sin embargo»",
+        "body": "«Sin embargo» es un conector adversativo: señala un contraste o tensión entre dos ideas o posturas dentro del argumento, sin anular necesariamente la premisa inicial."
+      }
+    },
+    {
+      "number": 22,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 20 A 25 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\n“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "Por un lado el autor afirma (i) que el miedo origina las sociedades. Por otro lado, (ii) que si no existiera el miedo el hombre buscaría dominar a los demás.\n¿Cuál es la relación argumentativa entre estas dos afirmaciones?",
+      "options": [
+        {
+          "key": "A",
+          "text": "(i) es una premisa y (ii) la conclusión."
+        },
+        {
+          "key": "B",
+          "text": "(ii) es una premisa y (i) la conclusión."
+        },
+        {
+          "key": "C",
+          "text": "(i) y (ii) son premisas de un mismo argumento."
+        },
+        {
+          "key": "D",
+          "text": "(i) y (ii) presentan la misma conclusión de diferente manera."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "Invierte la relación: (i) no sostiene a (ii); el texto presenta a (ii) como el motivo que permite concluir (i).",
+        "B": "(ii) funciona como premisa: si el hombre prefiere dominar y solo el miedo lo contiene, entonces lo que reúne a los hombres en sociedades duraderas es el miedo mutuo, que es la conclusión (i), introducida por “Por lo tanto”.",
+        "C": "No son dos premisas del mismo argumento: una de ellas se deriva de la otra junto con la idea de que dominar es más provechoso que asociarse.",
+        "D": "No son dos maneras de decir lo mismo: (ii) describe una inclinación natural y (i) afirma el origen de las sociedades."
+      },
+      "general_feedback": "Hay que identificar el conector “Por lo tanto” y reconstruir el argumento: la inclinación natural al dominio, contenida por el miedo, es la premisa de la que se concluye el origen temeroso de las sociedades.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ]
+    },
+    {
+      "number": 23,
+      "competency": "Comprende cómo se articulan las partes de un texto para darle un sentido global.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 20 A 25 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\n“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "¿Cuál de las siguientes afirmaciones expresa de manera exacta la antítesis de la tesis principal del texto anterior?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El origen de las sociedades grandes y duraderas se debe a la desconfianza de los hombres que las conforman."
+        },
+        {
+          "key": "B",
+          "text": "El origen de las sociedades grandes y duraderas se explica por la indiferencia de los hombres que las conforman."
+        },
+        {
+          "key": "C",
+          "text": "El origen de las sociedades grandes y duraderas se halla en la obediencia recíproca de los hombres que las conforman."
+        },
+        {
+          "key": "D",
+          "text": "El origen de las sociedades grandes y duraderas resulta de la colaboración desinteresada de los hombres que las conforman."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "La desconfianza es pariente del miedo y, por tanto, sostiene la misma tesis del texto en lugar de contradecirla.",
+        "B": "La indiferencia no se opone al miedo mutuo: los hombres indiferentes podrían asociarse igualmente por temor, y el texto no atribuye el origen de la sociedad a la indiferencia.",
+        "C": "La obediencia recíproca no es lo contrario del miedo: el texto no la menciona y puede convivir con el temor mutuo.",
+        "D": "La colaboración desinteresada equivale a la mutua benevolencia, exactamente la causa que Hobbes descarta al afirmar que el origen de las sociedades “no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”."
+      },
+      "general_feedback": "Una antítesis debe negar la tesis: si la tesis es que las sociedades nacen del miedo mutuo y no de la benevolencia, la afirmación contraria es que nacen de la colaboración desinteresada.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ],
+      "concept_tip": {
+        "title": "Concepto clave: Negación de la tesis principal (antítesis)",
+        "body": "Para identificar la antítesis exacta, localiza primero cuál es la causa o tesis que defiende el autor y busca la opción que afirma exactamente la postura contraria."
+      }
+    },
+    {
+      "number": 24,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 20 A 25 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\n“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "De acuerdo con las ideas expresadas en el texto, si “los hombres por su naturaleza están más inclinados al dominio que a la sociedad”, ¿por qué aparecieron sociedades grandes y duraderas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Es natural para el hombre asociarse con otros para ejercer su dominio con seguridad."
+        },
+        {
+          "key": "B",
+          "text": "Para ampliar su capacidad de dominio, al hombre le resulta más efectivo vivir en sociedad."
+        },
+        {
+          "key": "C",
+          "text": "Es propio del hombre evitar todo tipo de dominio a través de las relaciones confiables que le brinda la vida en sociedad."
+        },
+        {
+          "key": "D",
+          "text": "El hombre busca la seguridad y es más seguro para él vivir en comunidad que estar expuesto a ser dominado por otro."
+        }
+      ],
+      "correct": "D",
+      "option_feedback": {
+        "A": "El texto sostiene lo contrario: por naturaleza los hombres se inclinan más al dominio que a la sociedad, de modo que asociarse no es una inclinación natural.",
+        "B": "Hobbes afirma que las comodidades se consiguen “dominando a los demás mejor que asociándose con ellos”: la sociedad no se explica por su eficacia para dominar.",
+        "C": "El texto no funda la sociedad en relaciones confiables sino en el miedo, y no atribuye a los hombres el propósito de evitar todo dominio.",
+        "D": "Como el hombre prefiere dominar y teme ser dominado, vivir en comunidad resulta más seguro que quedar expuesto a que otro lo someta; ese miedo mutuo explica las sociedades grandes y duraderas."
+      },
+      "general_feedback": "Hay que encadenar las dos premisas del texto: si el hombre tiende al dominio y solo el miedo lo frena, las sociedades duraderas se explican por la búsqueda de seguridad frente al dominio ajeno.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ]
+    },
+    {
+      "number": 25,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "RESPONDA LAS PREGUNTAS 20 A 25 DE ACUERDO CON LA SIGUIENTE INFORMACIÓN\n\n“Aunque las comodidades de esta vida pueden aumentarse con la ayuda mutua, sin embargo, como eso se puede conseguir dominando a los demás mejor que asociándose con ellos, nadie debe dudar de que los hombres por su naturaleza, si no existiera el miedo, se verían inclinados más al dominio que a la sociedad. Por lo tanto, hay que afirmar que el origen de las sociedades grandes y duraderas no se ha debido a la mutua benevolencia de los hombres sino al miedo mutuo”.\n\nTomado de: Hobbes, T. (1999). Tratado sobre el ciudadano. trad. Joaquín Rodríguez Feo, Madrid, Trotta.",
+      "stimulus_type": "texto",
+      "stem": "De acuerdo con el texto ¿cuál de las siguientes afirmaciones es compatible con la posición del autor sobre la inclinación natural del hombre hacia la dominación de los demás?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El dominio es una inclinación desfavorable en tanto que no aumenta las comodidades de la vida."
+        },
+        {
+          "key": "B",
+          "text": "El dominio es una inclinación deseable en tanto que favorece la cooperación entre los hombres."
+        },
+        {
+          "key": "C",
+          "text": "El dominio es una inclinación ineludible, pues resulta más eficiente para alcanzar comodidades que la ayuda mutua."
+        },
+        {
+          "key": "D",
+          "text": "El dominio es una inclinación admirable en tanto que causa el miedo que conlleva a la creación de la sociedad."
+        }
+      ],
+      "correct": "C",
+      "option_feedback": {
+        "A": "El texto dice que las comodidades “se puede conseguir dominando a los demás mejor que asociándose con ellos”, así que el dominio sí aumenta las comodidades; además, el autor no emite allí un juicio moral.",
+        "B": "La cooperación no se deriva del dominio: el texto opone dominar a asociarse, y la sociedad surge del miedo, no de la inclinación a dominar.",
+        "C": "El autor presenta la inclinación al dominio como un rasgo natural que solo el miedo contiene y como el medio más eficaz para aumentar las comodidades, es decir, como algo de lo que no se puede prescindir.",
+        "D": "El texto no califica el dominio de admirable; además, el miedo surge de la amenaza mutua, no del valor del dominio."
+      },
+      "general_feedback": "Conviene separar lo que el autor afirma (tendencia natural al dominio y su eficacia para conseguir comodidades) de las valoraciones morales que el texto no hace.",
+      "figure": null,
+      "figure_page": null,
+      "figure_bbox": null,
+      "tags": [
+        "texto_filosofico"
+      ]
+    },
+    {
+      "number": 26,
+      "competency": "Reflexiona a partir de un texto y evalúa su contenido.",
+      "difficulty": null,
+      "stimulus": "Propaganda con el encabezado “Ven. Escoge tu vida.” y el logotipo COLMENA BCSC. Barra de navegación: Inicio · Banca Personal · Banca Empresarial · Constructores. Texto principal: “ESCOGE LA MADRE DE TUS HIJOS.”, acompañado de la fotografía de una pareja.",
+      "stimulus_type": "afiche",
+      "stem": "En la propaganda, la expresión “ESCOGE LA MADRE DE TUS HIJOS”, busca dar a entender que",
+      "options": [
+        {
+          "key": "A",
+          "text": "un contrato conlleva responsabilidades mutuas."
+        },
+        {
+          "key": "B",
+          "text": "al elegir los servicios de la entidad, se aseguran las condiciones para conformar una familia."
+        },
+        {
+          "key": "C",
+          "text": "el dinero garantiza la armonía de las parejas."
+        },
+        {
+          "key": "D",
+          "text": "escoger un banco es tan importante como compartir tiempo con la pareja."
+        }
+      ],
+      "correct": "B",
+      "option_feedback": {
+        "A": "La propaganda no habla de responsabilidades mutuas: el verbo que organiza el mensaje es “escoge”, aplicado primero a la vida y luego a la madre de los hijos.",
+        "B": "El anuncio traslada la elección decisiva de la vida (la pareja, la familia) a la elección del banco: al escoger los servicios de la entidad, el cliente asegura las condiciones para un proyecto familiar.",
+        "C": "La imagen muestra una pareja satisfecha, pero el texto no afirma que el dinero produzca armonía; la relación que propone es entre elegir el banco y elegir bien la propia vida.",
+        "D": "No hay comparación de importancia entre escoger un banco y compartir tiempo con la pareja: el aviso iguala la elección del banco con una decisión vital."
+      },
+      "general_feedback": "El encabezado “Ven. Escoge tu vida” y la frase sobre la madre de los hijos funcionan como una metáfora publicitaria: escoger la entidad equivale a asegurar el proyecto de vida y de familia.",
+      "figure": "figures/lectura_critica_q26.png",
+      "figure_page": 17,
+      "figure_bbox": [
+        189.0,
+        452.0,
+        417.0,
+        568.0
+      ],
+      "tags": [
+        "afiche",
+        "publicidad"
+      ]
+    }
+  ]
+}

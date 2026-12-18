@@ -1,0 +1,120 @@
+{
+  "source": "Niveles de desempeño publicados por el ICFES (2018)",
+  "note": "El puntaje del examen va de 0 a 300 y se agrupa en 4 niveles de desempeño. Los descriptores son literales de las infografías del ICFES.",
+  "modules": [
+    {
+      "module_id": "pensamiento_cientifico",
+      "module_name": "Pensamiento científico",
+      "pdf": "03_pensamiento_cientifico_Niveles-de-desempeno-pensamiento-cientifico-saber-pro-2018.pdf",
+      "levels": [
+        {
+          "level": 1,
+          "min": 0,
+          "max": 127,
+          "descriptor": "El estudiante que se ubica en este nivel puede reconocer y extraer información que aparece explícitamente en contextos relacionados con problemas científicos.",
+          "specifics": [
+            "Reconocer formatos adecuados para la representación de información relacionada con un contexto científico.",
+            "Extraer información relevante de un contexto científico para resolver un problema."
+          ]
+        },
+        {
+          "level": 2,
+          "min": 128,
+          "max": 154,
+          "descriptor": "Además de lo descrito en el nivel anterior, el estudiante que se ubica en este nivel interpreta y analiza información que aparece en contextos científicos, con el fin de plantear y resolver problemas.",
+          "specifics": [
+            "Define preguntas de investigación adecuadas para un problema que se debe resolver.",
+            "Identifica objetivos adecuados para una pregunta de investigación.",
+            "Define el modelo adecuado para un fenómeno que se debe estudiar.",
+            "Interpreta modelos gráficos, matemáticos o información contenida en tablas para resolver problemas.",
+            "Deduce conclusiones a partir de resultados representados de forma gráfica o tabular.",
+            "Aplica conceptos estadísticos básicos en el análisis de situaciones de investigación (medidas de tendencia centrar y dispersión)."
+          ]
+        },
+        {
+          "level": 3,
+          "min": 155,
+          "max": 200,
+          "descriptor": "Además de lo descrito en los niveles anteriores, el estudiante que se ubica en este nivel evalúa el planteamiento inicial de una investigación y utiliza modelos científicos para resolver un problema.",
+          "specifics": [
+            "Evalúa una hipótesis a partir de resultados experimentales.",
+            "Propone preguntas adecuadas a partir de los resultados de una investigación.",
+            "Valora posibles modelos para responder una pregunta de investigación.",
+            "Utiliza conceptos estadísticos que dan cuenta de la correlación entre variables.",
+            "Justifica una conclusión, basándose en un modelo científico."
+          ]
+        },
+        {
+          "level": 4,
+          "min": 201,
+          "max": 300,
+          "descriptor": "Además de lo descrito en los niveles anteriores, el estudiante que se ubica en este nivel evalúa una investigación a nivel general, el planteamiento del problema, sus estrategias, modelos, metodologías y conclusiones, examinando que exista coherencia interna.",
+          "specifics": [
+            "Valora una estrategia de investigación, utilizando los conceptos del diseño experimental.",
+            "Evalúa modelos aplicables en una situación específica, verificando el cumplimiento de supuestos y la coherencia con información presentada en un contexto científico.",
+            "Valida la consistencia entre los resultados de investigaciones, los procedimientos utilizados y el alcance de las conclusiones."
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "formulacion_proyectos",
+      "module_name": "Formulación de proyectos de ingeniería",
+      "pdf": "03_formulacion_proyectos_ingenieria_Niveles-de-desempeno-formulacion-de-proyectos-de-ingenieria-saber-pro-2018.pdf",
+      "levels": [
+        {
+          "level": 1,
+          "min": 0,
+          "max": 131,
+          "descriptor": "El estudiante que se ubica en este nivel puede conocer algunos conceptos básicos de la identificación y formulación de proyectos de ingeniería.",
+          "specifics": [
+            "Reconocer las características de los tipos de estudio (fases y etapas del ciclo de vida) en proyectos de ingeniería.",
+            "Identificar información y datos relevantes presentes en las situaciones de proyectos de ingeniería.",
+            "Realizar análisis matemáticos simples en un contexto real de proyectos.",
+            "Reconocer un dilema ético en el ejercicio de la profesión."
+          ]
+        },
+        {
+          "level": 2,
+          "min": 132,
+          "max": 155,
+          "descriptor": "Además de lo descrito en el nivel anterior, el estudiante que se ubica en este nivel utiliza conceptos de identificación y formulación de proyectos a partir del análisis de un contexto real, en concordancia con el código de ética profesional.",
+          "specifics": [
+            "Identifica los niveles de profundidad de los estudios para la clasificación de alternativas.",
+            "Conoce conceptos y términos financieros básicos.",
+            "Interpretar indicadores financieros para la toma de decisiones de inversión.",
+            "Calcula la duración de la red de actividades del proyecto y determinar la ruta crítica.",
+            "Reconoce el proceso lógico en la identificación y formulación de proyectos.",
+            "Identifica elementos de la triple restricción de los proyectos (alcance, tiempo y costo)."
+          ]
+        },
+        {
+          "level": 3,
+          "min": 156,
+          "max": 192,
+          "descriptor": "Además de lo descrito en los niveles anteriores, el estudiante que se ubica en este nivel valora proyectos a partir de un contexto real con restricciones, interpretando indicadores financieros para la toma de decisiones y reconociendo los efectos del proyecto.",
+          "specifics": [
+            "Diferencia el alcance del proceso de análisis de prefactibilidad y factibilidad.",
+            "Reconoce los elementos básicos de los diferentes estudios (mercado, técnico, administrativo, ambiental, legal, entre otros).",
+            "Interpreta redes de actividades sencillas, analizando la ruta crítica y sus desviaciones.",
+            "Analiza los elementos de la triple restricción (alcance, tiempo y costo) para valorar alternativas.",
+            "Analiza situaciones financieras con diferentes indicadores para clasificar alternativas de solución",
+            "Discrimina entre costos fijos y variables, directos e indirectos."
+          ]
+        },
+        {
+          "level": 4,
+          "min": 193,
+          "max": 300,
+          "descriptor": "Además de lo descrito en los niveles anteriores, el estudiante que se ubica en este nivel evalúa las diferentes alternativas de solución de un proyecto complejo de ingeniería y toma decisiones a partir de un análisis financiero integral.",
+          "specifics": [
+            "Determina los elementos de los diferentes estudios (mercado, técnico, administrativo, ambiental, legal, entre otros).",
+            "Analiza los elementos del flujo de caja para soportar sus decisiones.",
+            "Desarrolla redes de actividades, definiendo la ruta crítica y sus desviaciones.",
+            "Resuelve dilemas éticos en el ejercicio de la profesión."
+          ]
+        }
+      ]
+    }
+  ]
+}

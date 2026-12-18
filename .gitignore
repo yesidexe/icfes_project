@@ -1,0 +1,53 @@
+# ==============================================================================
+# SaberPro Master — .gitignore (Vercel + Git limpio)
+# ==============================================================================
+
+# --- Entornos virtuales y compilación Python ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# --- Bases de datos SQLite locales ---
+*.db
+*.db-journal
+*.db-wal
+*.sqlite3
+
+# --- PDF originales del ICFES (~64 MB) ---
+# La sección de Material enlaza directamente a icfes.gov.co.
+# Si necesitas reejecutar el pipeline de extracción, ejecuta:
+#   python3 tools/fetch_documentos.py
+documentos/
+static/docs/
+
+# --- Escaneos completos e intermedios pesados del pipeline ---
+site/booklet_pages/
+static/booklet_pages/
+booklet_pages/
+work/render/
+work/extract/
+work/scripts/
+work/.scratch/
+work/tmp_*
+
+# --- Artefactos de despliegue y sistema ---
+.vercel/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Registros y documentación privada ---
+*.log
+npm-debug.log*
+private_doc/
